@@ -1,6 +1,76 @@
 {
   "runs": [
     {
+      "startedAt": "2026-11-28T23:56:13.608Z",
+      "finishedAt": "2026-11-28T23:56:50.279Z",
+      "trigger": "local",
+      "ok": true,
+      "newCandidates": 0,
+      "newEvents": 1,
+      "sources": [
+        {
+          "id": "sites",
+          "name": "Sitios oficiales",
+          "ok": true,
+          "items": 24,
+          "ms": 7003,
+          "error": null
+        },
+        {
+          "id": "github-repos",
+          "name": "Repositorios de GitHub",
+          "ok": true,
+          "items": 16,
+          "ms": 16682,
+          "error": null
+        },
+        {
+          "id": "watch",
+          "name": "Páginas de requisitos vigiladas",
+          "ok": true,
+          "items": 25,
+          "ms": 6082,
+          "error": null
+        },
+        {
+          "id": "official-feeds",
+          "name": "Blogs oficiales (RSS/Atom)",
+          "ok": true,
+          "items": 4,
+          "ms": 278,
+          "error": null
+        },
+        {
+          "id": "coingecko-tracked",
+          "name": "Precios y tokens (CoinGecko)",
+          "ok": true,
+          "items": 21,
+          "ms": 6611,
+          "error": null
+        }
+      ],
+      "errors": []
+    },
+    {
+      "startedAt": "2026-11-28T23:50:51.304Z",
+      "finishedAt": "2026-11-28T23:50:52.044Z",
+      "trigger": "local",
+      "ok": true,
+      "newCandidates": 0,
+      "newEvents": 0,
+      "sources": [
+        {
+          "id": "defillama",
+          "name": "Protocolos DePIN y cómputo (DefiLlama)",
+          "ok": true,
+          "items": 6,
+          "ms": 728,
+          "error": null
+        }
+      ],
+      "errors": []
+    },
+    {
       "startedAt": "2026-11-28T21:20:37.927Z",
       "finishedAt": "2026-11-28T21:21:47.569Z",
       "trigger": "workflow_dispatch",

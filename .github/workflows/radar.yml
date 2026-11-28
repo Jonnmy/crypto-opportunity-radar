@@ -39,6 +39,7 @@ jobs:
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_ALERT_TYPES: ${{ vars.TELEGRAM_ALERT_TYPES }}
         run: |
           if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" != "17 6 * * 1" ]; then
             node scripts/collect.mjs --only=news,official-feeds,github-search,sites --trigger=schedule-light

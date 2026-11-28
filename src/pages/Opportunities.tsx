@@ -25,6 +25,7 @@ export function Opportunities({ category }: { category?: CategoryId }) {
           <strong>Qué evaluar:</strong> {c.evaluate.join(' · ')}.
           {category === 'bandwidth' && <> Compartir tu conexión significa que terceros navegan o envían tráfico con tu IP.</>}
           {category === 'testnets' && <> Muchas testnets nunca reparten nada: trata los puntos como valor cero hasta que haya una distribución confirmada.</>}
+          {category === 'mining' && <> La minería casi nunca es rentable sin electricidad barata: calcula con tu precio del kWh en la calculadora antes de dedicarle el equipo. Ninguna ficha promete ganancias.</>}
           {category === 'nodes' && <> Distingue entre nodos que requieren capital o staking y los que se pueden ejecutar sin inversión.</>}
         </Notice>
       </div>

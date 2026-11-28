@@ -23,6 +23,16 @@ export function EventRow({ e, hideProject, read }: { e: RadarEvent; hideProject?
         </div>
         <div className="event-title" style={{ marginTop: 4 }}>{e.title}</div>
         {e.detail && <div className="small muted" style={{ marginTop: 2 }}>{e.detail}</div>}
+        {e.change && (
+          <div className="change-box" aria-label="Qué cambió">
+            <span className="tiny faint">{e.change.field}</span>
+            <div className="row wrap small" style={{ gap: 8 }}>
+              <span className="change-before">{e.change.before ?? 'Sin dato previo'}</span>
+              <span aria-hidden>→</span>
+              <span className="change-after">{e.change.after ?? '—'}</span>
+            </div>
+          </div>
+        )}
         {e.source && <div className="tiny" style={{ marginTop: 4 }}>Fuente: <ExtLink href={e.source.url}>{e.source.name}</ExtLink></div>}
       </div>
       {read !== undefined && (
@@ -47,17 +57,18 @@ export function Alerts() {
   const [group, setGroup] = useState('');
   const [onlyUnread, setOnlyUnread] = useState(false);
   const [onlyWatch, setOnlyWatch] = useState(false);
+  const muted = useMemo(() => new Set(personal.settings.mutedAlertTypes), [personal.settings.mutedAlertTypes]);
   const read = useMemo(() => new Set(personal.readEvents), [personal.readEvents]);
 
   const list = useMemo(() => {
-    let l = events;
+    let l = events.filter((e) => !muted.has(e.type));
     if (group) l = l.filter((e) => GROUPS.find((g) => g.id === group)!.types.includes(e.type));
     if (onlyUnread) l = l.filter((e) => !read.has(e.id));
     if (onlyWatch) l = l.filter((e) => e.projectId && personal.watch[e.projectId] && personal.watch[e.projectId].status !== 'discarded');
     return l;
-  }, [events, group, onlyUnread, onlyWatch, read, personal.watch]);
+  }, [events, group, onlyUnread, onlyWatch, read, personal.watch, muted]);
 
-  const unread = events.filter((e) => !read.has(e.id)).length;
+  const unread = events.filter((e) => !read.has(e.id) && !muted.has(e.type)).length;
   const risky = events.filter((e) => ['suspicious', 'security-incident'].includes(e.type));
 
   return (
@@ -106,10 +117,11 @@ export function Alerts() {
             <p className="tiny faint" style={{ marginTop: 8 }}>Las alertas «sin verificar» vienen de reglas automáticas o de la prensa. Confírmalas en la fuente oficial.</p>
           </div>
           <div className="card">
-            <h3 style={{ marginBottom: 8 }}>Tipos de alerta</h3>
+            <h3 style={{ marginBottom: 4 }}>Tipos de alerta</h3>
+            <p className="tiny faint" style={{ marginBottom: 8 }}>Desmarca los que no quieras ver: dejan de aparecer en la lista y de contar como no leídos. Se guarda en este navegador. Para Telegram se configura en <code>data/sources.json</code>.</p>
             <div className="stack" style={{ gap: 4 }}>
               {(Object.keys(EVENT) as EventType[]).map((t) => (
-                <div key={t} className="row between small"><span className="row" style={{ gap: 6 }}><Icon name={EVENT[t].icon} size={14} /> {EVENT[t].label}</span><span className="mono faint">{events.filter((e) => e.type === t).length}</span></div>
+                <div key={t} className="row between small"><label className="row" style={{ gap: 6, cursor: 'pointer' }}><input type="checkbox" checked={!muted.has(t)} onChange={() => actions.toggleAlertType(t)} aria-label={`Mostrar alertas de tipo ${EVENT[t].label}`} /><Icon name={EVENT[t].icon} size={14} /> {EVENT[t].label}</label><span className="mono faint">{events.filter((e) => e.type === t).length}</span></div>
               ))}
             </div>
           </div>

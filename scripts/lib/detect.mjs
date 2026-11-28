@@ -21,6 +21,7 @@ export function classifyTitle(text) {
 
 const CATEGORY_HINTS = [
   ['bandwidth', /\b(bandwidth|proxy|vpn|internet sharing|residential ip|relay)\b/i],
+  ['mining', /(miner|mining|hashrate|proof[- ]of[- ]work|pow chain)/i],
   ['gpu', /\b(gpu|render(ing)?|graphics|cuda)\b/i],
   ['storage', /\b(storage|disk|filecoin|ipfs|arweave|pinning)\b/i],
   ['ai-data', /\b(ai|machine learning|inference|training|dataset|data network|llm)\b/i],
@@ -66,4 +67,24 @@ export const EVENT_TITLES = {
 /** ¿Un repositorio parece un bot de farmeo o un script de terceros riesgoso? */
 export function looksLikeFarmingRepo(text, pattern) {
   return new RegExp(pattern, 'i').test(text);
+}
+
+const RISKY_TLDS = new Set(['zip', 'mov', 'xyz', 'top', 'click', 'link', 'gq', 'tk', 'ml', 'cf', 'ga', 'work', 'support', 'country', 'rest']);
+const SOCIAL_HOSTS = /(^|\.)(x\.com|twitter\.com|t\.me|telegram\.me|discord\.(gg|com)|facebook\.com|instagram\.com|tiktok\.com|youtube\.com|youtu\.be|medium\.com|linktr\.ee|bit\.ly|tinyurl\.com)$/i;
+const BAIT = /(claim|airdrop|free|bonus|giveaway|wallet-?connect|validate|verify|reward)s?[-.]/i;
+
+/** Avisos sobre un enlace descubierto automáticamente. No prueban que sea una estafa: piden verificar el dominio. */
+export function domainWarnings(url) {
+  let u;
+  try { u = new URL(url); } catch { return []; }
+  const host = u.hostname.toLowerCase().replace(/^www\./, '');
+  const out = [];
+  const tld = host.split('.').pop();
+  if (SOCIAL_HOSTS.test(host)) out.push('El enlace es de una red social o acortador: no prueba cuál es el sitio oficial. Búscalo en la web oficial o en CoinGecko.');
+  if (host.includes('xn--')) out.push('Dominio con caracteres internacionales (punycode): puede imitar a otro sitio.');
+  if (RISKY_TLDS.has(tld)) out.push(`Dominio .${tld}: terminación muy usada en sitios desechables; verifica que sea el oficial.`);
+  if (BAIT.test(host)) out.push('El dominio incluye palabras de gancho (claim, airdrop, free…): típico de sitios de phishing.');
+  if ((host.match(/-/g) || []).length >= 3) out.push('Dominio con muchos guiones: sospechoso.');
+  if (/^\d{1,3}(\.\d{1,3}){3}$/.test(host)) out.push('La dirección es una IP, no un dominio.');
+  return out;
 }

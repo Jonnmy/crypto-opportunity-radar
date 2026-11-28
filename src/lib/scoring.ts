@@ -183,8 +183,26 @@ export function scoreProject(p: Project, s?: ProjectSignals | null, now = Date.n
   const notes: string[] = [`${unknown} de ${inputs} datos sin información pública`];
   const reviewAge = daysAgo(p.reviewedAt, now) ?? 999;
   if (reviewAge > 90) { level = Math.max(0, level - 1); notes.push(`ficha revisada hace ${reviewAge} días`); }
+  const ss = sourceStats(p, now);
+  if (ss.primary < 2) { level = Math.max(0, level - 1); notes.push(`solo ${ss.primary} fuente(s) oficial(es)`); }
+  if (ss.newestDays !== null && ss.newestDays > 120) { level = Math.max(0, level - 1); notes.push(`la fuente más reciente se consultó hace ${ss.newestDays} días`); }
   if (p.discrepancies.length >= 2) { level = Math.max(0, level - 1); notes.push('varias contradicciones entre fuentes'); }
   return { total, criteria: C, confidence: (['bajo', 'medio', 'alto'] as const)[level], unknownRatio, confidenceNote: notes.join(' · ') };
+}
+
+export interface SourceStats {
+  total: number;
+  primary: number; // oficiales, documentación o repositorio del proyecto
+  secondary: number; // mercado, prensa y otras
+  oldestDays: number | null;
+  newestDays: number | null;
+}
+
+/** Calidad y antigüedad de las fuentes de una ficha. */
+export function sourceStats(p: Project, now = Date.now()): SourceStats {
+  const ages = p.sources.map((s) => daysAgo(s.consulted, now)).filter((d): d is number => d !== null);
+  const primary = p.sources.filter((s) => s.kind === 'official' || s.kind === 'docs' || s.kind === 'github').length;
+  return { total: p.sources.length, primary, secondary: p.sources.length - primary, oldestDays: ages.length ? Math.max(...ages) : null, newestDays: ages.length ? Math.min(...ages) : null };
 }
 
 export interface Verdict {
@@ -209,6 +227,7 @@ export function verdict(p: Project, score: ScoreResult): Verdict {
     if (p.rewards.tier === 'confirmed') reasons.push('Paga hoy y lo documenta.');
     if (p.participation.os.windows === 'yes') reasons.push('Funciona en Windows.');
     if (high.length) reasons.push(`Ojo: ${high[0].text.split('.')[0].toLowerCase()}.`);
+    if (p.category === 'mining') reasons.push('La puntuación mide transparencia, no rentabilidad: calcula tu costo eléctrico antes de minar.');
     return { kind: 'investigar', label: 'Vale la pena investigar', reasons };
   }
   if (score.confidence === 'bajo') reasons.push('Falta demasiada información pública para recomendarlo.');

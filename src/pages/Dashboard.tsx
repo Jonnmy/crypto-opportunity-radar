@@ -4,6 +4,7 @@ import { usePersonal } from '../lib/store';
 import { CATEGORY, CATEGORY_ORDER, COMPAT, EVENT } from '../lib/labels';
 import { daysAgo, fmtDate, fmtDateTime, relative } from '../lib/format';
 import { Icon } from '../components/Icon';
+import { investmentOf, rewardClassOf, lifecycleOf } from '../lib/classify';
 import { Badge, Empty, Logo, Notice, ScoreRing } from '../components/ui';
 
 const DAY = 86400000;
@@ -26,6 +27,30 @@ export function Dashboard() {
   const following = Object.entries(personal.watch).filter(([, w]) => w.status !== 'discarded');
   const ending = items.flatMap((e) => (e.p.keyDates ?? []).filter((k) => k.kind === 'end' && (daysAgo(k.date, now) === 0 || new Date(k.date).getTime() > now) && new Date(k.date).getTime() - now < 60 * DAY).map((k) => ({ e, k })));
   const review = items.filter((e) => needsReview(e, events, now));
+
+  const quick = useMemo(() => {
+    const win = items.filter((e) => e.p.participation.os.windows === 'yes' && lifecycleOf(e.p) !== 'closed');
+    const fits = personal.pc ? items.filter((e) => e.compat?.result === 'compatible' || e.compat?.result === 'limited') : null;
+    const free = items.filter((e) => investmentOf(e.p) === 'none' && lifecycleOf(e.p) !== 'closed');
+    const paying = items.filter((e) => rewardClassOf(e.p) === 'verified-income' && lifecycleOf(e.p) !== 'closed');
+    const pts = items.filter((e) => rewardClassOf(e.p) === 'points-only' && lifecycleOf(e.p) !== 'closed');
+    const worth = items.filter((e) => e.verdict.kind === 'investigar');
+    const watched = new Set(Object.keys(personal.watch).filter((id) => personal.watch[id].status !== 'discarded'));
+    const since = Date.now() - 30 * DAY;
+    const changed = events.filter((ev) => ev.projectId && watched.has(ev.projectId) && Date.parse(ev.date) >= since && ev.type !== 'press');
+    const risky = items.filter((e) => lifecycleOf(e.p) === 'closed' || e.p.security.flags.some((f) => f.level === 'high') || events.some((ev) => ev.projectId === e.p.id && ['stale', 'site-down', 'suspicious'].includes(ev.type) && Date.parse(ev.date) >= Date.now() - 60 * DAY));
+    const fresh = (discoveries?.candidates ?? []).filter((c) => !c.baseline && Date.now() - Date.parse(c.firstSeen) < 30 * DAY && personal.candidateMarks[c.key] !== 'dismissed');
+    return [
+      { q: '¿Qué proyectos nuevos aparecieron?', n: fresh.length, d: 'Candidatos sin verificar, últimos 30 días', href: '#/nuevos' },
+      { q: fits ? '¿Cuáles corren en mi PC?' : '¿Cuáles funcionan en Windows?', n: fits ? fits.length : win.length, d: fits ? 'Compatibles o con limitaciones' : 'Registra tu PC para afinar', href: fits ? '#/oportunidades?orden=compat' : '#/oportunidades?windows=1' },
+      { q: '¿Cuáles no piden inversión?', n: free.length, d: 'Sin licencia, staking ni hardware', href: '#/oportunidades?inv=none' },
+      { q: '¿Cuáles pagan de verdad?', n: paying.length, d: 'Pagos documentados con tarifas o datos', href: '#/oportunidades?cobro=verified-income' },
+      { q: '¿Cuáles solo dan puntos?', n: pts.length, d: 'Sin valor monetario confirmado', href: '#/oportunidades?cobro=points-only' },
+      { q: '¿Cuáles merecen mi tiempo?', n: worth.length, d: 'Puntuación alta y confianza suficiente', href: '#/oportunidades?min=62' },
+      { q: '¿Qué cambió en mi watchlist?', n: changed.length, d: 'Alertas de los últimos 30 días', href: '#/watchlist' },
+      { q: '¿Cuáles tienen riesgos o abandono?', n: risky.length, d: 'Cerrados, riesgos altos o señales recientes', href: '#/alertas' },
+    ];
+  }, [items, events, discoveries, personal.pc, personal.watch, personal.candidateMarks]);
 
   const shortlist = useMemo(() => {
     const rank = (e: Enriched) =>
@@ -79,6 +104,19 @@ export function Dashboard() {
             <div className="d">{t.d}</div>
           </a>
         ))}
+      </section>
+
+      <section className="card" aria-labelledby="quick-h">
+        <div className="card-title"><h2 id="quick-h"><Icon name="search" /> Respuestas rápidas</h2></div>
+        <div className="quick-grid">
+          {quick.map((q) => (
+            <a key={q.q} href={q.href} className="quick">
+              <span className="quick-n">{q.n}</span>
+              <span className="quick-q">{q.q}</span>
+              <span className="tiny faint">{q.d}</span>
+            </a>
+          ))}
+        </div>
       </section>
 
       <section className="grid split-wide">

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-11-28",
   "projects": [
     {
       "id": "grass",
@@ -3441,13 +3441,13 @@
           },
           {
             "label": "Tráfico de salida",
-            "value": 1.0,
+            "value": 1,
             "currency": "USD",
             "per": "TB"
           },
           {
             "label": "Auditoría y reparación",
-            "value": 1.0,
+            "value": 1,
             "currency": "USD",
             "per": "TB"
           }
@@ -4794,6 +4794,215 @@
           "title": "Anyone Docs — iniciar un relé",
           "consulted": "2026-11-25",
           "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "monero",
+      "name": "Monero (minería con CPU)",
+      "category": "mining",
+      "alsoIn": [
+        "cpu"
+      ],
+      "tagline": "Minería de XMR con el procesador de tu PC (RandomX), en solitario o con P2Pool.",
+      "description": "Monero es una criptomoneda de prueba de trabajo cuyo algoritmo, RandomX, resiste los ASIC: según la documentación oficial se puede minar con CPU y GPU, y la CPU es mucho más eficiente. El proyecto no recomienda ningún pool concreto.",
+      "whatYouDo": "Ejecutas un nodo de Monero, un pool descentralizado (P2Pool) y el minero XMRig, y cobras XMR directamente en tu cartera cuando la red encuentra un bloque en el que tienes participación.",
+      "links": {
+        "website": "https://www.getmonero.org",
+        "docs": "https://www.getmonero.org/get-started/mining/",
+        "github": "https://github.com/xmrig/xmrig",
+        "x": null,
+        "discord": null,
+        "telegram": null,
+        "download": "https://xmrig.com/download"
+      },
+      "chain": "Monero",
+      "token": {
+        "symbol": "XMR",
+        "coingeckoId": "monero",
+        "note": null
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Red en funcionamiento; la documentación oficial describe cómo minar hoy en solitario o en pool.",
+      "statusSrc": [
+        "s1"
+      ],
+      "discoveredAt": "2026-11-28",
+      "reviewedAt": "2026-11-28",
+      "lastOfficialUpdate": null,
+      "participation": {
+        "methods": [
+          "desktop-app",
+          "cli"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "yes",
+          "macos": "unknown"
+        },
+        "osNote": "La documentación de XMRig explica la configuración de Windows (privilegio SeLockMemoryPrivilege para huge pages). No se verificó el soporte de macOS.",
+        "gpu": "optional",
+        "consumerPc": "yes",
+        "alwaysOn": null,
+        "alwaysOnNote": "No se publica un mínimo de horas. P2Pool indica que con poco hashrate puede tardar de varios días a una semana en encontrarse un primer share.",
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": "El software es gratuito; el costo es la electricidad y el desgaste del equipo.",
+        "staking": "none",
+        "stakingNote": null,
+        "countries": null,
+        "free": true,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Instala una cartera oficial de Monero (GUI o CLI) y crea una cartera nueva solo para minar.",
+          "Ejecuta un nodo de Monero (monerod) y espera a que sincronice: puede tardar días la primera vez.",
+          "Ejecuta P2Pool con la dirección de tu cartera.",
+          "Conecta XMRig a P2Pool (127.0.0.1:3333) y activa las huge pages.",
+          "Espera a encontrar un share y a que la red encuentre un bloque."
+        ],
+        "src": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": null,
+        "diskGB": null,
+        "storageType": null,
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": false,
+        "uptimePct": null,
+        "notes": [
+          "P2Pool necesita 0,5 GB de disco y 2,6 GB de RAM (0,6 GB en modo ligero); súmalos a los del nodo de Monero.",
+          "Si tu subida es menor de 10 Mbit, P2Pool recomienda usar menos conexiones (--out-peers 8 --in-peers 16).",
+          "Se puede usar un nodo podado (3–4 veces menos disco).",
+          "Los puertos 18080 y 37889 se recomiendan abiertos, pero no son obligatorios: pueden bastar las conexiones salientes."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "XMR"
+        ],
+        "what": "XMR por bloques encontrados. Con P2Pool no hay saldo pendiente: se paga a tu cartera cuando se encuentra un bloque y tienes shares en la ventana PPLNS.",
+        "confirmed": true,
+        "howCalculated": "PPLNS en P2Pool (comisión 0 %, pago mínimo 0,00027 XMR). En solitario es una lotería: según la documentación oficial, con poco hashrate puede tardar meses en encontrarse un bloque.",
+        "distribution": "Pago directo a tu cartera al encontrarse un bloque.",
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s1",
+          "s2"
+        ]
+      },
+      "costs": {
+        "powerNote": "La minería con CPU mantiene el procesador cargado de forma sostenida: la electricidad es el costo principal y depende de tu equipo y del precio del kWh. Usa la calculadora con tu consumo medido; la ficha no publica una cifra.",
+        "bandwidth": "El nodo de Monero consume ancho de banda y disco; los valores exactos no se verificaron.",
+        "hardware": "Ninguno adicional.",
+        "servers": null,
+        "other": null,
+        "src": [
+          "s2"
+        ]
+      },
+      "evidence": {
+        "team": "partial",
+        "teamNote": "Proyecto comunitario: el sitio oficial aclara que el Monero Project no respalda ningún pool, software o hardware concreto.",
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 3,
+        "utility": 6,
+        "utilityNote": "Aporta seguridad a una red de prueba de trabajo descentralizada; el valor de lo minado depende del mercado de XMR.",
+        "src": [
+          "s1",
+          "s4"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "low",
+            "code": "public-wallet",
+            "text": "Las direcciones de cartera son públicas en P2Pool: P2Pool recomienda crear una cartera nueva solo para minar.",
+            "src": [
+              "s2"
+            ]
+          }
+        ],
+        "permissions": "XMRig pide, en Windows, el privilegio SeLockMemoryPrivilege para usar huge pages (puede requerir ejecutar una vez como administrador).",
+        "dataShared": "Tu dirección de cartera queda pública en P2Pool."
+      },
+      "discrepancies": [],
+      "strengths": [
+        "Funciona en Windows con hardware convencional",
+        "Algoritmo resistente a ASIC (según la documentación oficial)",
+        "Sin inversión inicial ni cuenta",
+        "Código abierto"
+      ],
+      "weaknesses": [
+        "Con poco hashrate los pagos pueden tardar semanas",
+        "La electricidad puede superar lo minado",
+        "Configuración técnica (nodo, P2Pool, XMRig)"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://www.getmonero.org/get-started/mining/"
+        ],
+        "githubRepo": "xmrig/xmrig",
+        "newsKeywords": [
+          "Monero",
+          "XMR"
+        ],
+        "officialDomains": [
+          "getmonero.org",
+          "xmrig.com",
+          "p2pool.io"
+        ]
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.getmonero.org/get-started/mining/",
+          "title": "Monero — Mining Monero (sitio oficial)",
+          "consulted": "2026-11-28",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://p2pool.io/",
+          "title": "P2Pool — pool descentralizado de Monero (requisitos y FAQ)",
+          "consulted": "2026-11-28",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://xmrig.com/docs/miner/hugepages",
+          "title": "XMRig — Huge Pages (configuración en Windows)",
+          "consulted": "2026-11-28",
+          "kind": "docs"
+        },
+        {
+          "id": "s4",
+          "url": "https://xmrig.com/",
+          "title": "XMRig — sitio oficial",
+          "consulted": "2026-11-28",
+          "kind": "official"
         }
       ]
     }

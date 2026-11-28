@@ -1,6 +1,6 @@
 // Validación de data/projects.json. El recolector no publica nada si hay errores.
 
-export const CATEGORIES = ['bandwidth', 'gpu', 'cpu', 'ai-data', 'storage', 'nodes', 'testnets', 'other'];
+export const CATEGORIES = ['bandwidth', 'gpu', 'cpu', 'ai-data', 'storage', 'nodes', 'testnets', 'mining', 'other'];
 export const STATUSES = ['upcoming', 'waitlist', 'testnet', 'mainnet', 'points', 'rewards', 'token', 'ended', 'suspended', 'inactive', 'discontinued'];
 const OS = ['yes', 'no', 'wsl', 'vm', 'unknown'];
 const METHODS = ['desktop-app', 'extension', 'docker', 'cli', 'server', 'hardware', 'mobile'];

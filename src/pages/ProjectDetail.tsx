@@ -1,8 +1,10 @@
+import { LIFECYCLE, REWARD_CLASS, lifecycleOf, rewardClassOf, needsHardwarePurchase } from '../lib/classify';
 import { useState } from 'react';
 import { useData } from '../lib/data';
 import { actions, usePersonal } from '../lib/store';
 import { CATEGORY, COMPAT, METHOD, OS_LABEL, STATUS, TIER, WATCH } from '../lib/labels';
-import { insights } from '../lib/scoring';
+import { checkLinks, LINK_LABEL } from '../lib/security';
+import { insights, sourceStats } from '../lib/scoring';
 import type { WatchStatus } from '../lib/types';
 import { fmtDate, fmtDateTime, fmtNum, fmtPrice, hostOf, relative } from '../lib/format';
 import { Icon } from '../components/Icon';
@@ -18,6 +20,7 @@ export function ProjectDetail({ id }: { id: string }) {
   const { p, s, score, verdict, compat } = e;
   const w = personal.watch[p.id];
   const ins = insights(p, s);
+  const ss = sourceStats(p);
   const projectEvents = events.filter((ev) => ev.projectId === p.id);
   const r = p.requirements;
   const pa = p.participation;
@@ -125,6 +128,9 @@ export function ProjectDetail({ id }: { id: string }) {
               <div className="kpi-line"><span className="muted">Precio</span><span className="mono">{fmtPrice(s?.market?.priceUsd)}</span></div>
               {s?.market?.change7d != null && <div className="kpi-line"><span className="muted">Variación 7 días</span><span className="mono" style={{ color: s.market.change7d >= 0 ? 'var(--green)' : 'var(--red)' }}>{fmtNum(s.market.change7d, 1)} %</span></div>}
               <div className="kpi-line"><span className="muted">Windows</span><span>{OS_LABEL[pa.os.windows]}</span></div>
+              <div className="kpi-line"><span className="muted">Fase</span><span>{LIFECYCLE[lifecycleOf(p)].label}</span></div>
+              <div className="kpi-line"><span className="muted">Tipo de recompensa</span><span>{REWARD_CLASS[rewardClassOf(p)].label}</span></div>
+              <div className="kpi-line"><span className="muted">¿Comprar hardware?</span><span>{needsHardwarePurchase(p) ? 'Sí, hardware dedicado o de servidor' : pa.gpu === 'required' ? 'Solo si no tienes la GPU exigida' : 'No, basta una PC normal'}</span></div>
               <div className="kpi-line"><span className="muted">Inversión inicial</span><span>{{ none: 'Ninguna', small: 'Pequeña', large: 'Alta', license: 'Licencia', unknown: 'Desconocida' }[pa.upfront]}</span></div>
               <div className="kpi-line"><span className="muted">Staking</span><span>{{ none: 'No', optional: 'Opcional', required: 'Obligatorio', unknown: 'Desconocido' }[pa.staking]}</span></div>
               {p.token.note && <p className="tiny muted" style={{ marginTop: 8 }}>{p.token.note}</p>}
@@ -245,7 +251,7 @@ export function ProjectDetail({ id }: { id: string }) {
               <div key={c.key} className="crit">
                 <div>
                   <div style={{ fontWeight: 550 }}>{c.label}</div>
-                  <div className="tiny muted">{c.reasons.slice(0, 3).join(' · ')}</div>
+                  <div className="tiny muted">{c.reasons.join(' · ')}</div>
                 </div>
                 <div className="bar"><span style={{ width: `${(c.points / c.max) * 100}%` }} /></div>
                 <div className="mono small" style={{ textAlign: 'right' }}>{fmtNum(c.points, 1)}/{c.max}</div>
@@ -259,6 +265,28 @@ export function ProjectDetail({ id }: { id: string }) {
               <div className="bar" style={{ marginTop: 10 }}><span style={{ width: `${(1 - score.unknownRatio) * 100}%` }} /></div>
               <p className="tiny faint" style={{ marginTop: 6 }}>Datos conocidos: {Math.round((1 - score.unknownRatio) * 100)} %</p>
             </div>
+            <div className="card">
+              <h3>Por qué sube o baja</h3>
+              <ul className="list-dots small" style={{ marginTop: 6 }}>
+                {score.criteria.filter((c) => c.points / c.max >= 0.75).map((c) => <li key={c.key}><span className="tri-yes">Suma</span> · {c.label}: {c.reasons[0]}</li>)}
+                {score.criteria.filter((c) => c.points / c.max <= 0.4).map((c) => <li key={c.key}><span className="tri-no">Resta</span> · {c.label}: {c.reasons[c.reasons.length - 1] ?? 'sin datos'}</li>)}
+              </ul>
+            </div>
+            <div className="card">
+              <h3>Evidencias utilizadas</h3>
+              <div className="kpi-line"><span className="muted">Fuentes de la ficha</span><span>{ss.total} ({ss.primary} oficiales o técnicas)</span></div>
+              <div className="kpi-line"><span className="muted">Consulta más reciente</span><span>{ss.newestDays === null ? '—' : `hace ${ss.newestDays} días`}</span></div>
+              <div className="kpi-line"><span className="muted">Consulta más antigua</span><span>{ss.oldestDays === null ? '—' : `hace ${ss.oldestDays} días`}</span></div>
+              <div className="kpi-line"><span className="muted">Señales automáticas</span><span>{[s?.site && 'sitio', s?.github && 'código', s?.feed && 'blog', s?.market && 'mercado', s?.watch?.length ? 'páginas vigiladas' : null].filter(Boolean).join(', ') || 'ninguna'}</span></div>
+            </div>
+            <div className="card">
+              <h3>Calidad no es rentabilidad</h3>
+              <p className="small muted" style={{ marginTop: 6 }}>Esta puntuación mide transparencia, actividad y facilidad. No incluye cuánto podrías ganar ni si encaja con tu equipo: eso se calcula aparte.</p>
+              <div className="row wrap" style={{ marginTop: 8 }}>
+                {e.compat && <Badge tone={COMPAT[e.compat.result].tone} icon="monitor">Mi PC: {COMPAT[e.compat.result].label}</Badge>}
+                <a className="btn sm" href={`#/calculadora?p=${p.id}`}><Icon name="calc" /> Estimar costos</a>
+              </div>
+            </div>
             <Notice kind="info">La utilidad y la calidad de la documentación son valoraciones del revisor, justificadas en la ficha. El resto se calcula con datos verificables y señales automáticas. La puntuación no predice rentabilidad.</Notice>
           </aside>
         </div>
@@ -266,6 +294,20 @@ export function ProjectDetail({ id }: { id: string }) {
 
       {tab === 'seguridad' && (
         <div className="grid g2">
+          <div className="card" style={{ gridColumn: '1 / -1' }}>
+            <h2 style={{ marginBottom: 6 }}>Verificación de enlaces oficiales</h2>
+            <p className="small muted" style={{ marginBottom: 10 }}>Comparación local con el dominio oficial de la ficha. No abre ni descarga nada. Un enlace que no coincide no es necesariamente malo, pero conviene confirmarlo en el sitio oficial.</p>
+            {checkLinks(p).map((c) => (
+              <div key={c.key} className="kpi-line" style={{ alignItems: 'flex-start' }}>
+                <span className="row" style={{ gap: 8, flexWrap: 'wrap' }}>
+                  <Badge tone={({ official: 'green', github: 'blue', social: 'amber', other: 'muted', risky: 'red' } as const)[c.verdict]}>{({ official: 'Oficial', github: 'GitHub', social: 'Red social', other: 'Otro dominio', risky: 'Sospechoso' } as const)[c.verdict]}</Badge>
+                  <ExtLink href={c.url}>{LINK_LABEL[c.key] ?? c.key}</ExtLink>
+                  <span className="mono tiny faint">{c.host}</span>
+                </span>
+                <span className="tiny muted" style={{ maxWidth: 420, textAlign: 'right' }}>{c.text}</span>
+              </div>
+            ))}
+          </div>
           <div className="card">
             <h2 style={{ marginBottom: 10 }}>Riesgos</h2>
             {ins.risks.length ? ins.risks.map((x) => (

@@ -5,6 +5,7 @@ import { CATEGORY, CATEGORY_ORDER, COMPAT, STATUS, TIER } from '../lib/labels';
 import { useRoute, setQuery } from '../lib/router';
 import { norm, daysAgo } from '../lib/format';
 import { usePersonal } from '../lib/store';
+import { LIFECYCLE, LIFECYCLE_ORDER, REWARD_CLASS, investmentOf, lifecycleOf, rewardClassOf, type Lifecycle, type RewardClass } from '../lib/classify';
 import { ProjectCard } from './ProjectCard';
 import { Empty, Badge } from './ui';
 import { Icon } from './Icon';
@@ -24,6 +25,11 @@ export function ProjectList({ items, fixedCategory }: { items: Enriched[]; fixed
   const discovered = query.get('desde') ?? '';
   const windows = query.get('windows') === '1';
   const free = query.get('gratis') === '1';
+  const fase = (query.get('fase') as Lifecycle | null) ?? '';
+  const cobro = (query.get('cobro') as RewardClass | null) ?? '';
+  const inv = query.get('inv') ?? '';
+  const conf = query.get('conf') ?? '';
+  const gpu = query.get('gpu') ?? '';
   const sort = (query.get('orden') as Sort) ?? 'score';
 
   const filtered = useMemo(() => {
@@ -36,6 +42,11 @@ export function ProjectList({ items, fixedCategory }: { items: Enriched[]; fixed
     }
     if (status) list = list.filter((e) => e.p.status.includes(status));
     if (tier) list = list.filter((e) => e.p.rewards.tier === tier);
+    if (fase) list = list.filter((e) => lifecycleOf(e.p) === fase);
+    if (cobro) list = list.filter((e) => rewardClassOf(e.p) === cobro);
+    if (inv) list = list.filter((e) => investmentOf(e.p) === inv);
+    if (conf) list = list.filter((e) => e.score.confidence === conf);
+    if (gpu) list = list.filter((e) => (gpu === 'req' ? e.p.participation.gpu === 'required' : e.p.participation.gpu !== 'required'));
     if (minScore) list = list.filter((e) => e.score.total >= minScore);
     if (compat) list = list.filter((e) => e.compat?.result === compat);
     if (windows) list = list.filter((e) => e.p.participation.os.windows === 'yes');
@@ -50,9 +61,9 @@ export function ProjectList({ items, fixedCategory }: { items: Enriched[]; fixed
     else if (sort === 'compat') sorted.sort((a, b) => (a.compat ? COMPAT[a.compat.result].rank : 9) - (b.compat ? COMPAT[b.compat.result].rank : 9) || b.score.total - a.score.total);
     else sorted.sort((a, b) => b.score.total - a.score.total);
     return sorted;
-  }, [items, fixedCategory, cat, q, status, tier, minScore, compat, windows, free, discovered, sort]);
+  }, [items, fixedCategory, fase, cobro, inv, conf, gpu, cat, q, status, tier, minScore, compat, windows, free, discovered, sort]);
 
-  const active = [q, cat, status, tier, minScore ? 'x' : '', compat, discovered, windows ? 'x' : '', free ? 'x' : ''].filter(Boolean).length;
+  const active = [fase, cobro, inv, conf, gpu, q, cat, status, tier, minScore ? 'x' : '', compat, discovered, windows ? 'x' : '', free ? 'x' : ''].filter(Boolean).length;
 
   return (
     <div className="stack-lg">
@@ -86,6 +97,47 @@ export function ProjectList({ items, fixedCategory }: { items: Enriched[]; fixed
                 </select>
               </div>
             )}
+            <div className="field">
+              <label htmlFor="f-fase">Fase del proyecto</label>
+              <select id="f-fase" className="input" value={fase} onChange={(e) => setQuery({ fase: e.target.value })}>
+                <option value="">Todos</option>
+                {LIFECYCLE_ORDER.map((k) => <option key={k} value={k}>{LIFECYCLE[k].label}</option>)}
+              </select>
+            </div>
+            <div className="field">
+              <label htmlFor="f-cobro">Tipo de recompensa</label>
+              <select id="f-cobro" className="input" value={cobro} onChange={(e) => setQuery({ cobro: e.target.value })}>
+                <option value="">Todos</option>
+                {(Object.keys(REWARD_CLASS) as RewardClass[]).map((k) => <option key={k} value={k}>{REWARD_CLASS[k].label}</option>)}
+              </select>
+            </div>
+            <div className="field">
+              <label htmlFor="f-inv">Inversión inicial</label>
+              <select id="f-inv" className="input" value={inv} onChange={(e) => setQuery({ inv: e.target.value })}>
+                <option value="">Todos</option>
+                <option value="none">Sin inversión</option>
+                <option value="small">Pequeña</option>
+                <option value="large">Importante (licencia, staking, hardware)</option>
+                <option value="unknown">Sin información</option>
+              </select>
+            </div>
+            <div className="field">
+              <label htmlFor="f-conf">Nivel de confianza</label>
+              <select id="f-conf" className="input" value={conf} onChange={(e) => setQuery({ conf: e.target.value })}>
+                <option value="">Todos</option>
+                <option value="alto">Alto</option>
+                <option value="medio">Medio</option>
+                <option value="bajo">Bajo</option>
+              </select>
+            </div>
+            <div className="field">
+              <label htmlFor="f-gpu">GPU</label>
+              <select id="f-gpu" className="input" value={gpu} onChange={(e) => setQuery({ gpu: e.target.value })}>
+                <option value="">Todos</option>
+                <option value="req">Requiere GPU</option>
+                <option value="nogpu">Sin GPU obligatoria</option>
+              </select>
+            </div>
             <div className="field">
               <label htmlFor="f-st">Estado</label>
               <select id="f-st" className="input" value={status} onChange={(e) => setQuery({ estado: e.target.value })}>
@@ -128,7 +180,7 @@ export function ProjectList({ items, fixedCategory }: { items: Enriched[]; fixed
             </div>
             {active > 0 && (
               <div className="field" style={{ justifyContent: 'flex-end' }}>
-                <button className="btn ghost sm" onClick={() => setQuery({ q: null, cat: null, estado: null, recompensa: null, min: null, compat: null, desde: null, windows: null, gratis: null })}>
+                <button className="btn ghost sm" onClick={() => setQuery({ q: null, cat: null, estado: null, recompensa: null, min: null, compat: null, desde: null, windows: null, gratis: null, fase: null, cobro: null, inv: null, conf: null, gpu: null })}>
                   <Icon name="x" /> Quitar filtros
                 </button>
               </div>

@@ -36,6 +36,11 @@ export const CATEGORY: Record<CategoryId, { label: string; short: string; path: 
     blurb: 'Programas sin token o con incentivos en puntos. Alto riesgo de que nunca haya pago.',
     evaluate: ['Estado de la testnet', 'Sistema de puntos', 'Costes de participar', 'Actividad del proyecto', 'Riesgo de no recibir nada'],
   },
+  mining: {
+    label: 'Minería', short: 'Minería', path: 'mining', color: 'var(--yellow, #e3b341)',
+    blurb: 'Minería tradicional (PoW) y alternativas: prueba de investigación, de espacio o de trabajo útil con equipo propio.',
+    evaluate: ['Hashrate y eficiencia del equipo', 'Consumo eléctrico frente al precio del kWh', 'Dificultad y recompensa por bloque', 'Hardware necesario (CPU, GPU o ASIC)', 'Pools y comisiones', 'Retiro y liquidez'],
+  },
   other: {
     label: 'Otras oportunidades', short: 'Otras', path: 'other', color: 'var(--muted)',
     blurb: 'Modelos de participación que no encajan en las categorías anteriores.',
@@ -43,7 +48,7 @@ export const CATEGORY: Record<CategoryId, { label: string; short: string; path: 
   },
 };
 
-export const CATEGORY_ORDER: CategoryId[] = ['bandwidth', 'gpu', 'cpu', 'ai-data', 'storage', 'nodes', 'testnets', 'other'];
+export const CATEGORY_ORDER: CategoryId[] = ['bandwidth', 'gpu', 'cpu', 'ai-data', 'storage', 'nodes', 'testnets', 'mining', 'other'];
 
 export const STATUS: Record<StatusId, { label: string; tone: 'green' | 'blue' | 'violet' | 'amber' | 'red' | 'muted' }> = {
   upcoming: { label: 'Upcoming', tone: 'muted' },

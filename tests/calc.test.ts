@@ -45,3 +45,35 @@ describe('calculadora', () => {
     expect(ratesMonthly([{ value: 1.35, per: 'TB-mes' }, { value: 1, per: 'TB' }], [2, 0.5])).toBeCloseTo(3.2);
   });
 });
+
+import { calcMode, convertMoney } from '../src/lib/calc';
+
+describe('calculadora ampliada', () => {
+  it('descuenta comisiones y retiros del resultado neto', () => {
+    const o = calculate({ ...base, feePct: 10, withdrawalFee: 1, withdrawalsPerMonth: 2, days: 30 });
+    expect(o.feesPeriod).toBeCloseTo(o.rewardPeriod! * 0.1 + 2, 6);
+    expect(o.profitPeriod).toBeCloseTo(o.rewardPeriod! - o.feesPeriod - o.costPeriod, 6);
+  });
+  it('calcula el periodo de recuperación solo con resultado neto positivo', () => {
+    const o = calculate({ ...base, rewardPerDay: 1000, upfront: 100 });
+    expect(o.paybackDays).toBe(Math.ceil(100 / o.netDay!));
+    const neg = calculate({ ...base, rewardPerDay: 0.001, upfront: 100 });
+    expect(neg.paybackDays).toBeNull();
+    expect(neg.notes.join(' ')).toMatch(/no se recupera/);
+  });
+  it('sin recompensa monetaria no hay recuperación', () => {
+    const o = calculate({ ...base, rewardKind: 'points', rewardUnit: 'points', upfront: 50 });
+    expect(o.paybackDays).toBeNull();
+    expect(o.profitPeriod).toBeNull();
+  });
+  it('convierte RD$ y USD solo con la tasa del usuario', () => {
+    expect(convertMoney(10, 'USD', 'DOP', 60)).toBe(600);
+    expect(convertMoney(600, 'DOP', 'USD', 60)).toBe(10);
+    expect(convertMoney(5, 'USD', 'USD', null)).toBe(5);
+    expect(convertMoney(5, 'USD', 'DOP', null)).toBeNull();
+    expect(convertMoney(5, 'USD', 'DOP', 0)).toBeNull();
+  });
+  it('clasifica los casos A–D', () => {
+    expect([calcMode('confirmed'), calcMode('estimate'), calcMode('points'), calcMode('airdrop')]).toEqual(['A', 'B', 'C', 'D']);
+  });
+});

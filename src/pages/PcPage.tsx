@@ -121,7 +121,21 @@ export function PcPage() {
             {field('Bajada (Mbps)', 'downloadMbps', { type: 'number', placeholder: '300' })}
             {field('País', 'country', { placeholder: 'Ej.: México' })}
             {field('Precio de la electricidad (por kWh)', 'kwhPrice', { type: 'number', step: '0.001', placeholder: '0.15', hint: 'Lo usa la calculadora' })}
-            {field('Moneda', 'currency', { placeholder: 'USD' })}
+            <div className="field">
+              <label htmlFor="pc-currency">Moneda del kWh</label>
+              <select id="pc-currency" className="input" value={pc.currency === 'DOP' ? 'DOP' : 'USD'} onChange={(e) => set('currency', e.target.value)}>
+                <option value="DOP">RD$ (peso dominicano)</option><option value="USD">USD</option>
+              </select>
+            </div>
+            {field('Tasa de cambio (RD$ por 1 USD)', 'fxDop', { type: 'number', step: '0.01', placeholder: 'Tu tasa del día', hint: 'Escríbela tú: la app no inventa tipos de cambio' })}
+            {field('Consumo adicional al participar (W)', 'watts', { type: 'number', placeholder: '60', hint: 'Mídelo con un enchufe medidor' })}
+            <div className="field">
+              <label htmlFor="pc-connection">Tipo de conexión</label>
+              <select id="pc-connection" className="input" value={pc.connection} onChange={(e) => set('connection', e.target.value as PcSpecs['connection'])}>
+                <option value="">Elegir…</option><option value="fiber">Fibra óptica</option><option value="cable">Cable / coaxial</option><option value="dsl">DSL</option><option value="wireless">Radio / inalámbrica fija</option><option value="mobile">Datos móviles</option><option value="satellite">Satelital</option>
+              </select>
+            </div>
+            {field('% de ancho de banda que compartirías', 'bandwidthSharePct', { type: 'number', placeholder: '30', hint: 'De tu subida disponible' })}
           </div>
           <div className="row wrap" style={{ marginTop: 14, justifyContent: 'flex-end' }}>
             {saved && <span className="small" style={{ color: 'var(--green)' }}>Guardado. Resultados actualizados abajo.</span>}

@@ -71,5 +71,20 @@
     "candidateRetentionDays": 120,
     "maxEvents": 600,
     "maxRuns": 52
+  },
+  "defillama": {
+    "enabled": true,
+    "categories": [
+      "DePIN",
+      "Decentralized AI",
+      "Mining Pools"
+    ],
+    "maxItems": 80,
+    "_doc": "Fuente adicional que no depende de que exista token. DePINscan no ofrece API pública gratuita (comprobado), por eso no se usa."
+  },
+  "telegram": {
+    "_doc": "Tipos de alerta que se envían por Telegram. Vacío = todos menos prensa. También se puede fijar con la variable TELEGRAM_ALERT_TYPES (lista separada por comas).",
+    "types": [],
+    "onlyVerified": false
   }
 }

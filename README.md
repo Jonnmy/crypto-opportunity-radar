@@ -2,7 +2,7 @@
 
 Radar personal para descubrir, investigar, comparar y vigilar proyectos de **DePIN, minería y cómputo** en los que se puede participar con recursos propios (ancho de banda, GPU, CPU, almacenamiento, nodos, testnets y programas de puntos), con prioridad en PCs con **Windows**.
 
-- **23 fichas verificadas a mano**, cada dato clave con su fuente oficial y fecha de consulta.
+- **24 fichas verificadas a mano**, cada dato clave con su fuente oficial y fecha de consulta.
 - **Descubrimiento automático** semanal (completo) y diario (ligero) desde CoinGecko, GitHub, prensa cripto y los blogs oficiales.
 - **Puntuación 0–100** transparente, con confianza, desglose, fortalezas, debilidades y riesgos.
 - **Compatibilidad con tu PC**, **calculadora** de costos y recompensas, **watchlist**, **alertas**.
@@ -76,6 +76,7 @@ Las claves **solo** se configuran como variables de entorno o como secretos del 
 | `COINGECKO_API_KEY` | Clave *Demo* gratuita de CoinGecko, con más margen de cuota | Funciona con la API pública, más lenta |
 | `COINGECKO_PRO=1` | Usar la API Pro si tu clave es de pago | — |
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Resumen de novedades por Telegram en cada ejecución | Solo hay alertas dentro de la app |
+| `TELEGRAM_ALERT_TYPES` | Tipos de alerta que se envían por Telegram, separados por comas (por ejemplo `token-launch,testnet-open,suspicious`). En GitHub: *Settings → Secrets and variables → Actions → Variables*. Vacío = todos menos prensa | Se envían todos |
 
 En local, define las variables en la terminal antes de recopilar:
 
@@ -98,6 +99,7 @@ $env:COINGECKO_API_KEY = "tu-clave"; npm run collect
 | CoinGecko (proyectos seguidos) | Precio, y si la ficha del token enlaza al dominio oficial (detecta tokens falsos) |
 | CoinGecko (búsqueda) | Token lanzado de un proyecto que aún no tenía token |
 | CoinGecko (categoría DePIN) | Tokens nuevos en la categoría, comparados con una línea base |
+| DefiLlama (categorías DePIN, IA descentralizada y pools de minería) | Protocolos nuevos **aunque no tengan token en CoinGecko**. DePINscan no ofrece API pública gratuita, por eso no se usa |
 | GitHub (búsqueda) | Repositorios nuevos de nodos, provers y workers. Excluye bots de farmeo |
 | Prensa (The Block, Cointelegraph, CoinDesk, Decrypt, Google News) | Titulares sobre testnets, nodos y redes DePIN |
 
@@ -106,7 +108,21 @@ Cada novedad se clasifica como proyecto nuevo, nueva campaña, testnet abierta, 
 - Las detectadas por reglas o por prensa aparecen como **«sin verificar»**.
 - Cada evento tiene un identificador estable, así que no se duplica entre ejecuciones.
 
+**Antes/después:** cada alerta guarda qué cambió (valor anterior y nuevo, cuando se conoce: dominio, estado del sitio, repositorio, token…). Si una página vigilada vuelve a cambiar en menos de 3 días no se repite el aviso. En la app puedes silenciar tipos de alerta (Alertas → Tipos de alerta); para Telegram, usa `data/sources.json → telegram.types` o `TELEGRAM_ALERT_TYPES`.
+
+Los enlaces descubiertos reciben avisos de dominio (redes sociales, dominios desechables, gancho de phishing, IP). **Nada se descarga ni se ejecuta.**
+
 Los **candidatos** (proyectos nuevos que no tienen ficha) aparecen en **Nuevos descubrimientos**. No se convierten en fichas automáticamente: una ficha exige revisar fuentes oficiales. Así se evita inventar datos.
+
+## 4b. Clasificación, filtros y calculadora
+
+- **Fase** (derivada de los estados de la ficha): confirmado y activo · en testnet · fase de puntos · anunciado · inactivo o cerrado · información insuficiente.
+- **Tipo de recompensa**: ingresos verificables (pagos con tarifas o datos publicados) · tokens · solo puntos · airdrop potencial · sin información.
+- **Categorías**: ancho de banda, GPU, CPU, IA y datos, almacenamiento, nodos, testnets y puntos, **minería**, otras. Puntos y airdrops se filtran por *tipo de recompensa*.
+- **Filtros**: categoría, estado, fase, tipo de recompensa, inversión inicial, GPU, confianza, compatibilidad con tu PC, Windows, fecha de descubrimiento.
+- **Calculadora** (casos A–D): electricidad en **RD$/kWh o USD/kWh**, con la tasa RD$/USD que escribes tú (la app no inventa tipos de cambio), inversión inicial, comisiones, costo y número de retiros, y periodo de recuperación solo cuando hay recompensa con valor monetario. Los puntos y airdrops nunca se convierten en dinero.
+- **Perfil de PC**: sistema, CPU, RAM, GPU, VRAM, disco, tipo de conexión, velocidad y % de ancho de banda a compartir, consumo adicional.
+- **Puntuación**: la calidad (transparencia, actividad, facilidad…) está separada de la rentabilidad y del encaje con tu PC; en cada ficha ves el desglose, las evidencias y por qué sube o baja.
 
 ## 5. Datos y estructura
 

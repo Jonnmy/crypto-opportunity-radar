@@ -10,7 +10,7 @@ import { Badge, Empty, ExtLink, Logo, Notice, PageHead } from '../components/ui'
 import { EventRow } from './Alerts';
 
 const CHANGE_TYPES: EventType[] = ['testnet-open', 'new-campaign', 'rewards-start', 'token-launch', 'campaign-closed', 'registration-open', 'status-change', 'points-change'];
-const SOURCE_LABEL: Record<Candidate['source'], string> = { coingecko: 'CoinGecko', github: 'GitHub', news: 'Prensa', feed: 'Blog oficial' };
+const SOURCE_LABEL: Record<Candidate['source'], string> = { coingecko: 'CoinGecko', github: 'GitHub', news: 'Prensa', feed: 'Blog oficial', defillama: 'DefiLlama' };
 
 export function Discoveries() {
   const { discoveries, events, radar } = useData();
@@ -63,7 +63,7 @@ export function Discoveries() {
           <div className="stack">
             <div className="row wrap">
               <div className="chips">
-                {['', 'news', 'github', 'coingecko'].map((s) => (
+                {['', 'news', 'github', 'defillama', 'coingecko'].map((s) => (
                   <button key={s} className={`chip${source === s ? ' on' : ''}`} onClick={() => setSource(s)}>{s ? SOURCE_LABEL[s as Candidate['source']] : 'Todas las fuentes'}</button>
                 ))}
               </div>

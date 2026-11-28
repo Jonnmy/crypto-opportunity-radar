@@ -1,8 +1,141 @@
 {
-  "generatedAt": "2026-11-28T21:21:47.569Z",
+  "generatedAt": "2026-11-28T23:56:50.279Z",
   "baselineAt": "2026-11-26T00:53:47.355Z",
-  "lastRunAt": "2026-11-28T21:21:30.130Z",
+  "lastRunAt": "2026-11-28T23:56:50.278Z",
   "candidates": [
+    {
+      "key": "dl:alaya-ai",
+      "name": "Alaya AI",
+      "source": "defillama",
+      "sourceName": "DefiLlama · Decentralized AI",
+      "url": "https://www.aialaya.io/#/",
+      "baseline": true,
+      "evidence": "Protocolo listado en DefiLlama (categoría «Decentralized AI»). Alaya AI is an open, composable Web3 data sampling and auto-labelling AI infrastructure powered by distributed communities.",
+      "guessCategory": "ai-data",
+      "warnings": [
+        "Estar en DefiLlama no implica que exista una forma de participar con tu PC ni que sea legítimo."
+      ],
+      "extra": {
+        "category": "Decentralized AI",
+        "listedAt": null,
+        "chain": null,
+        "symbol": "AGT",
+        "geckoId": "alaya-ai"
+      },
+      "firstSeen": "2026-11-28T23:50:51.316Z",
+      "lastSeen": "2026-11-28T23:50:51.316Z"
+    },
+    {
+      "key": "dl:antseed",
+      "name": "Antseed",
+      "source": "defillama",
+      "sourceName": "DefiLlama · Decentralized AI",
+      "url": "https://antseed.com/",
+      "baseline": true,
+      "evidence": "Protocolo listado en DefiLlama (categoría «Decentralized AI», desde 2026-09-20). A decentralized peer-to-peer marketplace where buyers purchase AI inference and other AI services directly from independent providers, with payments settled in",
+      "guessCategory": "ai-data",
+      "warnings": [
+        "Estar en DefiLlama no implica que exista una forma de participar con tu PC ni que sea legítimo."
+      ],
+      "extra": {
+        "category": "Decentralized AI",
+        "listedAt": "2026-09-20",
+        "chain": "Base",
+        "symbol": "ANTS",
+        "geckoId": "antseed"
+      },
+      "firstSeen": "2026-11-28T23:50:51.316Z",
+      "lastSeen": "2026-11-28T23:50:51.316Z"
+    },
+    {
+      "key": "dl:chutes",
+      "name": "Chutes",
+      "source": "defillama",
+      "sourceName": "DefiLlama · Decentralized AI",
+      "url": "https://chutes.ai/",
+      "baseline": true,
+      "evidence": "Protocolo listado en DefiLlama (categoría «Decentralized AI», desde 2026-02-03). The Decentralized, Distributed Serverless AI Compute Platform",
+      "guessCategory": "ai-data",
+      "warnings": [
+        "Estar en DefiLlama no implica que exista una forma de participar con tu PC ni que sea legítimo."
+      ],
+      "extra": {
+        "category": "Decentralized AI",
+        "listedAt": "2026-02-03",
+        "chain": "Bittensor",
+        "symbol": "SN64",
+        "geckoId": "chutes"
+      },
+      "firstSeen": "2026-11-28T23:50:51.316Z",
+      "lastSeen": "2026-11-28T23:50:51.316Z"
+    },
+    {
+      "key": "dl:flock-io",
+      "name": "FLock.io",
+      "source": "defillama",
+      "sourceName": "DefiLlama · Decentralized AI",
+      "url": "https://www.flock.io/",
+      "baseline": true,
+      "evidence": "Protocolo listado en DefiLlama (categoría «Decentralized AI», desde 2026-01-27). FLock.io is a private AI training platform for training custom models with full data control.",
+      "guessCategory": "ai-data",
+      "warnings": [
+        "Estar en DefiLlama no implica que exista una forma de participar con tu PC ni que sea legítimo."
+      ],
+      "extra": {
+        "category": "Decentralized AI",
+        "listedAt": "2026-01-27",
+        "chain": "Base",
+        "symbol": "FLOCK",
+        "geckoId": "flock-2"
+      },
+      "firstSeen": "2026-11-28T23:50:51.316Z",
+      "lastSeen": "2026-11-28T23:50:51.316Z"
+    },
+    {
+      "key": "dl:openledger",
+      "name": "OpenLedger",
+      "source": "defillama",
+      "sourceName": "DefiLlama · Decentralized AI",
+      "url": "https://www.openledger.xyz/",
+      "baseline": true,
+      "evidence": "Protocolo listado en DefiLlama (categoría «Decentralized AI», desde 2025-12-30). OpenLedger is a blockchain platform for AI that enables on-chain training, deployment, and tracking of data, models, and agents. It provides verifiable attribut",
+      "guessCategory": "ai-data",
+      "warnings": [
+        "Estar en DefiLlama no implica que exista una forma de participar con tu PC ni que sea legítimo.",
+        "Dominio .xyz: terminación muy usada en sitios desechables; verifica que sea el oficial."
+      ],
+      "extra": {
+        "category": "Decentralized AI",
+        "listedAt": "2025-12-30",
+        "chain": "Multi-Chain",
+        "symbol": "OPEN",
+        "geckoId": "openledger-2"
+      },
+      "firstSeen": "2026-11-28T23:50:51.316Z",
+      "lastSeen": "2026-11-28T23:50:51.316Z"
+    },
+    {
+      "key": "dl:qubic-idle-compute",
+      "name": "Qubic Idle Compute",
+      "source": "defillama",
+      "sourceName": "DefiLlama · Mining Pools",
+      "url": "https://defillama.com/protocol/qubic-idle-compute",
+      "baseline": true,
+      "evidence": "Protocolo listado en DefiLlama (categoría «Mining Pools»). A mining pool for Monero that generates revenue from mining and directs the proceeds to token burns.",
+      "guessCategory": "cpu",
+      "warnings": [
+        "Estar en DefiLlama no implica que exista una forma de participar con tu PC ni que sea legítimo."
+      ],
+      "extra": {
+        "category": "Mining Pools",
+        "listedAt": null,
+        "chain": null,
+        "symbol": null,
+        "geckoId": null
+      },
+      "firstSeen": "2026-11-28T23:50:51.316Z",
+      "lastSeen": "2026-11-28T23:50:51.316Z"
+    },
     {
       "key": "news:a416ac82ea50e0",
       "name": "Flop Labs Pushes Back Testnet Launch Amid Final Preparations - Cryptonews.net",

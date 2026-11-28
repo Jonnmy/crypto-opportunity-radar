@@ -1,7 +1,9 @@
 import type { Enriched } from '../lib/data';
-import { CATEGORY, COMPAT, STATUS, TIER, WATCH, OS_LABEL } from '../lib/labels';
+import { CATEGORY, COMPAT, TIER, WATCH, OS_LABEL } from '../lib/labels';
 import { usePersonal } from '../lib/store';
 import { Badge, Logo, ScoreRing } from './ui';
+import { LIFECYCLE, REWARD_CLASS, lifecycleOf, rewardClassOf } from '../lib/classify';
+import { fmtDate } from '../lib/format';
 
 export function ProjectCard({ e, reason }: { e: Enriched; reason?: string }) {
   const { p, s, score, compat } = e;
@@ -9,6 +11,8 @@ export function ProjectCard({ e, reason }: { e: Enriched; reason?: string }) {
   const w = personal.watch[p.id];
   const cat = CATEGORY[p.category];
   const tier = TIER[p.rewards.tier];
+  const lc = lifecycleOf(p);
+  const rc = rewardClassOf(p);
   const high = p.security.flags.filter((f) => f.level === 'high').length;
   return (
     <a className="card pcard fade-in" href={`#/proyecto/${p.id}`}>
@@ -26,9 +30,8 @@ export function ProjectCard({ e, reason }: { e: Enriched; reason?: string }) {
       </div>
       <p className="tagline">{p.tagline}</p>
       <div className="chips">
-        {p.status.slice(0, 3).map((st) => (
-          <Badge key={st} tone={STATUS[st].tone}>{STATUS[st].label}</Badge>
-        ))}
+        <Badge tone={LIFECYCLE[lc].tone} title={LIFECYCLE[lc].help}>{LIFECYCLE[lc].label}</Badge>
+        <Badge tone={REWARD_CLASS[rc].tone} title={REWARD_CLASS[rc].help}>{REWARD_CLASS[rc].short}</Badge>
         <Badge tone={tier.tone} title={tier.help}>{tier.label}</Badge>
       </div>
       <div className="facts">
@@ -41,7 +44,7 @@ export function ProjectCard({ e, reason }: { e: Enriched; reason?: string }) {
         {compat && <Badge tone={COMPAT[compat.result].tone} icon="monitor">{COMPAT[compat.result].label}</Badge>}
         {w && <Badge tone={WATCH[w.status].tone} icon="star">{WATCH[w.status].label}</Badge>}
         {high > 0 && <Badge tone="red" icon="shield">{high} riesgo{high > 1 ? 's' : ''} alto{high > 1 ? 's' : ''}</Badge>}
-        <span className="tiny faint" style={{ marginLeft: 'auto' }}>Confianza {score.confidence}</span>
+        <span className="tiny faint" style={{ marginLeft: 'auto' }} title="Fecha de la última revisión de la ficha">Verificado {fmtDate(p.reviewedAt)} · confianza {score.confidence}</span>
       </div>
     </a>
   );

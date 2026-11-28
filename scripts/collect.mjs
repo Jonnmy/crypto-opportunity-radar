@@ -17,7 +17,7 @@ import {
   findFeedLinks, rootDomain, daysBetween, slug,
 } from './lib/util.mjs';
 import { validateCurated } from './lib/validate.mjs';
-import { classifyTitle, guessCategory, keywordRegex, eventId, EVENT_TITLES, looksLikeFarmingRepo } from './lib/detect.mjs';
+import { classifyTitle, guessCategory, keywordRegex, eventId, EVENT_TITLES, looksLikeFarmingRepo, domainWarnings } from './lib/detect.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'public', 'data');
@@ -100,7 +100,12 @@ async function main() {
   const runErrors = [];
   const knownEventIds = new Set(prevEvents.events.map((e) => e.id));
   const newEvents = [];
+  // Valor anterior y nuevo del cambio que describe el siguiente evento (se consume en addEvent).
+  let nextChange = null;
+  const setChange = (field, before, after) => { nextChange = { field, before: before ?? null, after: after ?? null }; };
   const addEvent = (type, projectId, key, detail, source, { verified = false, origin = 'auto', date = nowIso(), title } = {}) => {
+    const change = nextChange;
+    nextChange = null;
     const id = eventId(type, projectId, key);
     if (knownEventIds.has(id)) return;
     knownEventIds.add(id);
@@ -108,7 +113,7 @@ async function main() {
     newEvents.push({
       id, date, projectId, type,
       title: title || (pname ? `${pname}: ${EVENT_TITLES[type].toLowerCase()}` : EVENT_TITLES[type]),
-      detail, source, verified, origin,
+      detail, source, verified, origin, ...(change ? { change } : {}),
     });
   };
 
@@ -157,13 +162,13 @@ async function main() {
         const toRoot = rootDomain(r.url);
         const prevRoot = prev?.finalUrl ? rootDomain(prev.finalUrl) : fromRoot;
         if (toRoot && fromRoot && toRoot !== fromRoot && toRoot !== prevRoot) {
-          addEvent('status-change', p.id, 'redirect:' + toRoot, `El sitio oficial ahora redirige a ${toRoot}. Revisa si el proyecto cambió de nombre o de modelo.`, { name: 'Sitio oficial', url: p.links.website }, { verified: true });
+          setChange('Dominio del sitio oficial', prevRoot, toRoot); addEvent('status-change', p.id, 'redirect:' + toRoot, `El sitio oficial ahora redirige a ${toRoot}. Revisa si el proyecto cambió de nombre o de modelo.`, { name: 'Sitio oficial', url: p.links.website }, { verified: true });
         }
         if ((prev?.failStreak ?? 0) >= (T.siteFailStreakAlert ?? 2)) {
-          addEvent('site-recovered', p.id, 'up:' + now.slice(0, 10), 'El sitio oficial vuelve a responder.', { name: 'Sitio oficial', url: p.links.website }, { verified: true });
+          setChange('Sitio oficial', `Sin respuesta (${prev.failStreak} revisiones seguidas)`, 'Responde'); addEvent('site-recovered', p.id, 'up:' + now.slice(0, 10), 'El sitio oficial vuelve a responder.', { name: 'Sitio oficial', url: p.links.website }, { verified: true });
         }
       } else if (failStreak === (T.siteFailStreakAlert ?? 2)) {
-        addEvent('site-down', p.id, 'down:' + now.slice(0, 10), `El sitio oficial no responde en ${failStreak} revisiones seguidas (${r.error}). Puede ser temporal o una señal de abandono.`, { name: 'Sitio oficial', url: p.links.website }, { verified: true });
+        setChange('Sitio oficial', prev?.lastOkAt ? `Respondía (última vez ${prev.lastOkAt.slice(0, 10)})` : 'Sin dato previo', `Sin respuesta: ${r.error}`); addEvent('site-down', p.id, 'down:' + now.slice(0, 10), `El sitio oficial no responde en ${failStreak} revisiones seguidas (${r.error}). Puede ser temporal o una señal de abandono.`, { name: 'Sitio oficial', url: p.links.website }, { verified: true });
       }
     });
     if (okCount === 0) throw new Error('Ningún sitio respondió (¿sin conexión?)');
@@ -181,7 +186,7 @@ async function main() {
         ok++;
         signals[p.id].github = { repo: p.monitor.githubRepo, pushedAt: r.json.pushed_at, stars: r.json.stargazers_count, archived: !!r.json.archived, checkedAt: nowIso(), error: null };
         if (r.json.archived && !prev?.archived) {
-          addEvent('stale', p.id, 'archived:' + p.monitor.githubRepo, `El repositorio ${p.monitor.githubRepo} está archivado.`, { name: 'GitHub', url: `https://github.com/${p.monitor.githubRepo}` }, { verified: true });
+          setChange('Repositorio', 'Activo', 'Archivado'); addEvent('stale', p.id, 'archived:' + p.monitor.githubRepo, `El repositorio ${p.monitor.githubRepo} está archivado.`, { name: 'GitHub', url: `https://github.com/${p.monitor.githubRepo}` }, { verified: true });
         }
       } else {
         signals[p.id].github = { ...(prev || { repo: p.monitor.githubRepo, pushedAt: null, stars: null, archived: false }), checkedAt: nowIso(), error: r.error };
@@ -207,8 +212,11 @@ async function main() {
         const monitorable = text.length >= 300;
         const hash = sha256(text);
         const changed = prev?.hash && prev.monitorable && monitorable && prev.hash !== hash;
+        // Antirrepetición: si la misma página ya generó un aviso en los últimos 3 días, se actualiza el hash sin avisar otra vez.
+        const cooling = changed && prev.changedAt && Date.now() - Date.parse(prev.changedAt) < 3 * 86400000;
         entry = { url, ok: true, hash, length: text.length, monitorable, changedAt: changed ? now : prev?.changedAt ?? null, checkedAt: now };
-        if (changed) {
+        if (changed && !cooling) {
+          setChange('Contenido de la página (no se guarda el texto)', `${prev.length} caracteres · huella ${prev.hash.slice(0, 8)}`, `${text.length} caracteres · huella ${hash.slice(0, 8)}`);
           addEvent('requirements-change', p.id, 'watch:' + url + ':' + hash.slice(0, 12), 'Cambió el contenido de una página oficial vigilada (requisitos o condiciones). Revísala y actualiza la ficha si corresponde.', { name: 'Página oficial', url }, { verified: true });
         }
       } else {
@@ -239,7 +247,7 @@ async function main() {
         for (const it of items.filter((i) => i.date && i.date > since).slice(0, 10)) {
           const type = classifyTitle(`${it.title} ${it.summary}`);
           if (!type) continue;
-          addEvent(type, p.id, 'feed:' + it.link, `${it.title}`, { name: 'Blog oficial', url: it.link }, { verified: true, date: it.date });
+          setChange('Publicación oficial', null, it.title); addEvent(type, p.id, 'feed:' + it.link, `${it.title}`, { name: 'Blog oficial', url: it.link }, { verified: true, date: it.date });
         }
         signals[p.id].feed = { url: feedUrl, latestTitle: items[0].title, latestDate: items[0].date, latestLink: items[0].link, checkedAt: nowIso() };
       });
@@ -269,7 +277,7 @@ async function main() {
             homepage = homes[0] || null;
             homepageMatch = await homeMatches(p, homes);
             if (homepageMatch === false && prev?.homepageMatch !== false) {
-              addEvent('suspicious', p.id, 'cg-home:' + rootDomain(homepage), `La ficha de CoinGecko (${c.id}) enlaza a ${homepage}, que no coincide con el dominio oficial registrado. Comprueba que sea el mismo proyecto.`, { name: 'CoinGecko', url: `https://www.coingecko.com/en/coins/${c.id}` });
+              setChange('Web enlazada en CoinGecko', prev?.homepage ?? null, homepage); addEvent('suspicious', p.id, 'cg-home:' + rootDomain(homepage), `La ficha de CoinGecko (${c.id}) enlaza a ${homepage}, que no coincide con el dominio oficial registrado. Comprueba que sea el mismo proyecto.`, { name: 'CoinGecko', url: `https://www.coingecko.com/en/coins/${c.id}` });
             }
           }
         }
@@ -278,9 +286,7 @@ async function main() {
           priceUsd: c.current_price ?? null, marketCap: c.market_cap ?? null, rank: c.market_cap_rank ?? null,
           change7d: c.price_change_percentage_7d_in_currency ?? null, homepage, homepageMatch, checkedAt: nowIso(),
         };
-        if (!firstRun && !prev) {
-          addEvent('token-launch', p.id, 'cg:' + c.id, `El token ${c.symbol?.toUpperCase()} aparece en CoinGecko.`, { name: 'CoinGecko', url: `https://www.coingecko.com/en/coins/${c.id}` });
-        }
+        // Un token que la ficha ya declara (coingeckoId) no es una novedad: los tokens nuevos se detectan en «coingecko-token-search».
       }
       return r.json.length;
     });
@@ -324,7 +330,9 @@ async function main() {
   const excludedNames = new Set((curated.excluded || []).map((x) => slug(x.name)));
   const trackedRe = projects.map((p) => ({ p, re: keywordRegex([...p.monitor.newsKeywords]) }));
   const trackedOrgs = new Set(projects.map((p) => (p.monitor.githubRepo || p.links.github?.replace('https://github.com/', '') || '').split('/')[0].toLowerCase()).filter(Boolean));
-  const upsert = (c) => {
+  const upsert = (c0) => {
+    const extraWarn = domainWarnings(c0.url).filter((w) => !(c0.warnings || []).includes(w));
+    const c = extraWarn.length ? { ...c0, warnings: [...(c0.warnings || []), ...extraWarn] } : c0;
     const old = candidates.get(c.key);
     candidates.set(c.key, old ? { ...old, ...c, firstSeen: old.firstSeen, baseline: old.baseline, lastSeen: nowStr } : { ...c, firstSeen: nowStr, lastSeen: nowStr });
   };
@@ -354,6 +362,39 @@ async function main() {
           }
           if (r.json.length < 250) break;
         }
+      }
+      return n;
+    });
+  }
+
+  if (config.defillama?.enabled) {
+    await runSource('defillama', 'Protocolos DePIN y cómputo (DefiLlama)', async () => {
+      const r = await http('https://api.llama.fi/protocols', { json: true, retries: 2, maxBytes: 40_000_000, timeout: 60000 });
+      if (!r.ok || !Array.isArray(r.json)) throw new Error(r.error || 'respuesta inesperada');
+      const wanted = new Set((config.defillama.categories || []).map((c) => c.toLowerCase()));
+      const baseline = !prevDisc.baselineAt || !Array.from(candidates.values()).some((c) => c.source === 'defillama');
+      const trackedDomains = new Set(projects.flatMap((p) => [p.links.website, ...(p.monitor.officialDomains || [])].map((u) => (u ? rootDomain(u.startsWith('http') ? u : 'https://' + u) : null)).filter(Boolean)));
+      const list = r.json
+        .filter((x) => wanted.has(String(x.category || '').toLowerCase()))
+        .sort((a, b) => (b.listedAt || 0) - (a.listedAt || 0))
+        .slice(0, config.defillama.maxItems ?? 80);
+      let n = 0;
+      for (const x of list) {
+        if (x.gecko_id && trackedCgIds.has(x.gecko_id)) continue;
+        if (excludedNames.has(slug(x.name)) || projects.some((p) => slug(p.name) === slug(x.name))) continue;
+        if (x.url && trackedDomains.has(rootDomain(x.url))) continue;
+        if (x.gecko_id && candidates.has('cg:' + x.gecko_id)) continue; // ya aparece por CoinGecko
+        n++;
+        const key = 'dl:' + slug(x.slug || x.name);
+        const isOld = candidates.has(key);
+        upsert({
+          key, name: x.name, source: 'defillama', sourceName: `DefiLlama · ${x.category}`,
+          url: x.url || `https://defillama.com/protocol/${x.slug}`, baseline: isOld ? candidates.get(key).baseline : baseline,
+          evidence: `Protocolo listado en DefiLlama (categoría «${x.category}»${x.listedAt ? `, desde ${new Date(x.listedAt * 1000).toISOString().slice(0, 10)}` : ''}). ${(x.description || '').slice(0, 160)}`.trim(),
+          guessCategory: guessCategory(`${x.name} ${x.category} ${x.description || ''}`),
+          warnings: ['Estar en DefiLlama no implica que exista una forma de participar con tu PC ni que sea legítimo.'],
+          extra: { category: x.category, listedAt: x.listedAt ? new Date(x.listedAt * 1000).toISOString().slice(0, 10) : null, chain: x.chain ?? null, symbol: x.symbol && x.symbol !== '-' ? x.symbol : null, geckoId: x.gecko_id ?? null },
+        });
       }
       return n;
     });
@@ -468,21 +509,29 @@ async function main() {
   writeJson(FILES.events, { events: allEvents });
 
   log(`Listo: ${newEvents.length} eventos nuevos, ${runEntry.newCandidates} candidatos nuevos, ${runErrors.length} avisos.`);
-  await notifyTelegram(newEvents, runEntry);
+  await notifyTelegram(newEvents, runEntry, config);
 }
 
 // Notificación opcional. Sin las dos variables no hace nada.
-async function notifyTelegram(events, run) {
+async function notifyTelegram(events, run, config) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const chat = process.env.TELEGRAM_CHAT_ID;
   if (!token || !chat) return;
   // Las menciones de prensa sin clasificar no se notifican.
-  const important = events.filter((e) => e.type !== 'press').slice(0, 15);
+  const tg = config.telegram || {};
+  const envTypes = (process.env.TELEGRAM_ALERT_TYPES || '').split(',').map((s) => s.trim()).filter(Boolean);
+  const allowed = envTypes.length ? envTypes : Array.isArray(tg.types) && tg.types.length ? tg.types : null; // null = todos menos prensa
+  const important = events
+    .filter((e) => (allowed ? allowed.includes(e.type) : e.type !== 'press'))
+    .filter((e) => tg.onlyVerified !== true || e.verified)
+    .slice(0, 15);
   if (!important.length && !run.newCandidates) return;
   const lines = [
     '🛰 Crypto Opportunity Radar',
     `${run.newEvents} eventos nuevos · ${run.newCandidates} candidatos nuevos`,
-    ...important.map((e) => `• ${e.title}${e.verified ? '' : ' (sin verificar)'}`),
+    ...important.map((e) => `• ${e.title}${e.verified ? '' : ' (sin verificar)'}${e.change ? `
+   ${e.change.field}: ${e.change.before ?? '—'} → ${e.change.after ?? '—'}` : ''}${e.source?.url ? `
+   ${e.source.url}` : ''}`),
   ];
   try {
     await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {

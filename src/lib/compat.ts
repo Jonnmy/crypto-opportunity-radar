@@ -88,6 +88,14 @@ export function checkCompat(p: Project, pc: PcSpecs): Compat {
     else checks.push({ label: 'Tipo de disco', status: pc.storageType === 'hdd' ? 'fail' : 'warn', text: `Se pide ${r.storageType.toUpperCase()} y tienes ${pc.storageType.toUpperCase()}.` });
   }
 
+  const sharesBandwidth = p.category === 'bandwidth' || p.alsoIn.includes('bandwidth');
+  if (sharesBandwidth && pc.connection === 'mobile') checks.push({ label: 'Conexión', status: 'warn', text: 'Compartir ancho de banda por datos móviles gasta tu plan de datos y suele estar excluido por los proyectos.' });
+  if (sharesBandwidth && pc.connection === 'satellite') checks.push({ label: 'Conexión', status: 'warn', text: 'La latencia satelital y los topes de datos suelen hacer inviable compartir ancho de banda.' });
+  if (sharesBandwidth && pc.uploadMbps !== null && pc.bandwidthSharePct) {
+    const share = Math.round(((pc.uploadMbps * pc.bandwidthSharePct) / 100) * 10) / 10;
+    if (r.uploadMbps === null) checks.push({ label: 'Ancho de banda a compartir', status: 'ok', text: `Compartirías ≈ ${share} Mbps de subida (${pc.bandwidthSharePct} % de ${pc.uploadMbps}). El proyecto no publica un mínimo.` });
+    else if (share < r.uploadMbps) checks.push({ label: 'Ancho de banda a compartir', status: 'warn', text: `Compartirías ≈ ${share} Mbps y el proyecto pide ${r.uploadMbps} Mbps de subida: sube el porcentaje o tendrás menos tareas.` });
+  }
   if (r.publicIp === true) checks.push({ label: 'Red', status: 'warn', text: 'Necesitas abrir puertos o tener IP pública; con CGNAT puede no funcionar.' });
   if (r.uptimePct) checks.push({ label: 'Disponibilidad', status: 'warn', text: `Exige ${r.uptimePct} % de tiempo en línea: la PC debe quedar encendida casi siempre.` });
   if (pa.upfront === 'license') checks.push({ label: 'Inversión', status: 'warn', text: `Tu PC puede servir, pero ${pa.upfrontNote ?? 'necesitas una licencia de pago'}` });

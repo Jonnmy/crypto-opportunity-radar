@@ -41,15 +41,15 @@ export function fmtMoney(n: number | null | undefined, currency = 'USD', digits 
   if (n === null || n === undefined || !Number.isFinite(n)) return '—';
   const sign = n < 0 ? '−' : '';
   const abs = Math.abs(n);
-  const sym = currency === 'USD' ? 'US$' : currency + ' ';
+  const sym = currency === 'USD' ? 'US$' : currency === 'DOP' ? 'RD$ ' : currency + ' ';
   return `${sign}${sym}${abs.toLocaleString('es', { maximumFractionDigits: digits, minimumFractionDigits: digits })}`;
 }
 
-export function fmtPrice(n: number | null | undefined): string {
+export function fmtPrice(n: number | null | undefined, currency = 'USD'): string {
   if (n === null || n === undefined || !Number.isFinite(n)) return '—';
-  if (n >= 1) return fmtMoney(n, 'USD', 2);
-  if (n >= 0.01) return fmtMoney(n, 'USD', 4);
-  return 'US$' + n.toPrecision(3);
+  if (n >= 1) return fmtMoney(n, currency, 2);
+  if (n >= 0.01) return fmtMoney(n, currency, 4);
+  return (currency === 'USD' ? 'US$' : currency === 'DOP' ? 'RD$ ' : currency + ' ') + n.toPrecision(3);
 }
 
 export function hostOf(url: string): string {

@@ -1,10 +1,11 @@
 // Datos personales en localStorage: watchlist, notas, PC, alertas leídas. Nunca credenciales.
 import { useSyncExternalStore } from 'react';
-import type { PersonalData, PcSpecs, WatchEntry, WatchStatus } from './types';
+import type { EventType, PersonalData, PcSpecs, WatchEntry, WatchStatus } from './types';
+import { EVENT } from './labels';
 
 export const STORAGE_KEY = 'crypto-radar.personal.v1';
 
-const empty = (): PersonalData => ({ v: 1, watch: {}, candidateMarks: {}, pc: null, readEvents: [], firstSeenProjects: {}, settings: { repo: '' } });
+const empty = (): PersonalData => ({ v: 1, watch: {}, candidateMarks: {}, pc: null, readEvents: [], firstSeenProjects: {}, settings: { repo: '', mutedAlertTypes: [] } });
 
 // Campos que jamás deben guardarse aunque vengan en un respaldo importado.
 const FORBIDDEN = /(seed|mnemonic|private.?key|secret|password|passphrase)/i;
@@ -33,12 +34,15 @@ export function sanitize(raw: unknown): PersonalData {
     pc,
     readEvents: Array.isArray(r.readEvents) ? r.readEvents.filter((x) => typeof x === 'string').slice(-2000) : [],
     firstSeenProjects: typeof r.firstSeenProjects === 'object' && r.firstSeenProjects ? Object.fromEntries(Object.entries(r.firstSeenProjects).filter(([, v]) => typeof v === 'string')) : {},
-    settings: { repo: typeof r.settings?.repo === 'string' && /^[\w.-]+\/[\w.-]+$/.test(r.settings.repo) ? r.settings.repo : '' },
+    settings: {
+      repo: typeof r.settings?.repo === 'string' && /^[\w.-]+\/[\w.-]+$/.test(r.settings.repo) ? r.settings.repo : '',
+      mutedAlertTypes: Array.isArray(r.settings?.mutedAlertTypes) ? (r.settings.mutedAlertTypes as unknown[]).filter((x): x is EventType => typeof x === 'string' && x in EVENT) : [],
+    },
   };
 }
 
 export function defaultPc(): PcSpecs {
-  return { os: '', cpu: '', cores: null, threads: null, ramGB: null, gpu: '', gpuVendor: '', vramGB: null, diskFreeGB: null, storageType: '', uploadMbps: null, downloadMbps: null, country: '', kwhPrice: null, currency: 'USD' };
+  return { os: '', cpu: '', cores: null, threads: null, ramGB: null, gpu: '', gpuVendor: '', vramGB: null, diskFreeGB: null, storageType: '', uploadMbps: null, downloadMbps: null, country: '', kwhPrice: null, currency: 'USD', connection: '', bandwidthSharePct: null, fxDop: null, watts: null };
 }
 
 let state: PersonalData = load();
@@ -124,6 +128,13 @@ export const actions = {
     if (!missing.length) return;
     const now = new Date().toISOString();
     update((d) => ({ ...d, firstSeenProjects: { ...d.firstSeenProjects, ...Object.fromEntries(missing.map((id) => [id, now])) } }));
+  },
+  toggleAlertType(t: EventType) {
+    update((d) => {
+      const m = new Set(d.settings.mutedAlertTypes);
+      if (m.has(t)) m.delete(t); else m.add(t);
+      return { ...d, settings: { ...d.settings, mutedAlertTypes: [...m] } };
+    });
   },
   setRepo(repo: string) {
     update((d) => ({ ...d, settings: { ...d.settings, repo } }));

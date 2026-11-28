@@ -4,7 +4,7 @@
 
 export type Tri = boolean | null;
 
-export type CategoryId = 'bandwidth' | 'gpu' | 'cpu' | 'ai-data' | 'storage' | 'nodes' | 'testnets' | 'other';
+export type CategoryId = 'bandwidth' | 'gpu' | 'cpu' | 'ai-data' | 'storage' | 'nodes' | 'testnets' | 'mining' | 'other';
 
 export type StatusId =
   | 'upcoming' | 'waitlist' | 'testnet' | 'mainnet' | 'points' | 'rewards'
@@ -243,7 +243,7 @@ export interface RadarData {
 export interface Candidate {
   key: string;
   name: string;
-  source: 'coingecko' | 'github' | 'news' | 'feed';
+  source: 'coingecko' | 'github' | 'news' | 'feed' | 'defillama';
   sourceName: string;
   url: string;
   firstSeen: string;
@@ -272,6 +272,8 @@ export interface RadarEvent {
   source: { name: string; url: string } | null;
   verified: boolean;
   origin: 'auto' | 'curated' | 'press';
+  /** Qué cambió exactamente: valor anterior (si se conoce) y valor nuevo. */
+  change?: { field: string; before: string | null; after: string | null };
 }
 
 export interface EventsData {
@@ -319,7 +321,11 @@ export interface PcSpecs {
   downloadMbps: number | null;
   country: string;
   kwhPrice: number | null;
-  currency: string;
+  currency: string; // moneda del precio del kWh: 'USD' o 'DOP'
+  connection: 'fiber' | 'cable' | 'dsl' | 'wireless' | 'mobile' | 'satellite' | '';
+  bandwidthSharePct: number | null; // % de tu conexión que aceptas compartir
+  fxDop: number | null; // RD$ por 1 USD, la escribe el usuario
+  watts: number | null; // consumo adicional al participar (W)
 }
 
 export interface PersonalData {
@@ -329,5 +335,5 @@ export interface PersonalData {
   pc: PcSpecs | null;
   readEvents: string[];
   firstSeenProjects: Record<string, string>;
-  settings: { repo: string };
+  settings: { repo: string; mutedAlertTypes: EventType[] };
 }

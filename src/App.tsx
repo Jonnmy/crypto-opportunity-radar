@@ -24,6 +24,7 @@ const CAT_NAV: { id: CategoryId; icon: string }[] = [
   { id: 'ai-data', icon: 'brain' },
   { id: 'storage', icon: 'db' },
   { id: 'nodes', icon: 'server' },
+  { id: 'mining', icon: 'bolt' },
   { id: 'testnets', icon: 'flask' },
 ];
 
@@ -38,7 +39,7 @@ export default function App() {
     window.scrollTo({ top: 0 });
   }, [path]);
 
-  const unread = events.filter((e) => !personal.readEvents.includes(e.id) && e.type !== 'press').length;
+  const unread = events.filter((e) => !personal.readEvents.includes(e.id) && e.type !== 'press' && !personal.settings.mutedAlertTypes.includes(e.type)).length;
   const newCandidates = useMemo(() => {
     if (!discoveries?.generatedAt) return 0;
     const ref = new Date(discoveries.generatedAt).getTime();
