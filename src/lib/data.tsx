@@ -101,6 +101,8 @@ export function DataProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     void load();
     // ¿La app corre en tu PC con el servidor local? Entonces se puede lanzar la recopilación desde aquí.
+    // En un hosting estático (GitHub Pages) no existe la API: no se consulta.
+    if (!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) return;
     fetch('./api/status', { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : null))
       .then((j) => setLocalAvailable(!!j?.collector))
