@@ -1,6 +1,89 @@
 {
   "runs": [
     {
+      "startedAt": "2026-11-28T21:20:37.927Z",
+      "finishedAt": "2026-11-28T21:21:47.569Z",
+      "trigger": "workflow_dispatch",
+      "ok": true,
+      "newCandidates": 1,
+      "newEvents": 0,
+      "sources": [
+        {
+          "id": "sites",
+          "name": "Sitios oficiales",
+          "ok": true,
+          "items": 23,
+          "ms": 2017,
+          "error": null
+        },
+        {
+          "id": "github-repos",
+          "name": "Repositorios de GitHub",
+          "ok": true,
+          "items": 15,
+          "ms": 15623,
+          "error": null
+        },
+        {
+          "id": "watch",
+          "name": "Páginas de requisitos vigiladas",
+          "ok": true,
+          "items": 24,
+          "ms": 1895,
+          "error": null
+        },
+        {
+          "id": "official-feeds",
+          "name": "Blogs oficiales (RSS/Atom)",
+          "ok": true,
+          "items": 3,
+          "ms": 135,
+          "error": null
+        },
+        {
+          "id": "coingecko-tracked",
+          "name": "Precios y tokens (CoinGecko)",
+          "ok": true,
+          "items": 20,
+          "ms": 200,
+          "error": null
+        },
+        {
+          "id": "coingecko-token-search",
+          "name": "Búsqueda de tokens nuevos (CoinGecko)",
+          "ok": true,
+          "items": 1,
+          "ms": 32327,
+          "error": null
+        },
+        {
+          "id": "coingecko-categories",
+          "name": "Categorías DePIN (CoinGecko)",
+          "ok": true,
+          "items": 209,
+          "ms": 6734,
+          "error": null
+        },
+        {
+          "id": "github-search",
+          "name": "Búsqueda de repositorios (GitHub)",
+          "ok": true,
+          "items": 1,
+          "ms": 8998,
+          "error": null
+        },
+        {
+          "id": "news",
+          "name": "Titulares de prensa cripto (RSS)",
+          "ok": true,
+          "items": 13,
+          "ms": 1706,
+          "error": null
+        }
+      ],
+      "errors": []
+    },
+    {
       "startedAt": "2026-11-28T21:16:51.928Z",
       "finishedAt": "2026-11-28T21:18:29.406Z",
       "trigger": "local-ui",
