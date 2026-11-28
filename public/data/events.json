@@ -1,0 +1,71 @@
+{
+  "events": [
+    {
+      "id": "eba6fef919e8e7b0",
+      "date": "2026-11-28T21:17:16.537Z",
+      "projectId": "swarm",
+      "type": "requirements-change",
+      "title": "Swarm (Bee node): cambio en requisitos",
+      "detail": "Cambió el contenido de una página oficial vigilada (requisitos o condiciones). Revísala y actualiza la ficha si corresponde.",
+      "source": {
+        "name": "Página oficial",
+        "url": "https://docs.ethswarm.org/docs/bee/working-with-bee/staking"
+      },
+      "verified": true,
+      "origin": "auto"
+    },
+    {
+      "id": "499edf5fa39a476c",
+      "date": "2026-11-28T21:17:15.484Z",
+      "projectId": "gensyn",
+      "type": "requirements-change",
+      "title": "Gensyn (RL Swarm): cambio en requisitos",
+      "detail": "Cambió el contenido de una página oficial vigilada (requisitos o condiciones). Revísala y actualiza la ficha si corresponde.",
+      "source": {
+        "name": "Página oficial",
+        "url": "https://docs.gensyn.ai/testnet/rl-swarm"
+      },
+      "verified": true,
+      "origin": "auto"
+    },
+    {
+      "id": "ad55c35af04e96c1",
+      "date": "2026-11-26T00:56:11.215Z",
+      "projectId": "teneo",
+      "type": "token-launch",
+      "title": "Teneo Protocol: lanzamiento de token",
+      "detail": "CoinGecko tiene una ficha del token TENEO enlazada al sitio oficial, pero sin precio de mercado: puede que aún no cotice.",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/teneo-protocol"
+      },
+      "verified": false,
+      "origin": "auto"
+    },
+    {
+      "id": "a0607b691acae4c1",
+      "date": "2026-11-26T00:53:47.355Z",
+      "projectId": "aethir",
+      "type": "stale",
+      "title": "Aethir (Checker Nodes): proyecto sin actualizaciones",
+      "detail": "Sin actividad pública detectada desde 2025-07-03 (repositorio, blog o anuncios).",
+      "source": null,
+      "verified": true,
+      "origin": "auto"
+    },
+    {
+      "id": "8a06dce4b54216da",
+      "date": "2026-11-26T00:53:15.096Z",
+      "projectId": "gensyn",
+      "type": "token-launch",
+      "title": "Gensyn (RL Swarm): lanzamiento de token",
+      "detail": "Se detectó el token AI en CoinGecko y su ficha enlaza al sitio oficial. Actualiza la ficha curada tras verificarlo.",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/gensyn"
+      },
+      "verified": false,
+      "origin": "auto"
+    }
+  ]
+}

@@ -1,0 +1,4863 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-25",
+  "projects": [
+    {
+      "id": "grass",
+      "name": "Grass",
+      "category": "bandwidth",
+      "alsoIn": [
+        "ai-data",
+        "testnets"
+      ],
+      "tagline": "Comparte ancho de banda sin usar para recopilar datos web públicos.",
+      "description": "Red que enruta solicitudes de datos web públicos a través de la conexión de sus participantes. Los datos se usan, según el proyecto, para inteligencia artificial.",
+      "whatYouDo": "Instalas la app (o la extensión de Chrome) y dejas que use parte de tu conexión. La app enruta tráfico de internet a través de tu IP.",
+      "links": {
+        "website": "https://www.grass.io",
+        "docs": "https://grass-foundation.gitbook.io/grass-docs",
+        "github": null,
+        "x": "https://x.com/grass",
+        "discord": "https://discord.gg/getgrass",
+        "telegram": "https://t.me/grassannouncementschannel",
+        "download": "https://www.grass.io/download"
+      },
+      "chain": "Solana",
+      "token": {
+        "symbol": "GRASS",
+        "coingeckoId": "grass",
+        "note": "El sitio habla de Grass Tokens o USDC que «podrías recibir en futuras distribuciones»."
+      },
+      "status": [
+        "points",
+        "token"
+      ],
+      "statusNote": "App activa con sistema de puntos (Uptime Points y Network Points). El token GRASS cotiza en el mercado; las distribuciones futuras no tienen fecha confirmada.",
+      "statusSrc": [
+        "s1",
+        "s3"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": null,
+      "participation": {
+        "methods": [
+          "desktop-app",
+          "extension",
+          "mobile"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "yes",
+          "macos": "yes"
+        },
+        "osNote": "App de escritorio para Windows, macOS y Linux; app de Android y extensión de Chrome.",
+        "gpu": "no",
+        "consumerPc": "yes",
+        "alwaysOn": null,
+        "alwaysOnNote": "Hay Uptime Points: más tiempo conectado suma más puntos. No es obligatorio dejarlo encendido.",
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": "Registro con correo o Google. No se menciona compra ni depósito.",
+        "staking": "unknown",
+        "stakingNote": "Existe una sección de staking que no se revisó; no se menciona como requisito para participar.",
+        "countries": "Los tokens no están disponibles en jurisdicciones sancionadas o de «riesgo regulatorio significativo».",
+        "free": true,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Descarga la app solo desde grass.io/download.",
+          "Crea una cuenta con correo o Google.",
+          "Acepta la pantalla de consentimiento de uso de ancho de banda.",
+          "Déjala abierta; puedes pausarla cuando quieras."
+        ],
+        "src": [
+          "s1",
+          "s2",
+          "s4"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": null,
+        "diskGB": null,
+        "storageType": null,
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "No se publican requisitos mínimos. El sitio dice que la app «mide tu capacidad disponible y se mantiene por debajo»."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "rewards": {
+        "tier": "points",
+        "assets": [
+          "Puntos",
+          "GRASS (posible)",
+          "USDC (posible)"
+        ],
+        "what": "Uptime Points (por tiempo conectado) y Network Points (por ancho de banda aportado). Comisiones de referidos del 20/10/5 % sobre uptime points.",
+        "confirmed": false,
+        "howCalculated": "Se reparte un bote diario de 1,000,000 Network Points según la proporción de ancho de banda aportado.",
+        "distribution": "No hay fecha confirmada para convertir puntos en tokens o USDC.",
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s1",
+          "s3"
+        ]
+      },
+      "costs": {
+        "powerNote": "Consumo bajo: la PC solo necesita estar encendida. No hay cifras publicadas.",
+        "bandwidth": "Usa parte de tu conexión; no se publican cifras de consumo.",
+        "hardware": "Ninguno adicional.",
+        "servers": null,
+        "other": "Revisa si tu proveedor de internet prohíbe compartir la conexión.",
+        "src": [
+          "s2"
+        ]
+      },
+      "evidence": {
+        "team": "partial",
+        "teamNote": "Empresa titular: Grass OpCo Ltd. No se revisaron perfiles públicos del equipo.",
+        "openSource": null,
+        "audits": null,
+        "docsQuality": 3,
+        "utility": 6,
+        "utilityNote": "Hay demanda real de datos web para IA, pero el valor para el participante depende de distribuciones futuras.",
+        "src": [
+          "s1"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "medium",
+            "code": "ip-sharing",
+            "text": "Terceros hacen solicitudes web usando tu IP. Pueden aparecer captchas o bloqueos en tu conexión.",
+            "src": [
+              "s4"
+            ]
+          }
+        ],
+        "permissions": "Consentimiento explícito para compartir ancho de banda al instalar.",
+        "dataShared": "Según la documentación, no ve tu actividad; enruta solicitudes de datos públicos."
+      },
+      "discrepancies": [],
+      "strengths": [
+        "App nativa para Windows y extensión de Chrome",
+        "Sin inversión inicial",
+        "Proyecto con token en mercado"
+      ],
+      "weaknesses": [
+        "Los puntos no tienen valor monetario confirmado",
+        "No publica requisitos ni consumo de datos"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://grass-foundation.gitbook.io/grass-docs/how-to-guide/grass-points.md"
+        ],
+        "githubRepo": null,
+        "newsKeywords": [
+          "Grass network",
+          "Grass airdrop",
+          "GRASS token",
+          "getgrass",
+          "grass.io",
+          "Wynd Labs"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.grass.io/",
+          "title": "Grass — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://www.grass.io/download",
+          "title": "Grass — descargas",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s3",
+          "url": "https://grass-foundation.gitbook.io/grass-docs/how-to-guide/grass-points.md",
+          "title": "Grass Docs — Grass Points",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s4",
+          "url": "https://grass-foundation.gitbook.io/grass-docs/how-to-guide/set-up-grass.md",
+          "title": "Grass Docs — Set up Grass",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "mysterium",
+      "name": "Mysterium Network (MystNodes)",
+      "category": "bandwidth",
+      "alsoIn": [
+        "nodes"
+      ],
+      "tagline": "Nodo de VPN descentralizada que paga en MYST por ancho de banda.",
+      "description": "Red de VPN descentralizada. Los operadores de nodo comparten ancho de banda y reciben MYST según el tráfico servido y la disponibilidad.",
+      "whatYouDo": "Instalas MystNodes Launcher, inicias sesión, indicas una dirección de wallet y dejas el nodo funcionando.",
+      "links": {
+        "website": "https://mystnodes.com",
+        "docs": "https://help.mystnodes.com",
+        "github": "https://github.com/MysteriumNetwork",
+        "x": "https://x.com/MystNodes_com",
+        "discord": "https://discord.gg/XBupWvAhwf",
+        "telegram": "https://t.me/myst_nodes",
+        "download": "https://help.mystnodes.com/en/articles/8617010-how-to-install-mystnodes-launcher-on-windows"
+      },
+      "chain": "Polygon",
+      "token": {
+        "symbol": "MYST",
+        "coingeckoId": "mysterium",
+        "note": "Token de utilidad nativo de la red."
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Red en funcionamiento con pagos semanales automáticos en MYST.",
+      "statusSrc": [
+        "s1",
+        "s2"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": "2026-10-20",
+      "participation": {
+        "methods": [
+          "desktop-app",
+          "docker"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "yes",
+          "macos": "yes"
+        },
+        "osNote": "Launcher MSIX para Windows (arranca con el sistema), además de macOS, Linux, Android, Docker y Raspberry Pi.",
+        "gpu": "no",
+        "consumerPc": "yes",
+        "alwaysOn": true,
+        "alwaysOnNote": "Las recompensas dependen del ancho de banda compartido y de que el nodo siga en línea.",
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": "El sitio dice «Sign Up For Free».",
+        "staking": "optional",
+        "stakingNote": "Puedes poner MYST ganado en un Delegation Pool; no se presenta como requisito.",
+        "countries": null,
+        "free": true,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Descarga MystNodes Launcher desde el enlace de la guía oficial (GitHub releases).",
+          "Inicia sesión en mystnodes.com.",
+          "Indica la dirección de tu wallet para cobrar (nunca tu frase semilla).",
+          "Deja el nodo encendido."
+        ],
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": null,
+        "diskGB": null,
+        "storageType": null,
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "No se encontraron requisitos mínimos en las páginas revisadas."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "MYST"
+        ],
+        "what": "MYST según el ancho de banda compartido y la constancia en línea. Referidos: 5 % mensual de las recompensas del referido.",
+        "confirmed": true,
+        "howCalculated": "Según ancho de banda compartido y tiempo en línea (sin fórmula pública detallada en las páginas revisadas).",
+        "distribution": "Pagos semanales automáticos.",
+        "withdrawal": "«No minimum withdrawal».",
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s2"
+        ]
+      },
+      "costs": {
+        "powerNote": "Consumo bajo; la PC debe permanecer encendida. No hay cifras publicadas.",
+        "bandwidth": "Consume la cuota de tu conexión según el tráfico servido.",
+        "hardware": "Ninguno adicional.",
+        "servers": null,
+        "other": null,
+        "src": [
+          "s2"
+        ]
+      },
+      "evidence": {
+        "team": "partial",
+        "teamNote": "Desarrollado por Blockdev AG (Zug, Suiza).",
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 3,
+        "utility": 7,
+        "utilityNote": "Servicio de VPN con usuarios reales; el pago depende de tráfico efectivo.",
+        "src": [
+          "s1",
+          "s4"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "high",
+            "code": "exit-traffic",
+            "text": "Evaluación de la app: como nodo de VPN, el tráfico de otras personas puede salir por tu IP. Infórmate sobre la legislación local y las condiciones de tu proveedor."
+          }
+        ],
+        "permissions": "El launcher se inicia con Windows.",
+        "dataShared": "Tu IP pública queda como punto de salida de tráfico de terceros."
+      },
+      "discrepancies": [
+        {
+          "text": "Los enlaces antiguos mysterium.network/node-runners (404) y docs.mysterium.network (sin DNS) ya no funcionan; la ayuda actual está en help.mystnodes.com.",
+          "src": [
+            "s1"
+          ]
+        }
+      ],
+      "strengths": [
+        "Pagos semanales confirmados",
+        "Sin mínimo de retiro",
+        "Código abierto",
+        "App para Windows"
+      ],
+      "weaknesses": [
+        "Riesgo legal y reputacional del tráfico de salida",
+        "Sin requisitos ni cifras de ingresos publicadas"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://mystnodes.com/"
+        ],
+        "githubRepo": "mysteriumnetwork/node",
+        "newsKeywords": [
+          "Mysterium Network",
+          "MystNodes",
+          "MYST token"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.mysterium.network/",
+          "title": "Mysterium Network — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://mystnodes.com/",
+          "title": "MystNodes — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s3",
+          "url": "https://help.mystnodes.com/en/articles/8617010-how-to-install-mystnodes-launcher-on-windows",
+          "title": "Instalar MystNodes Launcher en Windows (20-10-2026)",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s4",
+          "url": "https://github.com/MysteriumNetwork",
+          "title": "GitHub — MysteriumNetwork",
+          "consulted": "2026-11-25",
+          "kind": "github"
+        }
+      ]
+    },
+    {
+      "id": "teneo",
+      "name": "Teneo Protocol",
+      "category": "bandwidth",
+      "alsoIn": [
+        "testnets"
+      ],
+      "tagline": "App Beacon y extensión que comparten ancho de banda para agentes de IA.",
+      "description": "Proyecto que usa ancho de banda de sus participantes para que agentes de IA accedan a datos web en vivo. Ofrece la app Beacon y un nodo comunitario en extensión de Chrome.",
+      "whatYouDo": "Instalas Beacon (Windows MSI) o la extensión, inicias sesión y aceptas compartir ancho de banda.",
+      "links": {
+        "website": "https://teneo-protocol.ai",
+        "docs": null,
+        "github": "https://github.com/TeneoProtocolAI",
+        "x": "https://x.com/teneo_protocol",
+        "discord": "https://discord.com/invite/WJQpSUsbu3",
+        "telegram": "https://t.me/teneo_official_announcements",
+        "download": "https://teneo-protocol.ai/beacon"
+      },
+      "chain": null,
+      "token": {
+        "symbol": null,
+        "coingeckoId": null,
+        "note": "CoinGecko tiene una ficha «teneo-protocol» (TENEO) enlazada a teneo.pro, sin precio de mercado al 25-11-2026. Las recompensas actuales son puntos y «Fragments»."
+      },
+      "status": [
+        "points"
+      ],
+      "statusNote": "Beacon «Live since April 2026», versión 0.4.9. Métricas del sitio «As of October 2026».",
+      "statusSrc": [
+        "s2"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": "2026-10-01",
+      "participation": {
+        "methods": [
+          "desktop-app",
+          "extension",
+          "mobile",
+          "cli"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "yes",
+          "macos": "yes"
+        },
+        "osNote": "Beacon: Windows MSI, macOS DMG, Linux DEB/RPM, Android e iOS (TestFlight). También CLI para servidores.",
+        "gpu": "no",
+        "consumerPc": "yes",
+        "alwaysOn": true,
+        "alwaysOnNote": "«Make sure your node is active to start earning». Hay reclamos cada 8 horas con multiplicador.",
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": "No se encontró compra ni depósito.",
+        "staking": "unknown",
+        "stakingNote": null,
+        "countries": null,
+        "free": true,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Descarga Beacon desde teneo-protocol.ai/beacon.",
+          "Inicia sesión con una cuenta Teneo.",
+          "Acepta la pantalla de consentimiento.",
+          "Reclama tus Fragments cada 8 horas si quieres el multiplicador."
+        ],
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": null,
+        "diskGB": null,
+        "storageType": null,
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "No se publican requisitos mínimos."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "rewards": {
+        "tier": "speculative",
+        "assets": [
+          "Fragments",
+          "Teneo Points",
+          "USDC (sorteos)"
+        ],
+        "what": "Beacon da «Fragments» que cuentan para sorteos (draws) de USDC por temporada. El nodo comunitario da Teneo Points.",
+        "confirmed": false,
+        "howCalculated": null,
+        "distribution": "Sorteos por temporada; no se publican fechas.",
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "costs": {
+        "powerNote": "Consumo bajo; requiere la PC encendida. Sin cifras publicadas.",
+        "bandwidth": "Usa parte de tu conexión; sin cifras publicadas.",
+        "hardware": "Ninguno adicional.",
+        "servers": null,
+        "other": null,
+        "src": [
+          "s2"
+        ]
+      },
+      "evidence": {
+        "team": null,
+        "teamNote": "No se encontró información del equipo.",
+        "openSource": false,
+        "audits": null,
+        "docsQuality": 1,
+        "utility": 5,
+        "utilityNote": "Propuesta similar a Grass; recompensa basada en sorteos, no en pagos proporcionales.",
+        "src": [
+          "s1"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "medium",
+            "code": "ip-sharing",
+            "text": "Terceros acceden a la web usando tu conexión."
+          },
+          {
+            "level": "medium",
+            "code": "lottery-rewards",
+            "text": "La recompensa en USDC es un sorteo: participar no garantiza cobrar nada.",
+            "src": [
+              "s2"
+            ]
+          },
+          {
+            "level": "low",
+            "code": "no-docs",
+            "text": "El dominio de documentación docs.teneo.pro no resuelve; no hay documentación técnica accesible."
+          }
+        ],
+        "permissions": "Beacon solo comparte ancho de banda tras aceptar el consentimiento (declaración del proyecto).",
+        "dataShared": "Cuenta Teneo obligatoria."
+      },
+      "discrepancies": [],
+      "strengths": [
+        "Instalador oficial para Windows",
+        "Sin inversión"
+      ],
+      "weaknesses": [
+        "Recompensas por sorteo",
+        "Sin documentación técnica",
+        "Equipo no identificado",
+        "Sin token"
+      ],
+      "history": [
+        {
+          "date": "2026-04-01",
+          "type": "new-campaign",
+          "text": "Beacon disponible («Live since April 2026»).",
+          "src": [
+            "s2"
+          ]
+        }
+      ],
+      "monitor": {
+        "watch": [
+          "https://teneo-protocol.ai/beacon"
+        ],
+        "githubRepo": null,
+        "newsKeywords": [
+          "Teneo Protocol",
+          "Teneo Beacon"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://teneo-protocol.ai/",
+          "title": "Teneo Protocol — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://teneo-protocol.ai/beacon",
+          "title": "Teneo Beacon",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s3",
+          "url": "https://teneo-protocol.ai/community-node",
+          "title": "Teneo Community Node",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "id": "titan",
+      "name": "Titan Network",
+      "category": "bandwidth",
+      "alsoIn": [
+        "storage"
+      ],
+      "tagline": "App que alquila recursos sin usar de tu equipo (ancho de banda y almacenamiento).",
+      "description": "Red que agrega recursos de dispositivos de usuarios. En su sitio vende servicios de red proxy y scraping.",
+      "whatYouDo": "Descargas la app, verificas la cuenta y autorizas el uso de recursos del dispositivo.",
+      "links": {
+        "website": "https://www.titannet.io",
+        "docs": "https://titannet.gitbook.io/titan-network-en",
+        "github": null,
+        "x": "https://x.com/Titannet_dao",
+        "discord": "https://discord.titannet.io",
+        "telegram": "https://t.me/titannet_dao",
+        "download": "https://www.titannet.io/earn/application"
+      },
+      "chain": null,
+      "token": {
+        "symbol": null,
+        "coingeckoId": null,
+        "note": "No se encontró token en las páginas revisadas."
+      },
+      "status": [
+        "mainnet"
+      ],
+      "statusNote": "Páginas de producto activas; la publicación más reciente enlazada es el resumen del 3.er trimestre de 2026.",
+      "statusSrc": [
+        "s1",
+        "s2"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": "2026-09-24",
+      "participation": {
+        "methods": [
+          "desktop-app",
+          "extension",
+          "mobile"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "unknown",
+          "macos": "yes"
+        },
+        "osNote": "Windows, macOS y Android; también extensión de Chrome.",
+        "gpu": "no",
+        "consumerPc": "yes",
+        "alwaysOn": null,
+        "alwaysOnNote": null,
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": "No se menciona compra ni depósito.",
+        "staking": "unknown",
+        "stakingNote": null,
+        "countries": null,
+        "free": null,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Descarga la app desde titannet.io/earn/application.",
+          "Verifica tu cuenta y autoriza el dispositivo.",
+          "Revisa las recompensas en tu cuenta Titan."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": null,
+        "diskGB": null,
+        "storageType": null,
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "No se publican requisitos."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "rewards": {
+        "tier": "unknown",
+        "assets": [],
+        "what": "«Rewards are tied to authorized device participation and are viewable in the user's Titan account».",
+        "confirmed": null,
+        "howCalculated": null,
+        "distribution": null,
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s2"
+        ]
+      },
+      "costs": {
+        "powerNote": "Sin cifras publicadas.",
+        "bandwidth": "Sin cifras publicadas.",
+        "hardware": "Ninguno adicional.",
+        "servers": null,
+        "other": null,
+        "src": [
+          "s2"
+        ]
+      },
+      "evidence": {
+        "team": "partial",
+        "teamNote": "Copyright de TITAN LABS LLC.",
+        "openSource": null,
+        "audits": null,
+        "docsQuality": 1,
+        "utility": 4,
+        "utilityNote": "El uso comercial visible es reventa de proxy y scraping.",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "high",
+            "code": "proxy-resale",
+            "text": "Evaluación de la app: el proyecto vende servicios de proxy; tu IP podría transportar tráfico de terceros.",
+            "src": [
+              "s1"
+            ]
+          },
+          {
+            "level": "medium",
+            "code": "unverified-claims",
+            "text": "Cifras de marketing («más de 5,227,658 dispositivos») sin verificación independiente.",
+            "src": [
+              "s1"
+            ]
+          },
+          {
+            "level": "medium",
+            "code": "opaque-rewards",
+            "text": "No publica cómo se calculan ni en qué se pagan las recompensas."
+          }
+        ],
+        "permissions": "Autorización de uso de recursos del dispositivo.",
+        "dataShared": "Términos y privacidad no revisados."
+      },
+      "discrepancies": [
+        {
+          "text": "La documentación dice «open source», pero no enlaza ningún repositorio de código.",
+          "src": [
+            "s3"
+          ]
+        }
+      ],
+      "strengths": [
+        "App para Windows",
+        "Sin inversión"
+      ],
+      "weaknesses": [
+        "Modelo de recompensas opaco",
+        "Sin requisitos publicados",
+        "Reventa de proxy"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://www.titannet.io/earn/application"
+        ],
+        "githubRepo": null,
+        "newsKeywords": [
+          "Titan Network",
+          "Titannet"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.titannet.io/",
+          "title": "Titan Network — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://www.titannet.io/earn/application",
+          "title": "Titan — app para ganar",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s3",
+          "url": "https://titannet.gitbook.io/titan-network-en",
+          "title": "Titan Network — documentación",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "dawn",
+      "name": "DAWN (infrastructure.finance)",
+      "category": "testnets",
+      "alsoIn": [
+        "bandwidth"
+      ],
+      "tagline": "Extensión validadora con puntos; el proyecto giró hacia un vault financiero.",
+      "description": "El antiguo dominio dawninternet.com redirige a infrastructure.finance. Ofrece una extensión validadora que gana puntos y, por separado, un vault de stablecoins con riesgo de pérdida de capital.",
+      "whatYouDo": "Instalas la extensión de Chrome, creas un perfil de validador y la mantienes activa para acumular DAWN Points.",
+      "links": {
+        "website": "https://infrastructure.finance",
+        "docs": "https://docs.infrastructure.finance",
+        "github": null,
+        "x": "https://x.com/dawninternet",
+        "discord": "http://discord.gg/dawninternet",
+        "telegram": "https://t.me/DAWNtgOfficial",
+        "download": "https://infrastructure.finance/validator-extension"
+      },
+      "chain": null,
+      "token": {
+        "symbol": null,
+        "coingeckoId": null,
+        "note": "No se encontró lanzamiento de token DAWN."
+      },
+      "status": [
+        "points"
+      ],
+      "statusNote": "Puntos de validador y «Bytes» de Season 1 (sin valor monetario). El vault aparece como LIVE.",
+      "statusSrc": [
+        "s1",
+        "s3"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": null,
+      "participation": {
+        "methods": [
+          "extension"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "yes",
+          "macos": "yes"
+        },
+        "osNote": "Extensión de Chrome (funciona donde funcione Chrome). La documentación también menciona una app de escritorio y hardware «Black Box».",
+        "gpu": "no",
+        "consumerPc": "yes",
+        "alwaysOn": true,
+        "alwaysOnNote": "«Keep the extension active» y cumplir un uptime mínimo.",
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": "La extensión no pide depósito. El vault sí implica depositar stablecoins: la app no lo recomienda.",
+        "staking": "unknown",
+        "stakingNote": null,
+        "countries": "El vault está limitado a personas no estadounidenses elegibles, con revisión de sanciones.",
+        "free": true,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Instala la extensión desde el enlace oficial de infrastructure.finance.",
+          "Crea tu perfil de validador.",
+          "Mantén Chrome abierto con la extensión activa."
+        ],
+        "src": [
+          "s2",
+          "s4"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": null,
+        "diskGB": null,
+        "storageType": null,
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "Solo se indica «cumplir el uptime mínimo» y «mantener una red estable»."
+        ],
+        "src": [
+          "s4"
+        ]
+      },
+      "rewards": {
+        "tier": "points",
+        "assets": [
+          "DAWN Points",
+          "Bytes"
+        ],
+        "what": "DAWN Points por uptime y fiabilidad. Los Bytes «no tienen valor monetario» y no son transferibles.",
+        "confirmed": false,
+        "howCalculated": "«Uptime + reliability».",
+        "distribution": null,
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s3",
+          "s4"
+        ]
+      },
+      "costs": {
+        "powerNote": "Consumo bajo (navegador abierto).",
+        "bandwidth": "Sin cifras publicadas.",
+        "hardware": "Ninguno adicional.",
+        "servers": null,
+        "other": null,
+        "src": [
+          "s4"
+        ]
+      },
+      "evidence": {
+        "team": null,
+        "teamNote": "No se encontró información del equipo.",
+        "openSource": null,
+        "audits": null,
+        "docsQuality": 2,
+        "utility": 3,
+        "utilityNote": "El foco del proyecto se movió hacia un producto financiero; la utilidad del validador no está clara.",
+        "src": [
+          "s1"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "high",
+            "code": "pivot",
+            "text": "Cambio de dominio y de modelo: dawninternet.com redirige a infrastructure.finance.",
+            "src": [
+              "s1"
+            ]
+          },
+          {
+            "level": "high",
+            "code": "financial-product",
+            "text": "El vault implica depositar stablecoins con «posible pérdida del capital». No es una forma de usar recursos de tu PC.",
+            "src": [
+              "s3"
+            ]
+          },
+          {
+            "level": "medium",
+            "code": "reversible-points",
+            "text": "Los Bytes pueden revertirse por «abuso».",
+            "src": [
+              "s3"
+            ]
+          }
+        ],
+        "permissions": "Permisos de la extensión no revisados.",
+        "dataShared": "Cuenta obligatoria con perfil e identidad de validador."
+      },
+      "discrepancies": [],
+      "strengths": [
+        "Fácil de probar (extensión)",
+        "Sin inversión para el validador"
+      ],
+      "weaknesses": [
+        "Giro de modelo",
+        "Puntos sin valor",
+        "Equipo no identificado"
+      ],
+      "history": [
+        {
+          "date": "2026-11-25",
+          "type": "status-change",
+          "text": "dawninternet.com redirige a infrastructure.finance; el proyecto ahora destaca un vault de stablecoins.",
+          "src": [
+            "s1"
+          ]
+        }
+      ],
+      "monitor": {
+        "watch": [
+          "https://docs.infrastructure.finance/participate/validate-the-network.md"
+        ],
+        "githubRepo": null,
+        "newsKeywords": [
+          "Dawn Internet",
+          "DAWN validator",
+          "infrastructure.finance"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://infrastructure.finance/",
+          "title": "infrastructure.finance (antes dawninternet.com)",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://infrastructure.finance/validator-extension",
+          "title": "DAWN — extensión validadora",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.infrastructure.finance/usd.infra-vault/points-bytes-season-1.md",
+          "title": "Docs — Bytes Season 1",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s4",
+          "url": "https://docs.infrastructure.finance/participate/validate-the-network.md",
+          "title": "Docs — Validate the network",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "bless",
+      "name": "Bless Network",
+      "category": "cpu",
+      "alsoIn": [
+        "testnets"
+      ],
+      "tagline": "Computadora compartida: nodo en extensión de Chrome o en Docker.",
+      "description": "Red de cómputo de borde (CPU/GPU) que ejecuta cargas en un sandbox WebAssembly dentro de los nodos de sus participantes.",
+      "whatYouDo": "Instalas la extensión de Chrome o el nodo nativo con Docker. El nodo procesa tareas en un sandbox y Bless registra tu tiempo activo.",
+      "links": {
+        "website": "https://bless.network",
+        "docs": "https://docs.bless.network",
+        "github": null,
+        "x": "https://x.com/theblessnetwork",
+        "discord": "https://discord.gg/blessnetwork",
+        "telegram": null,
+        "download": "https://chromewebstore.google.com/detail/bless/pljbjcehnhcnofmkdbjolghdcjnmekia"
+      },
+      "chain": null,
+      "token": {
+        "symbol": "BLESS",
+        "coingeckoId": "bless-2",
+        "note": "Hay un token BLESS listado en la categoría DePIN de CoinGecko; el recolector verifica que su ficha enlace al dominio oficial."
+      },
+      "status": [
+        "testnet",
+        "points"
+      ],
+      "statusNote": "La FAQ de testnet dice que todas las etapas cuentan y que las recompensas se distribuirán según la participación.",
+      "statusSrc": [
+        "s2"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": null,
+      "participation": {
+        "methods": [
+          "extension",
+          "docker"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "yes",
+          "macos": "yes"
+        },
+        "osNote": "Extensión de Chrome; nodo nativo con Docker en Mac, Windows o Linux.",
+        "gpu": "no",
+        "consumerPc": "yes",
+        "alwaysOn": null,
+        "alwaysOnNote": "Más tiempo activo significa más trabajo y más recompensas.",
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": null,
+        "staking": "none",
+        "stakingNote": null,
+        "countries": null,
+        "free": true,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Instala la extensión desde la Chrome Web Store (enlace oficial).",
+          "Inicia sesión; una cuenta admite hasta 5 dispositivos, un nodo por dispositivo.",
+          "No uses VPS: no se recompensa."
+        ],
+        "src": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": null,
+        "diskGB": null,
+        "storageType": null,
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "«All you need is a stable internet connection». Nodo nativo: Docker instalado y puerto 9527."
+        ],
+        "src": [
+          "s1",
+          "s3"
+        ]
+      },
+      "rewards": {
+        "tier": "points",
+        "assets": [
+          "Tiempo acumulado / puntos"
+        ],
+        "what": "Se acumula tiempo activo. La FAQ promete recompensas según la participación en todas las etapas de testnet.",
+        "confirmed": false,
+        "howCalculated": "Por tiempo activo y trabajo asignado (sin fórmula publicada).",
+        "distribution": "Sin fecha publicada.",
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s1",
+          "s2"
+        ]
+      },
+      "costs": {
+        "powerNote": "Usa CPU en segundo plano; el consumo depende de las tareas. Sin cifras.",
+        "bandwidth": "Requiere conexión estable.",
+        "hardware": "Ninguno adicional.",
+        "servers": "Los VPS no reciben recompensas.",
+        "other": null,
+        "src": [
+          "s2"
+        ]
+      },
+      "evidence": {
+        "team": null,
+        "teamNote": "Página de equipo no revisada.",
+        "openSource": null,
+        "audits": null,
+        "docsQuality": 3,
+        "utility": 6,
+        "utilityNote": "Cómputo de borde con CLI para desarrolladores; la demanda real no está demostrada en las fuentes.",
+        "src": [
+          "s4"
+        ]
+      },
+      "security": {
+        "flags": [],
+        "permissions": "La extensión ejecuta tareas en un sandbox WebAssembly (según la FAQ).",
+        "dataShared": "La recolección de datos es opcional según el sitio."
+      },
+      "discrepancies": [],
+      "strengths": [
+        "Extensión sencilla",
+        "Docker en Windows",
+        "Documentación clara"
+      ],
+      "weaknesses": [
+        "Recompensas aún no distribuidas",
+        "Sin fórmula pública"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://docs.bless.network/run-a-node/faq.md"
+        ],
+        "githubRepo": null,
+        "newsKeywords": [
+          "Bless Network",
+          "BLESS token",
+          "Blockless"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://bless.network/",
+          "title": "Bless — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.bless.network/run-a-node/faq.md",
+          "title": "Bless Docs — FAQ",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.bless.network/run-a-node/native-node/get-started.md",
+          "title": "Bless Docs — nodo nativo",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s4",
+          "url": "https://docs.bless.network/welcome.md",
+          "title": "Bless Docs — bienvenida",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "io-net",
+      "name": "io.net (IO Worker)",
+      "category": "gpu",
+      "alsoIn": [
+        "ai-data"
+      ],
+      "tagline": "Alquila tu GPU (o Mac M3/M4) para cargas de IA y cobra en $IO.",
+      "description": "Red de cómputo descentralizada que agrega GPUs para clústeres de aprendizaje automático. Los proveedores conectan su equipo con IO Worker.",
+      "whatYouDo": "Creas una cuenta, conectas tu equipo con el asistente de IO Worker (Docker + drivers NVIDIA en Windows) y lo dejas disponible. Recibes pagos por trabajos y block rewards si haces staking.",
+      "links": {
+        "website": "https://io.net",
+        "docs": "https://io.net/docs/guides/workers/intro",
+        "github": null,
+        "x": null,
+        "discord": null,
+        "telegram": null,
+        "download": "https://io.net/docs/guides/workers/install-on-windows"
+      },
+      "chain": "Solana",
+      "token": {
+        "symbol": "IO",
+        "coingeckoId": "io",
+        "note": null
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Pagos por trabajos en $IO y block rewards para equipos con staking.",
+      "statusSrc": [
+        "s2",
+        "s4"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": null,
+      "participation": {
+        "methods": [
+          "docker",
+          "desktop-app"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "yes",
+          "macos": "yes"
+        },
+        "osNote": "Guías oficiales para Windows, Ubuntu, macOS y HiveOS.",
+        "gpu": "required",
+        "consumerPc": "limited",
+        "alwaysOn": true,
+        "alwaysOnNote": "Si el Worker no está disponible durante el trabajo, no cobra por todo ese tiempo. El equipo debe quedar casi inactivo (CPU máx. 30 %).",
+        "internet": true,
+        "upfront": "small",
+        "upfrontNote": "Para block rewards hay que comprar y bloquear $IO como stake (el monto mínimo no aparece en la página revisada).",
+        "staking": "required",
+        "stakingNote": "«After you connect your device to our network, you must stake to the device». Retiro con 14 días de espera.",
+        "countries": null,
+        "free": false,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Crea una cuenta en io.net.",
+          "Instala Docker Desktop y los drivers NVIDIA (guías oficiales).",
+          "En IO Worker: Connect New Worker → Windows → GPU.",
+          "Conecta tu wallet y haz staking si quieres block rewards."
+        ],
+        "src": [
+          "s1",
+          "s2",
+          "s4"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": null,
+        "diskGB": null,
+        "storageType": null,
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": [
+          "nvidia",
+          "apple"
+        ],
+        "gpuModels": [
+          "RTX 3060",
+          "RTX 3060 Ti",
+          "RTX 3070",
+          "RTX 3070 Ti",
+          "RTX 3080",
+          "RTX 3080 Ti",
+          "RTX 3090",
+          "RTX 3090 Ti",
+          "RTX 4060",
+          "RTX 4060 Ti",
+          "RTX 4070",
+          "RTX 4070 Ti",
+          "RTX 4080",
+          "RTX 5090",
+          "L4",
+          "RTX 4000",
+          "RTX 5000",
+          "RTX 6000 Ada",
+          "RTX A4000",
+          "RTX A5000",
+          "RTX A6000",
+          "Tesla T4",
+          "Tesla V100",
+          "M3",
+          "M3 Pro",
+          "M3 Max",
+          "M4",
+          "M4 Pro",
+          "M4 Max"
+        ],
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "Uso máximo permitido mientras está disponible: CPU 30 %, GPU 5–20 % según modelo.",
+          "Lista parcial de GPUs: consulta la página oficial de dispositivos compatibles."
+        ],
+        "src": [
+          "s3",
+          "s5"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "IO"
+        ],
+        "what": "Pagos por trabajos en $IO y block rewards en $IO (con stake).",
+        "confirmed": true,
+        "howCalculated": "Trabajos: por horas de cómputo servidas. Block rewards: requieren el stake mínimo; poner más no aumenta la recompensa.",
+        "distribution": "Trabajos de menos de un día: pago inmediato. Trabajos de varios días: pago al final de cada día.",
+        "withdrawal": "Si dejas de hacer stake, hay 14 días de espera. Hay recortes (slashing) si el equipo incumple.",
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s2",
+          "s4"
+        ]
+      },
+      "costs": {
+        "powerNote": "La GPU consume según su TDP cuando trabaja. Mide tu equipo y usa la calculadora.",
+        "bandwidth": "Sin cifras publicadas.",
+        "hardware": "Necesitas una GPU compatible de la lista.",
+        "servers": null,
+        "other": "Capital bloqueado en stake de $IO (sujeto a slashing).",
+        "src": [
+          "s4",
+          "s5"
+        ]
+      },
+      "evidence": {
+        "team": null,
+        "teamNote": "No se revisó información del equipo.",
+        "openSource": null,
+        "audits": null,
+        "docsQuality": 4,
+        "utility": 8,
+        "utilityNote": "Mercado de cómputo de IA con trabajos pagados.",
+        "src": [
+          "s1"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "medium",
+            "code": "slashing",
+            "text": "Las block rewards pueden recortarse si el equipo supera los límites de uso o no está disponible.",
+            "src": [
+              "s3",
+              "s4"
+            ]
+          }
+        ],
+        "permissions": "Docker con acceso a la GPU.",
+        "dataShared": "Wallet pública visible en la blockchain."
+      },
+      "discrepancies": [
+        {
+          "text": "La tabla de límites de uso incluye GTX 1080 Ti, RTX 2080 Ti, RTX 3050 y RTX 4090, que no aparecen en la lista de dispositivos compatibles.",
+          "src": [
+            "s3",
+            "s5"
+          ]
+        }
+      ],
+      "strengths": [
+        "Soporte oficial para Windows",
+        "Pagos por trabajo confirmados",
+        "Documentación detallada"
+      ],
+      "weaknesses": [
+        "Exige stake para block rewards",
+        "El PC debe quedar casi inactivo",
+        "Sin garantía de trabajos"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://io.net/docs/guides/workers/supported-devices.md",
+          "https://io.net/docs/guides/workers/device-utilization-threshold.md"
+        ],
+        "githubRepo": null,
+        "newsKeywords": [
+          "io.net",
+          "IO Worker",
+          "$IO token"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://io.net/docs/guides/workers/intro",
+          "title": "io.net Docs — IO Worker",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s2",
+          "url": "https://io.net/docs/guides/workers/earnings-rewards",
+          "title": "io.net Docs — Earnings & Rewards",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://io.net/docs/guides/workers/device-utilization-threshold",
+          "title": "io.net Docs — Device Utilization Threshold",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s4",
+          "url": "https://io.net/docs/guides/staking/solo-staked-devices",
+          "title": "io.net Docs — Solo Staked Devices",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s5",
+          "url": "https://io.net/docs/guides/workers/supported-devices",
+          "title": "io.net Docs — Supported Devices",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s6",
+          "url": "https://io.net/docs/guides/workers/install-on-windows",
+          "title": "io.net Docs — Instalar en Windows",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "nosana",
+      "name": "Nosana",
+      "category": "gpu",
+      "alsoIn": [
+        "ai-data"
+      ],
+      "tagline": "Mercado de GPUs NVIDIA para inferencia de IA en Solana; solo Linux.",
+      "description": "Los hosts ejecutan Nosana Node para ofrecer GPUs NVIDIA en un mercado de trabajos de inferencia y cobran en $NOS.",
+      "whatYouDo": "Instalas el servicio de host en Linux nativo, registras el equipo (incluye benchmark) y ejecutas trabajos de clientes.",
+      "links": {
+        "website": "https://nosana.com",
+        "docs": "https://learn.nosana.com",
+        "github": "https://github.com/nosana-ci",
+        "x": "https://x.com/nosana_ai",
+        "discord": "https://discord.gg/nosana-ai",
+        "telegram": "https://t.me/NosanaCompute",
+        "download": "https://learn.nosana.com/hosts/grid.html"
+      },
+      "chain": "Solana",
+      "token": {
+        "symbol": "NOS",
+        "coingeckoId": "nosana",
+        "note": null
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Mercado activo en Solana. Última publicación vista: 6-11-2026.",
+      "statusSrc": [
+        "s1",
+        "s3"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": "2026-11-06",
+      "participation": {
+        "methods": [
+          "server",
+          "docker"
+        ],
+        "os": {
+          "windows": "no",
+          "linux": "yes",
+          "macos": "no"
+        },
+        "osNote": "Solo Linux nativo. «Windows (including WSL2) is being deprecated». Sugieren arranque dual.",
+        "gpu": "required",
+        "consumerPc": "limited",
+        "alwaysOn": null,
+        "alwaysOnNote": "Mientras usas Windows (arranque dual), el host está desconectado.",
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": "No se encontró depósito para hosts.",
+        "staking": "unknown",
+        "stakingNote": null,
+        "countries": null,
+        "free": null,
+        "kyc": null,
+        "approval": true,
+        "steps": [
+          "Instala Linux nativo (arranque dual).",
+          "Instala el servicio de host con el comando oficial.",
+          "Registra el equipo; incluye benchmark.",
+          "Usa una wallet de Solana con saldo mínimo."
+        ],
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": 12,
+        "diskGB": 256,
+        "storageType": "nvme",
+        "uploadMbps": 50,
+        "downloadMbps": 100,
+        "gpuVendors": [
+          "nvidia"
+        ],
+        "gpuModels": [
+          "RTX 3060",
+          "RTX 3060 Ti",
+          "RTX 3070",
+          "RTX 3070 Ti",
+          "RTX 3080",
+          "RTX 3080 Ti",
+          "RTX 3090",
+          "RTX 3090 Ti",
+          "RTX 4060",
+          "RTX 4060 Ti",
+          "RTX 4070",
+          "RTX 4070 Ti",
+          "RTX 4080",
+          "RTX 4090",
+          "RTX 5070",
+          "RTX 5070 Ti",
+          "RTX 5080",
+          "RTX 5090",
+          "RTX A4000",
+          "RTX A5000",
+          "RTX A6000",
+          "RTX PRO 6000",
+          "A100",
+          "H100"
+        ],
+        "vramGB": null,
+        "publicIp": false,
+        "uptimePct": null,
+        "notes": [
+          "RAM: 12 GB o más, y al menos la VRAM de tu GPU.",
+          "Puertos de salida abiertos.",
+          "Una clave privada por GPU y una GPU por PC."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "NOS"
+        ],
+        "what": "$NOS cuando tu equipo ejecuta trabajos de clientes.",
+        "confirmed": true,
+        "howCalculated": null,
+        "distribution": null,
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s3"
+        ]
+      },
+      "costs": {
+        "powerNote": "La GPU consume según su TDP mientras ejecuta trabajos.",
+        "bandwidth": "100/50 Mb/s mínimo (250/100 para GPUs de más de 24 GB, según el blog).",
+        "hardware": "GPU NVIDIA compatible y disco NVMe.",
+        "servers": null,
+        "other": null,
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "evidence": {
+        "team": "partial",
+        "teamNote": "Existe una página «About» (no revisada).",
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 4,
+        "utility": 7,
+        "utilityNote": "Mercado de inferencia con trabajos reales pagados en $NOS.",
+        "src": [
+          "s4"
+        ]
+      },
+      "security": {
+        "flags": [],
+        "permissions": "Servicio de sistema con Docker y GPU.",
+        "dataShared": "Recomiendan una wallet con saldo mínimo, en entorno aislado."
+      },
+      "discrepancies": [
+        {
+          "text": "Disco: la guía pide 256 GB NVMe y el blog al menos 1 TB NVMe por GPU.",
+          "src": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Ancho de banda: 100/50 Mb/s en la guía y 250/100 Mb/s en el blog para GPUs de más de 24 GB.",
+          "src": [
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "strengths": [
+        "Trabajos pagados confirmados",
+        "Programas de Solana de código abierto",
+        "Lista clara de GPUs"
+      ],
+      "weaknesses": [
+        "No funciona en Windows",
+        "Requiere arranque dual o una PC dedicada"
+      ],
+      "history": [
+        {
+          "date": "2026-11-06",
+          "type": "requirements-change",
+          "text": "Blog «Is Your Rig Ready for Nosana?»: Windows y WSL2 dejan de estar soportados.",
+          "src": [
+            "s3"
+          ]
+        }
+      ],
+      "monitor": {
+        "watch": [
+          "https://learn.nosana.com/hosts/grid.html"
+        ],
+        "githubRepo": "nosana-ci/nosana-cli",
+        "newsKeywords": [
+          "Nosana"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://nosana.com/",
+          "title": "Nosana — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://learn.nosana.com/hosts/grid.html",
+          "title": "Nosana Learn — Hosts",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://nosana.com/blog/is-your-rig-nosana-ready",
+          "title": "Blog: Is Your Rig Ready for Nosana? (6-11-2026)",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s4",
+          "url": "https://nosana.com/blog/nosana-is-open-source",
+          "title": "Blog: Nosana is open source (24-07-2026)",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "id": "clore-ai",
+      "name": "Clore.ai",
+      "category": "gpu",
+      "alsoIn": [],
+      "tagline": "Mercado P2P de alquiler de GPUs NVIDIA; hosts en Linux.",
+      "description": "Mercado donde los hosts publican servidores con GPUs NVIDIA y los clientes despliegan contenedores Docker.",
+      "whatYouDo": "Instalas el software de host en Ubuntu o HiveOS y pones precio a tu GPU. Cobras el alquiler menos la comisión.",
+      "links": {
+        "website": "https://clore.ai",
+        "docs": "https://docs.clore.ai",
+        "github": null,
+        "x": "https://x.com/clore_ai",
+        "discord": "https://discord.gg/clore-ai",
+        "telegram": "https://t.me/clorechat",
+        "download": "https://docs.clore.ai/for-hosts/installing-clore-hosting.md"
+      },
+      "chain": "Ethereum",
+      "token": {
+        "symbol": "CLORE",
+        "coingeckoId": "clore-ai",
+        "note": "Token ERC-20 con suministro máximo de 1,000,000,000."
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Mercado activo; el sitio muestra 5,266 GPUs activas.",
+      "statusSrc": [
+        "s1",
+        "s2"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": null,
+      "participation": {
+        "methods": [
+          "server"
+        ],
+        "os": {
+          "windows": "no",
+          "linux": "yes",
+          "macos": "no"
+        },
+        "osNote": "«Clore.ai is Linux-based». Instaladores para Ubuntu y HiveOS.",
+        "gpu": "required",
+        "consumerPc": "limited",
+        "alwaysOn": true,
+        "alwaysOnNote": "El uptime afecta tu valoración como host.",
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": null,
+        "staking": "unknown",
+        "stakingNote": null,
+        "countries": null,
+        "free": null,
+        "kyc": "Puede pedirse KYC para retiros grandes.",
+        "approval": false,
+        "steps": [
+          "Instala Ubuntu o HiveOS.",
+          "En My Servers → Add Server genera el comando de instalación.",
+          "Pon precio y espera alquileres."
+        ],
+        "src": [
+          "s3"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": null,
+        "diskGB": null,
+        "storageType": null,
+        "uploadMbps": 100,
+        "downloadMbps": null,
+        "gpuVendors": [
+          "nvidia"
+        ],
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "«There are no hard-coded minimum specs». Solo NVIDIA; AMD no se admite.",
+          "Subida recomendada de 100 Mbps o más."
+        ],
+        "src": [
+          "s3"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "CLORE",
+          "BTC",
+          "USD"
+        ],
+        "what": "Precio del alquiler menos la comisión. Proof of Holding reparte CLORE diario de las comisiones.",
+        "confirmed": true,
+        "howCalculated": "Precio que fijas por alquiler menos la comisión de la plataforma.",
+        "distribution": "Al completarse los alquileres; PoH diario.",
+        "withdrawal": "A una dirección externa; comisión de retiro en BTC de 0.00005.",
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "costs": {
+        "powerNote": "La GPU consume según su TDP mientras está alquilada.",
+        "bandwidth": "100 Mbps de subida recomendados.",
+        "hardware": "GPU NVIDIA.",
+        "servers": null,
+        "other": "Comisión de la plataforma (ver discrepancia).",
+        "src": [
+          "s3"
+        ]
+      },
+      "evidence": {
+        "team": null,
+        "teamNote": "Existe una página de equipo (no revisada).",
+        "openSource": null,
+        "audits": null,
+        "docsQuality": 3,
+        "utility": 6,
+        "utilityNote": "Mercado de alquiler con demanda medible.",
+        "src": [
+          "s2"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "medium",
+            "code": "root-install",
+            "text": "La instalación se hace con un comando de una línea como root: revisa que venga de tu panel oficial."
+          }
+        ],
+        "permissions": "Acceso root en el sistema anfitrión.",
+        "dataShared": null
+      },
+      "discrepancies": [
+        {
+          "text": "Comisiones: la portada dice 5–10 % (on-demand) y 1.8–2.5 % (spot); la documentación dice 10 % y 2.5 %.",
+          "src": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "strengths": [
+        "Ingresos por alquiler claros",
+        "Sin requisitos mínimos rígidos"
+      ],
+      "weaknesses": [
+        "No funciona en Windows",
+        "Requiere ancho de banda alto"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://docs.clore.ai/help/faq.md"
+        ],
+        "githubRepo": null,
+        "newsKeywords": [
+          "Clore.ai",
+          "CLORE token"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://clore.ai/",
+          "title": "Clore.ai — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.clore.ai/",
+          "title": "Clore.ai — documentación",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.clore.ai/help/faq.md",
+          "title": "Clore.ai — FAQ",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "render",
+      "name": "Render Network",
+      "category": "gpu",
+      "alsoIn": [
+        "ai-data"
+      ],
+      "tagline": "Render de GPU (OctaneRender) y subred de IA «Dispersed» con lista de espera.",
+      "description": "Red de render y cómputo de GPU. La red clásica renderiza trabajos de OctaneRender; Dispersed (antes Render Compute Network) es una subred de IA en contenedores con lista de espera.",
+      "whatYouDo": "Solicitas acceso en la lista de espera de Dispersed (con benchmark y prueba de velocidad). Si te aceptan, ejecutas cargas en Docker con tu GPU.",
+      "links": {
+        "website": "https://rendernetwork.com",
+        "docs": "https://know.rendernetwork.com",
+        "github": "https://github.com/rendernetwork",
+        "x": "https://x.com/rendernetwork",
+        "discord": "https://discord.gg/rendernetwork",
+        "telegram": "https://t.me/rendernetwork",
+        "download": "https://waitlist.renderfoundation.com/"
+      },
+      "chain": "Solana",
+      "token": {
+        "symbol": "RENDER",
+        "coingeckoId": "render-token",
+        "note": "Actualizado de RNDR (Ethereum) a RENDER (Solana)."
+      },
+      "status": [
+        "waitlist",
+        "mainnet",
+        "token"
+      ],
+      "statusNote": "Dispersed acepta solicitudes en lista de espera, sin plaza garantizada.",
+      "statusSrc": [
+        "s2"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": null,
+      "participation": {
+        "methods": [
+          "docker"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "yes",
+          "macos": "unknown"
+        },
+        "osNote": "Dispersed: «Windows, WSL or Linux». Para la red clásica el sistema operativo no consta.",
+        "gpu": "required",
+        "consumerPc": "limited",
+        "alwaysOn": null,
+        "alwaysOnNote": null,
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": "No se encontró licencia ni stake. Recomiendan no comprar hardware nuevo para Dispersed.",
+        "staking": "none",
+        "stakingNote": null,
+        "countries": null,
+        "free": true,
+        "kyc": null,
+        "approval": true,
+        "steps": [
+          "Solicita acceso en waitlist.renderfoundation.com.",
+          "Pasa el benchmark y la prueba de velocidad.",
+          "Instala Docker y NVIDIA Container Toolkit si te aceptan."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": 64,
+        "diskGB": 2000,
+        "storageType": "ssd",
+        "uploadMbps": 75,
+        "downloadMbps": 100,
+        "gpuVendors": [
+          "nvidia"
+        ],
+        "gpuModels": [
+          "RTX 3050",
+          "RTX 3060",
+          "RTX 3070",
+          "RTX 3080",
+          "RTX 3090",
+          "RTX 4060",
+          "RTX 4070",
+          "RTX 4080",
+          "RTX 4090",
+          "RTX 5060",
+          "RTX 5070",
+          "RTX 5080",
+          "RTX 5090"
+        ],
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "GPU desde RTX 3050 hasta RTX 5090 (RNP-019).",
+          "64 GB de RAM o más.",
+          "Docker + NVIDIA Container Toolkit."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "rewards": {
+        "tier": "historical",
+        "assets": [
+          "RENDER"
+        ],
+        "what": "Red clásica: RENDER tras la aprobación del creador. Dispersed: «no guarantees about the amount of work».",
+        "confirmed": null,
+        "howCalculated": null,
+        "distribution": "Red clásica (documentación antigua): pagos en lotes cada 7–10 días tras la aprobación (24–48 h).",
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "costs": {
+        "powerNote": "La GPU consume según su TDP mientras trabaja.",
+        "bandwidth": "100 Mbps de bajada y 75 de subida.",
+        "hardware": "64 GB de RAM y 2 TB de SSD superan a una PC típica.",
+        "servers": null,
+        "other": null,
+        "src": [
+          "s2"
+        ]
+      },
+      "evidence": {
+        "team": "yes",
+        "teamNote": "Fundación en Islas Caimán; spin-out de OTOY.",
+        "openSource": null,
+        "audits": null,
+        "docsQuality": 3,
+        "utility": 8,
+        "utilityNote": "Uso real en render 3D; la subred de IA es nueva.",
+        "src": [
+          "s1"
+        ]
+      },
+      "security": {
+        "flags": [],
+        "permissions": "Docker con acceso a la GPU.",
+        "dataShared": null
+      },
+      "discrepancies": [
+        {
+          "text": "Disco: el resumen de RNP-019 pide 2 TB+ de SSD y la FAQ «1 TB NVMe por nodo».",
+          "src": [
+            "s2"
+          ]
+        }
+      ],
+      "strengths": [
+        "Proyecto consolidado",
+        "Windows soportado en Dispersed",
+        "No exige stake"
+      ],
+      "weaknesses": [
+        "Lista de espera sin plaza garantizada",
+        "Requisitos de RAM y disco altos",
+        "Sin garantía de trabajo"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://know.rendernetwork.com/general-render-network/what-role-am-i/how-to-get-started-1/render-compute-network-gpu-compute-node-waitlist-faq.md"
+        ],
+        "githubRepo": "rendernetwork/RNPs",
+        "newsKeywords": [
+          "Render Network",
+          "RENDER token",
+          "Render Foundation"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://know.rendernetwork.com/",
+          "title": "Render Network — Knowledge Base",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s2",
+          "url": "https://know.rendernetwork.com/general-render-network/what-role-am-i/how-to-get-started-1/render-compute-network-gpu-compute-node-waitlist-faq.md",
+          "title": "Render — FAQ de la lista de espera de Dispersed",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://know.rendernetwork.com/general-render-network/what-role-am-i/how-to-get-started-1/connecting-your-node-to-the-rndr-network.md",
+          "title": "Render — conectar tu nodo (red clásica)",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "aethir",
+      "name": "Aethir (Checker Nodes)",
+      "category": "gpu",
+      "alsoIn": [
+        "nodes"
+      ],
+      "tagline": "Nube de GPU empresarial. Los Checker Nodes requieren una licencia que ya no se vende.",
+      "description": "Red de cómputo GPU para empresas. Los Checker Nodes verifican los contenedores y necesitan una licencia NFT; los proveedores de GPU (Cloud Hosts) son centros de datos.",
+      "whatYouDo": "Si tienes licencias Checker, ejecutas el cliente (GUI de Windows o CLI de Linux). Para ser Cloud Host necesitas servidores bare-metal con Ubuntu.",
+      "links": {
+        "website": "https://aethir.com",
+        "docs": "https://docs.aethir.com",
+        "github": "https://github.com/AethirApp/checker-client",
+        "x": "https://twitter.com/AethirCloud",
+        "discord": "https://discord.gg/aethircloud",
+        "telegram": "https://t.me/aethir_cloud",
+        "download": "https://docs.aethir.com/checker-guide/how-to-run-checker-nodes/install-and-update.md"
+      },
+      "chain": "Ethereum / Arbitrum",
+      "token": {
+        "symbol": "ATH",
+        "coingeckoId": "aethir",
+        "note": null
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "La venta de licencias Checker cerró en marzo de 2024; un mercado secundario se anuncia para «el futuro».",
+      "statusSrc": [
+        "s2",
+        "s3"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": "2025-07-03",
+      "participation": {
+        "methods": [
+          "desktop-app",
+          "cli"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "yes",
+          "macos": "unknown"
+        },
+        "osNote": "Cliente Checker: GUI para Windows y CLI para Linux. Cloud Host: solo Ubuntu 20.04/22.04.",
+        "gpu": "no",
+        "consumerPc": "yes",
+        "alwaysOn": true,
+        "alwaysOnNote": "Sobrecargar el equipo puede reducir recompensas o bloquear licencias.",
+        "internet": true,
+        "upfront": "license",
+        "upfrontNote": "Necesitas licencias Checker (NFT). La venta oficial está cerrada.",
+        "staking": "unknown",
+        "stakingNote": null,
+        "countries": "Cloud Host: no se aceptan GPUs de China ni de regiones sancionadas.",
+        "free": false,
+        "kyc": "Compra sin KYC; KYC obligatorio para reclamar.",
+        "approval": false,
+        "steps": [
+          "Solo si ya tienes licencias: instala el cliente desde app.aethir.com.",
+          "No compres licencias fuera de canales oficiales."
+        ],
+        "src": [
+          "s3",
+          "s4"
+        ]
+      },
+      "requirements": {
+        "cpuCores": 1,
+        "ramGB": 0.0625,
+        "diskGB": 10,
+        "storageType": null,
+        "uploadMbps": 10,
+        "downloadMbps": 10,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "Por licencia: 64 MB de RAM, 1 núcleo x86 a 2.1 GHz, 10 GB de disco y 10 Mbps. Hasta 100 licencias por cliente."
+        ],
+        "src": [
+          "s4"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "ATH"
+        ],
+        "what": "Recompensas en ATH a la wallet de compra de la licencia.",
+        "confirmed": true,
+        "howCalculated": null,
+        "distribution": null,
+        "withdrawal": "KYC obligatorio para reclamar.",
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s2"
+        ]
+      },
+      "costs": {
+        "powerNote": "El cliente Checker es ligero.",
+        "bandwidth": "10 Mbps por licencia.",
+        "hardware": "Ninguno especial para Checker.",
+        "servers": "Cloud Host exige servidores bare-metal con 99 % de uptime mensual.",
+        "other": "Coste de la licencia (venta oficial cerrada).",
+        "src": [
+          "s4",
+          "s5"
+        ]
+      },
+      "evidence": {
+        "team": null,
+        "teamNote": "No se revisó información del equipo.",
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 4,
+        "utility": 6,
+        "utilityNote": "Infraestructura GPU empresarial; el participante doméstico solo verifica.",
+        "src": [
+          "s1"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "high",
+            "code": "secondary-license",
+            "text": "No hay venta oficial de licencias. Cualquier oferta de licencias fuera de checker.aethir.com debe considerarse sospechosa."
+          }
+        ],
+        "permissions": null,
+        "dataShared": "KYC para reclamar recompensas."
+      },
+      "discrepancies": [],
+      "strengths": [
+        "Cliente para Windows",
+        "Requisitos mínimos por licencia"
+      ],
+      "weaknesses": [
+        "Requiere licencia que no se vende",
+        "Los Cloud Hosts son de nivel empresarial"
+      ],
+      "history": [
+        {
+          "date": "2024-03-31",
+          "type": "campaign-closed",
+          "text": "Cierre de la venta oficial de licencias Checker.",
+          "src": [
+            "s2"
+          ]
+        }
+      ],
+      "monitor": {
+        "watch": [
+          "https://docs.aethir.com/checker-guide/how-to-purchase-checker-nodes/checker-node-sales-closed.md"
+        ],
+        "githubRepo": "AethirApp/checker-client",
+        "newsKeywords": [
+          "Aethir",
+          "ATH token"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://docs.aethir.com/executive-summary.md",
+          "title": "Aethir Docs — resumen",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.aethir.com/checker-guide/how-to-purchase-checker-nodes/checker-node-sales-closed.md",
+          "title": "Aethir — venta de Checker cerrada",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.aethir.com/checker-guide/how-to-run-checker-nodes/what-is-a-checker-node-client/who-can-run-a-checker-node-client.md",
+          "title": "Aethir — quién puede ejecutar un Checker",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s4",
+          "url": "https://docs.aethir.com/checker-guide/how-to-run-checker-nodes/what-is-a-checker-node-client/what-is-the-hardware-requirements-for-running-checker-node-client.md",
+          "title": "Aethir — requisitos del cliente Checker",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s5",
+          "url": "https://docs.aethir.com/aethir-cloud/aethir-cloud-host/operational-requirements-for-cloud-hosts.md",
+          "title": "Aethir — requisitos de Cloud Host",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "theta-edge",
+      "name": "Theta Edge Node",
+      "category": "gpu",
+      "alsoIn": [
+        "cpu",
+        "nodes"
+      ],
+      "tagline": "Nodo de borde para Windows y macOS que ejecuta trabajos de IA y video por TFUEL.",
+      "description": "El Edge Node ejecuta trabajos de entrenamiento e inferencia de IA, transcodificación y retransmisión de video, y recibe recompensas en tokens.",
+      "whatYouDo": "Descargas la app de Edge Node para Windows o macOS (o Docker en Linux) y la dejas ejecutando trabajos.",
+      "links": {
+        "website": "https://www.thetatoken.org",
+        "docs": "https://docs.thetatoken.org/docs/setup-theta-edge-node",
+        "github": null,
+        "x": null,
+        "discord": null,
+        "telegram": null,
+        "download": "https://docs.thetatoken.org/docs/setup-theta-edge-node"
+      },
+      "chain": "Theta",
+      "token": {
+        "symbol": "TFUEL",
+        "coingeckoId": "theta-fuel",
+        "note": null
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Guía de instalación actualizada el 26-08-2026; ganancias distribuidas mensualmente.",
+      "statusSrc": [
+        "s1"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": "2026-08-26",
+      "participation": {
+        "methods": [
+          "desktop-app",
+          "docker"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "yes",
+          "macos": "yes"
+        },
+        "osNote": "Apps para Windows (64 bits) y macOS; Docker en Linux.",
+        "gpu": "optional",
+        "consumerPc": "yes",
+        "alwaysOn": null,
+        "alwaysOnNote": null,
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": "El nodo básico no tiene coste conocido.",
+        "staking": "optional",
+        "stakingNote": "Elite Edge Node: stake de 10,000 a 500,000 TFUEL por nodo; retirar tarda unas 60 horas.",
+        "countries": null,
+        "free": true,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Descarga la app desde la guía oficial.",
+          "Ejecuta el nodo y revisa «Pending Earnings».",
+          "Opcional: stake de TFUEL para Elite Edge Node."
+        ],
+        "src": [
+          "s1",
+          "s2"
+        ]
+      },
+      "requirements": {
+        "cpuCores": 4,
+        "ramGB": 16,
+        "diskGB": 64,
+        "storageType": null,
+        "uploadMbps": 5,
+        "downloadMbps": 5,
+        "gpuVendors": [
+          "nvidia"
+        ],
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "64 GB de disco libre mínimo; 256 GB o más recomendados.",
+          "GPU NVIDIA con CUDA opcional (habilita trabajos de IA).",
+          "No compatible con Windows de 32 bits."
+        ],
+        "src": [
+          "s1",
+          "s3"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "TFUEL"
+        ],
+        "what": "Recompensas en token por los trabajos ejecutados.",
+        "confirmed": true,
+        "howCalculated": null,
+        "distribution": "«Pending Earnings» se distribuyen la primera semana de cada mes.",
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s1"
+        ]
+      },
+      "costs": {
+        "powerNote": "Sin GPU, consumo de PC normal; con GPU, según su TDP.",
+        "bandwidth": "5 Mbps de subida y bajada mínimos.",
+        "hardware": "16 GB de RAM y 4 núcleos.",
+        "servers": null,
+        "other": null,
+        "src": [
+          "s1"
+        ]
+      },
+      "evidence": {
+        "team": null,
+        "teamNote": "No revisado.",
+        "openSource": null,
+        "audits": null,
+        "docsQuality": 3,
+        "utility": 6,
+        "utilityNote": "Trabajos de video e IA; demanda real no cuantificada en las fuentes.",
+        "src": [
+          "s1"
+        ]
+      },
+      "security": {
+        "flags": [],
+        "permissions": null,
+        "dataShared": null
+      },
+      "discrepancies": [
+        {
+          "text": "La guía de staking describe pasos de Mainnet 3.0 (2021); verifica el proceso actual antes de hacer stake.",
+          "src": [
+            "s2"
+          ]
+        }
+      ],
+      "strengths": [
+        "App nativa para Windows",
+        "GPU opcional",
+        "Pagos mensuales"
+      ],
+      "weaknesses": [
+        "Sin fórmula de recompensas publicada",
+        "Documentación de staking antigua"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://docs.thetatoken.org/docs/setup-theta-edge-node.md"
+        ],
+        "githubRepo": "thetatoken/theta-protocol-ledger",
+        "newsKeywords": [
+          "Theta Edge Node",
+          "Theta Network",
+          "TFUEL"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://docs.thetatoken.org/docs/setup-theta-edge-node",
+          "title": "Theta Docs — Setup Theta Edge Node",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.thetatoken.org/docs/elite-edge-node-staking-process",
+          "title": "Theta Docs — Elite Edge Node staking",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.thetatoken.org/docs/compatibility-warnings",
+          "title": "Theta Docs — Compatibility warnings",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "golem",
+      "name": "Golem Network",
+      "category": "cpu",
+      "alsoIn": [],
+      "tagline": "Alquila CPU en máquinas virtuales por GLM; solo Linux x86-64.",
+      "description": "Red de cómputo descentralizada veterana. El proveedor ejecuta tareas dentro de máquinas virtuales y cobra en GLM.",
+      "whatYouDo": "Instalas el agente proveedor (Docker o script) en Linux con KVM, fijas tu precio y recibes tareas.",
+      "links": {
+        "website": "https://www.golem.network",
+        "docs": "https://docs.golem.network/docs/providers/provider-installation",
+        "github": "https://github.com/golemfactory",
+        "x": "https://twitter.com/golemproject",
+        "discord": "https://discord.gg/golem",
+        "telegram": "https://t.me/golemnetworkproject",
+        "download": "https://docs.golem.network/docs/providers/provider-installation"
+      },
+      "chain": "Ethereum / Polygon",
+      "token": {
+        "symbol": "GLM",
+        "coingeckoId": "golem",
+        "note": null
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Proveedores en mainnet (hay que configurarlo; la imagen viene en testnet por defecto).",
+      "statusSrc": [
+        "s2"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": null,
+      "participation": {
+        "methods": [
+          "docker",
+          "cli"
+        ],
+        "os": {
+          "windows": "no",
+          "linux": "yes",
+          "macos": "no"
+        },
+        "osNote": "Solo Linux x86-64. Docker Desktop para Windows (incluido WSL 2) no está soportado.",
+        "gpu": "no",
+        "consumerPc": "limited",
+        "alwaysOn": null,
+        "alwaysOnNote": null,
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": "No se menciona depósito.",
+        "staking": "none",
+        "stakingNote": null,
+        "countries": null,
+        "free": true,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Instala Linux x86-64 con KVM habilitado.",
+          "Ejecuta la imagen Docker oficial golemfactory/provider.",
+          "Cambia la red de pago a mainnet.",
+          "Fija tu precio por hilo y hora."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "requirements": {
+        "cpuCores": 2,
+        "ramGB": 1,
+        "diskGB": 20,
+        "storageType": null,
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": false,
+        "uptimePct": null,
+        "notes": [
+          "Requiere KVM (/dev/kvm).",
+          "Valores por defecto de la imagen: 2 núcleos, 1 GiB de RAM y 20 GiB de disco.",
+          "IP pública y puerto UDP 11500 recomendados, no obligatorios."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "GLM"
+        ],
+        "what": "GLM por el cómputo vendido.",
+        "confirmed": true,
+        "howCalculated": "Precio por hilo y hora que fija el proveedor (por defecto 0.1 GLM).",
+        "distribution": null,
+        "withdrawal": null,
+        "realData": null,
+        "rates": [
+          {
+            "label": "Precio por defecto por hilo",
+            "value": 0.1,
+            "currency": "GLM",
+            "per": "hilo-hora"
+          }
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "costs": {
+        "powerNote": "CPU bajo carga mientras hay tareas.",
+        "bandwidth": null,
+        "hardware": "Equipo Linux dedicado o arranque dual.",
+        "servers": null,
+        "other": null,
+        "src": [
+          "s2"
+        ]
+      },
+      "evidence": {
+        "team": "yes",
+        "teamNote": "Golem Factory GmbH.",
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 4,
+        "utility": 6,
+        "utilityNote": "Red con años de funcionamiento; la demanda de tareas no está cuantificada.",
+        "src": [
+          "s1"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "low",
+            "code": "keys-volume",
+            "text": "El volumen golem-yagna guarda claves privadas: no lo borres (docker compose down -v).",
+            "src": [
+              "s2"
+            ]
+          }
+        ],
+        "permissions": "Acceso a KVM para máquinas virtuales.",
+        "dataShared": null
+      },
+      "discrepancies": [
+        {
+          "text": "La noticia más reciente en la portada es del 23-05-2022, aunque la documentación es de 2026 (imagen 0.17.9).",
+          "src": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "strengths": [
+        "Código abierto",
+        "Sin depósito",
+        "Equipo identificado"
+      ],
+      "weaknesses": [
+        "No funciona en Windows",
+        "Ingresos inciertos según demanda"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://docs.golem.network/docs/providers/provider-installation"
+        ],
+        "githubRepo": "golemfactory/yagna",
+        "newsKeywords": [
+          "Golem Network",
+          "GLM token"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.golem.network/",
+          "title": "Golem Network — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.golem.network/docs/providers/provider-installation",
+          "title": "Golem Docs — Provider installation",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "gridcoin",
+      "name": "Gridcoin",
+      "category": "cpu",
+      "alsoIn": [
+        "other"
+      ],
+      "tagline": "Gana GRC por aportar CPU/GPU a investigación científica con BOINC.",
+      "description": "Criptomoneda que recompensa el cómputo aportado a proyectos científicos de BOINC (y Folding@home). Funciona desde 2013 con comunidad abierta.",
+      "whatYouDo": "Instalas BOINC, te unes a proyectos científicos de la lista blanca y vinculas tu cuenta a la wallet de Gridcoin con un «beacon».",
+      "links": {
+        "website": "https://gridcoin.us",
+        "docs": "https://gridcoin.us/guides",
+        "github": "https://github.com/gridcoin-community/Gridcoin-Research",
+        "x": "https://twitter.com/GridcoinNetwork",
+        "discord": "https://discord.gg/UMWUnMjN4x",
+        "telegram": "https://t.me/gridcoin",
+        "download": "https://gridcoin.us"
+      },
+      "chain": "Gridcoin",
+      "token": {
+        "symbol": "GRC",
+        "coingeckoId": "gridcoin-research",
+        "note": null
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Red en funcionamiento con recompensas por investigación y staking.",
+      "statusSrc": [
+        "s1",
+        "s3"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": null,
+      "participation": {
+        "methods": [
+          "desktop-app"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "yes",
+          "macos": "yes"
+        },
+        "osNote": "Wallet para Windows de 64 bits. La guía dice que los paquetes de BOINC para Linux están «currently broken».",
+        "gpu": "optional",
+        "consumerPc": "yes",
+        "alwaysOn": true,
+        "alwaysOnNote": "«Run the wallet close to 24/7».",
+        "internet": true,
+        "upfront": "small",
+        "upfrontNote": "Hacen falta unos 1–2 GRC para enviar el beacon (hay faucets).",
+        "staking": "optional",
+        "stakingNote": "Para cobrar por staking se necesitan unos 5,000–6,000 GRC; también puedes cobrar por MRC sin ese saldo.",
+        "countries": null,
+        "free": true,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Instala BOINC (opción BOINC + VirtualBox en Windows). No uses «Science United».",
+          "Únete a proyectos de la lista blanca con el mismo correo.",
+          "Instala la wallet y envía el beacon (≈1 GRC).",
+          "Verifica el beacon cambiando tu usuario de BOINC.",
+          "Espera unas dos semanas a que suba tu RAC."
+        ],
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": null,
+        "diskGB": null,
+        "storageType": null,
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "No hay requisitos mínimos; cada proyecto BOINC tiene los suyos."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "GRC"
+        ],
+        "what": "GRC según tu crédito promedio reciente (RAC) en proyectos BOINC.",
+        "confirmed": true,
+        "howCalculated": "Según el RAC (promedio móvil); tarda unas dos semanas en estabilizarse.",
+        "distribution": "Se cobra por MRC (como mucho cada dos semanas, con comisión) o al hacer staking de un bloque.",
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s3"
+        ]
+      },
+      "costs": {
+        "powerNote": "BOINC usa la CPU (y la GPU si quieres) al máximo: la electricidad suele ser el coste principal. Usa la calculadora.",
+        "bandwidth": "Bajo.",
+        "hardware": "Ninguno adicional.",
+        "servers": null,
+        "other": "Comisiones de MRC.",
+        "src": [
+          "s3"
+        ]
+      },
+      "evidence": {
+        "team": "partial",
+        "teamNote": "Proyecto comunitario con página de contribuidores.",
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 3,
+        "utility": 7,
+        "utilityNote": "El cómputo sirve a investigación científica real (BOINC).",
+        "src": [
+          "s1"
+        ]
+      },
+      "security": {
+        "flags": [],
+        "permissions": "BOINC ejecuta tareas de proyectos científicos; VirtualBox opcional.",
+        "dataShared": "Tu CPID y nombre de usuario de BOINC quedan vinculados al beacon."
+      },
+      "discrepancies": [
+        {
+          "text": "Saldo para staking: «approx 6,000 GRC» en una guía y «approx 5,000» en otra.",
+          "src": [
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "strengths": [
+        "Funciona en Windows",
+        "Cómputo con utilidad científica",
+        "Código abierto y años de historia"
+      ],
+      "weaknesses": [
+        "La electricidad puede superar lo ganado",
+        "Configuración inicial larga"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://gridcoin.us/guides/earn-grc.htm"
+        ],
+        "githubRepo": "gridcoin-community/Gridcoin-Research",
+        "newsKeywords": [
+          "Gridcoin"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://gridcoin.us/",
+          "title": "Gridcoin — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://gridcoin.us/guides/boinc-install.htm",
+          "title": "Gridcoin — guía de BOINC",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://gridcoin.us/guides/earn-grc.htm",
+          "title": "Gridcoin — cómo ganar GRC",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "gensyn",
+      "name": "Gensyn (RL Swarm)",
+      "category": "ai-data",
+      "alsoIn": [
+        "testnets"
+      ],
+      "tagline": "Testnet de entrenamiento de IA colaborativo. RL Swarm está en pausa.",
+      "description": "Red para entrenamiento de aprendizaje automático. Su nodo RL Swarm hacía razonamiento por refuerzo con otros participantes en la testnet de Gensyn.",
+      "whatYouDo": "Ahora mismo nada: la documentación dice que no hay swarms oficiales activos.",
+      "links": {
+        "website": "https://www.gensyn.ai",
+        "docs": "https://docs.gensyn.ai",
+        "github": "https://github.com/gensyn-ai",
+        "x": "https://x.com/gensynai",
+        "discord": "https://discord.com/invite/gensyn",
+        "telegram": null,
+        "download": null
+      },
+      "chain": "Gensyn Testnet",
+      "token": {
+        "symbol": "AI",
+        "coingeckoId": "gensyn",
+        "note": "Token listado en CoinGecko con id «gensyn»; su ficha enlaza a gensyn.ai. En la documentación revisada no hay recompensas para participantes."
+      },
+      "status": [
+        "testnet",
+        "suspended",
+        "token"
+      ],
+      "statusNote": "RL Swarm figura como «Paused»: «There are no official swarms running right now». Hay un token (AI) listado en CoinGecko, sin recompensas publicadas para participantes.",
+      "statusSrc": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": "2026-11-09",
+      "participation": {
+        "methods": [
+          "cli",
+          "docker"
+        ],
+        "os": {
+          "windows": "wsl",
+          "linux": "yes",
+          "macos": "yes"
+        },
+        "osNote": "Windows mediante WSL 2; Ubuntu 22.04+; macOS.",
+        "gpu": "optional",
+        "consumerPc": "limited",
+        "alwaysOn": null,
+        "alwaysOnNote": null,
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": null,
+        "staking": "none",
+        "stakingNote": null,
+        "countries": null,
+        "free": true,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Espera a que Gensyn anuncie un nuevo swarm oficial."
+        ],
+        "src": [
+          "s3"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": 32,
+        "diskGB": null,
+        "storageType": null,
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": [
+          "nvidia"
+        ],
+        "gpuModels": [
+          "RTX 3090",
+          "RTX 4090",
+          "RTX 5090",
+          "A100",
+          "H100"
+        ],
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "«At least 32 GB RAM, or an officially supported NVIDIA GPU». Modo CPU posible.",
+          "Python 3.10–3.13, Docker y Git. Token de Hugging Face con permiso de escritura."
+        ],
+        "src": [
+          "s3"
+        ]
+      },
+      "rewards": {
+        "tier": "unknown",
+        "assets": [],
+        "what": "No se encontraron recompensas publicadas.",
+        "confirmed": null,
+        "howCalculated": null,
+        "distribution": null,
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s3"
+        ]
+      },
+      "costs": {
+        "powerNote": "Alto si usas GPU durante horas.",
+        "bandwidth": null,
+        "hardware": "32 GB de RAM o una GPU de gama alta.",
+        "servers": null,
+        "other": null,
+        "src": [
+          "s3"
+        ]
+      },
+      "evidence": {
+        "team": null,
+        "teamNote": "El GitHub indica «London, UK» sin miembros públicos.",
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 4,
+        "utility": 7,
+        "utilityNote": "Investigación activa en entrenamiento verificable (publicaciones de noviembre de 2026).",
+        "src": [
+          "s1",
+          "s4"
+        ]
+      },
+      "security": {
+        "flags": [],
+        "permissions": "Token de Hugging Face con permiso de escritura.",
+        "dataShared": "Cuenta de testnet creada mediante Alchemy."
+      },
+      "discrepancies": [],
+      "strengths": [
+        "Proyecto de investigación activo",
+        "Código abierto (MIT)"
+      ],
+      "weaknesses": [
+        "No se puede participar ahora",
+        "Sin recompensas publicadas"
+      ],
+      "history": [
+        {
+          "date": "2026-11-25",
+          "type": "campaign-closed",
+          "text": "RL Swarm figura en pausa y en el archivo de legado.",
+          "src": [
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "monitor": {
+        "watch": [
+          "https://docs.gensyn.ai/testnet/rl-swarm"
+        ],
+        "githubRepo": "gensyn-ai/rl-swarm",
+        "newsKeywords": [
+          "Gensyn"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.gensyn.ai/",
+          "title": "Gensyn — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.gensyn.ai/testnet/rl-swarm",
+          "title": "Gensyn Docs — RL Swarm",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.gensyn.ai/testnet/rl-swarm/getting-started",
+          "title": "Gensyn Docs — Getting started",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s4",
+          "url": "https://github.com/gensyn-ai",
+          "title": "GitHub — gensyn-ai",
+          "consulted": "2026-11-25",
+          "kind": "github"
+        },
+        {
+          "id": "s5",
+          "url": "https://www.coingecko.com/en/coins/gensyn",
+          "title": "CoinGecko — Gensyn (AI)",
+          "consulted": "2026-11-25",
+          "kind": "market"
+        }
+      ]
+    },
+    {
+      "id": "bittensor",
+      "name": "Bittensor (minería en subredes)",
+      "category": "ai-data",
+      "alsoIn": [
+        "nodes"
+      ],
+      "tagline": "Mina en subredes de IA y recibe TAO; requiere registro pagado y Linux/macOS.",
+      "description": "Red de subredes especializadas en IA. Los mineros hacen el trabajo que define cada subred y los validadores los puntúan.",
+      "whatYouDo": "Registras una hotkey en una subred (pagando un precio en TAO), ejecutas el código de minero de esa subred y compites por emisiones.",
+      "links": {
+        "website": "https://bittensor.com",
+        "docs": "https://bittensor.com/docs",
+        "github": "https://github.com/opentensor",
+        "x": null,
+        "discord": "https://discord.gg/qasY3HA9F9",
+        "telegram": null,
+        "download": "https://bittensor.com/docs/quickstart"
+      },
+      "chain": "Bittensor (Subtensor)",
+      "token": {
+        "symbol": "TAO",
+        "coingeckoId": "bittensor",
+        "note": null
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Mainnet «finney»; la cadena paga en TAO.",
+      "statusSrc": [
+        "s1",
+        "s2"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": null,
+      "participation": {
+        "methods": [
+          "cli",
+          "server"
+        ],
+        "os": {
+          "windows": "no",
+          "linux": "yes",
+          "macos": "yes"
+        },
+        "osNote": "La minería «not supported on Windows». WSL 2 solo para operaciones de wallet.",
+        "gpu": "unknown",
+        "consumerPc": "limited",
+        "alwaysOn": true,
+        "alwaysOnNote": "Un minero con bajo rendimiento puede ser expulsado si la subred está llena.",
+        "internet": true,
+        "upfront": "large",
+        "upfrontNote": "Precio de registro variable en TAO, quemado en la mayoría de subredes.",
+        "staking": "unknown",
+        "stakingNote": null,
+        "countries": null,
+        "free": false,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Elige una subred y lee sus requisitos (min_compute.yml o README).",
+          "Instala bittensor con Python en Linux o macOS.",
+          "Registra la hotkey pagando el precio vigente.",
+          "Mantén la coldkey fuera de la máquina de minería."
+        ],
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": null,
+        "diskGB": null,
+        "storageType": null,
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "Los requisitos dependen de cada subred."
+        ],
+        "src": [
+          "s3"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "TAO"
+        ],
+        "what": "Emisiones en TAO acreditadas como stake de la hotkey.",
+        "confirmed": true,
+        "howCalculated": "Según la puntuación de los validadores; se acreditan cada «tempo» (360 bloques, unos 72 minutos).",
+        "distribution": "Cada tempo.",
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s3"
+        ]
+      },
+      "costs": {
+        "powerNote": "Depende de la subred; muchas exigen GPU.",
+        "bandwidth": null,
+        "hardware": "Según la subred.",
+        "servers": "Muchos mineros usan servidores en la nube.",
+        "other": "Precio de registro en TAO, normalmente no recuperable.",
+        "src": [
+          "s3"
+        ]
+      },
+      "evidence": {
+        "team": null,
+        "teamNote": null,
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 4,
+        "utility": 8,
+        "utilityNote": "Ecosistema de IA grande y activo; muy competitivo.",
+        "src": [
+          "s2"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "medium",
+            "code": "burned-fee",
+            "text": "El registro cuesta TAO que se quema: si no rindes, pierdes ese dinero.",
+            "src": [
+              "s3"
+            ]
+          }
+        ],
+        "permissions": null,
+        "dataShared": null
+      },
+      "discrepancies": [],
+      "strengths": [
+        "Recompensas confirmadas y frecuentes",
+        "Código abierto"
+      ],
+      "weaknesses": [
+        "No funciona en Windows",
+        "Coste de registro",
+        "Muy competitivo"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://bittensor.com/docs/guides/mining"
+        ],
+        "githubRepo": "opentensor/subtensor",
+        "newsKeywords": [
+          "Bittensor",
+          "TAO subnet"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://bittensor.com/",
+          "title": "Bittensor — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://bittensor.com/docs/quickstart",
+          "title": "Bittensor Docs — Quickstart",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://bittensor.com/docs/guides/mining",
+          "title": "Bittensor Docs — Mining",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "storj",
+      "name": "Storj (Storage Node)",
+      "category": "storage",
+      "alsoIn": [
+        "nodes"
+      ],
+      "tagline": "Comparte disco desde Windows y cobra en USDC por TB almacenado y servido.",
+      "description": "Almacenamiento en la nube descentralizado. Los operadores guardan datos cifrados y sirven descargas; reciben pagos mensuales con tarifas publicadas.",
+      "whatYouDo": "Creas una identidad de nodo, instalas el nodo con el instalador GUI de Windows, abres un puerto y dejas el disco disponible.",
+      "links": {
+        "website": "https://storj.dev/node",
+        "docs": "https://storj.dev/node/get-started/prerequisites",
+        "github": "https://github.com/storj",
+        "x": null,
+        "discord": null,
+        "telegram": null,
+        "download": "https://storj.dev/node/get-started/install-node-software/gui-windows"
+      },
+      "chain": "Ethereum (pagos USDC)",
+      "token": {
+        "symbol": "STORJ",
+        "coingeckoId": "storj",
+        "note": "Los pagos a operadores ahora son en USDC: «Storj no longer pays out in STORJ tokens»."
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Red activa. Desde el 1-09-2026 aplican nuevas tarifas y terminan los pagos por zkSync.",
+      "statusSrc": [
+        "s3"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": "2026-09-01",
+      "participation": {
+        "methods": [
+          "desktop-app",
+          "docker"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "yes",
+          "macos": "yes"
+        },
+        "osNote": "Instalador GUI para Windows.",
+        "gpu": "no",
+        "consumerPc": "yes",
+        "alwaysOn": true,
+        "alwaysOnNote": "Uptime mínimo del 99.3 % mensual (recomendado 99.5 %).",
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": "«Nodes don't need to provide any up-front stake».",
+        "staking": "none",
+        "stakingNote": null,
+        "countries": "Residentes en la UE pueden tener que declarar el origen de fondos (MiCA).",
+        "free": true,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Crea la identidad del nodo (puede tardar horas o días).",
+          "Instala con el instalador GUI de Windows.",
+          "Abre el puerto 28967 en tu router (usa DNS dinámico si tu IP cambia).",
+          "Indica tu dirección de pago USDC."
+        ],
+        "src": [
+          "s1",
+          "s2",
+          "s5"
+        ]
+      },
+      "requirements": {
+        "cpuCores": 1,
+        "ramGB": null,
+        "diskGB": 500,
+        "storageType": null,
+        "uploadMbps": 1,
+        "downloadMbps": 3,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": true,
+        "uptimePct": 99.3,
+        "notes": [
+          "500 GB libres por nodo (2 TB recomendados).",
+          "Por cada TB: 1 Mbps de subida y 3 de bajada mínimos (3/5 recomendados).",
+          "Evita exFAT, discos SMR y RAID0.",
+          "Puerto 28967 abierto (requiere IP pública o reenvío de puertos)."
+        ],
+        "src": [
+          "s1",
+          "s4"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "USDC"
+        ],
+        "what": "Pagos por almacenamiento, tráfico de salida y auditoría/reparación.",
+        "confirmed": true,
+        "howCalculated": "Tarifas publicadas por TB (desde el 1-09-2026).",
+        "distribution": "Mensual. Umbral mínimo de pago dinámico.",
+        "withdrawal": "Retención: 75 % (meses 1–3), 50 % (4–6), 25 % (7–9), 0 % (10–15); en el mes 16 devuelven el 50 % de lo retenido.",
+        "realData": null,
+        "rates": [
+          {
+            "label": "Almacenamiento",
+            "value": 1.35,
+            "currency": "USD",
+            "per": "TB-mes"
+          },
+          {
+            "label": "Tráfico de salida",
+            "value": 1.0,
+            "currency": "USD",
+            "per": "TB"
+          },
+          {
+            "label": "Auditoría y reparación",
+            "value": 1.0,
+            "currency": "USD",
+            "per": "TB"
+          }
+        ],
+        "src": [
+          "s3",
+          "s6"
+        ]
+      },
+      "costs": {
+        "powerNote": "Un disco y una PC encendidos 24/7. Mide el consumo real con la calculadora.",
+        "bandwidth": "Proporcional a los TB almacenados.",
+        "hardware": "Disco con espacio libre (500 GB mínimo).",
+        "servers": null,
+        "other": "Parte de las ganancias queda retenida los primeros 9 meses.",
+        "src": [
+          "s1",
+          "s6"
+        ]
+      },
+      "evidence": {
+        "team": null,
+        "teamNote": "No revisado.",
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 5,
+        "utility": 8,
+        "utilityNote": "Servicio de almacenamiento comercial con clientes de pago.",
+        "src": [
+          "s5"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "low",
+            "code": "port-forward",
+            "text": "Requiere abrir un puerto: usa firewall y no expongas tu PC directamente.",
+            "src": [
+              "s1"
+            ]
+          }
+        ],
+        "permissions": "Puerto de entrada abierto.",
+        "dataShared": "Guardas datos cifrados de terceros."
+      },
+      "discrepancies": [
+        {
+          "text": "Tarifa de almacenamiento: 1.35 USD/TB-mes en la página de pagos (desde 1-09-2026) y 1.50 USD/TB en la página de conceptos.",
+          "src": [
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "strengths": [
+        "Tarifas publicadas",
+        "Pagos en USDC",
+        "Instalador GUI para Windows",
+        "Sin stake"
+      ],
+      "weaknesses": [
+        "Exige 99.3 % de uptime",
+        "Retención de ganancias",
+        "Requiere abrir puertos"
+      ],
+      "history": [
+        {
+          "date": "2026-09-01",
+          "type": "points-change",
+          "text": "Nuevas tarifas (1.35 USD/TB-mes) y fin de pagos por zkSync.",
+          "src": [
+            "s3"
+          ]
+        }
+      ],
+      "monitor": {
+        "watch": [
+          "https://storj.dev/node/payouts",
+          "https://storj.dev/node/get-started/prerequisites"
+        ],
+        "githubRepo": "storj/storj",
+        "newsKeywords": [
+          "Storj"
+        ],
+        "officialDomains": [
+          "storj.io"
+        ]
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://storj.dev/node/get-started/prerequisites",
+          "title": "Storj — requisitos",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s2",
+          "url": "https://storj.dev/node/get-started/install-node-software/gui-windows",
+          "title": "Storj — instalador GUI de Windows",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://storj.dev/node/payouts",
+          "title": "Storj — pagos",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s4",
+          "url": "https://storj.dev/node/concepts",
+          "title": "Storj — conceptos",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s5",
+          "url": "https://storj.dev/node",
+          "title": "Storj — Node",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s6",
+          "url": "https://storj.dev/node/faq/held-back-amount",
+          "title": "Storj — monto retenido",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "sia",
+      "name": "Sia (hostd)",
+      "category": "storage",
+      "alsoIn": [],
+      "tagline": "Alquila espacio de disco y cobra en SC; requiere colateral en Siacoin.",
+      "description": "Red de almacenamiento descentralizado. Los hosts guardan fragmentos cifrados de inquilinos y cobran en SC según contratos.",
+      "whatYouDo": "Instalas hostd (app de escritorio para Windows de 64 bits), fondeas la wallet con SC para el colateral, fijas precios y anuncias tu host.",
+      "links": {
+        "website": "https://sia.tech",
+        "docs": "https://docs.sia.tech/provide-storage/setting-up-hostd.md",
+        "github": "https://github.com/siafoundation",
+        "x": "https://x.com/siafoundation",
+        "discord": "https://sia.tech/discord",
+        "telegram": null,
+        "download": "https://docs.sia.tech/provide-storage/setting-up-hostd/windows.md"
+      },
+      "chain": "Sia",
+      "token": {
+        "symbol": "SC",
+        "coingeckoId": "siacoin",
+        "note": null
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Red activa; última novedad vista: Sia Storage 1.15 (4-11-2026).",
+      "statusSrc": [
+        "s1"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": "2026-11-04",
+      "participation": {
+        "methods": [
+          "desktop-app",
+          "docker"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "yes",
+          "macos": "yes"
+        },
+        "osNote": "App hostd para Windows de 64 bits.",
+        "gpu": "no",
+        "consumerPc": "limited",
+        "alwaysOn": true,
+        "alwaysOnNote": "Se toleran unas 14 h sin conexión al mes (98 %). Por debajo del 80 % pierdes colateral.",
+        "internet": true,
+        "upfront": "small",
+        "upfrontNote": "Necesitas SC para el colateral y para las comisiones de prueba.",
+        "staking": "required",
+        "stakingNote": "Colateral sugerido: 2–3 veces el precio de almacenamiento (ej.: 100–150 SC por TB si cobras 50 SC/TB).",
+        "countries": null,
+        "free": false,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Instala hostd para Windows.",
+          "Compra SC y fondea la wallet del host.",
+          "Configura almacenamiento, precios y colateral.",
+          "Anuncia el host y mantén el uptime."
+        ],
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "requirements": {
+        "cpuCores": 4,
+        "ramGB": 8,
+        "diskGB": 4000,
+        "storageType": "hdd",
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": 98,
+        "notes": [
+          "Recomendado en Windows: CPU de 4 núcleos, 8 GB de RAM, SSD de 256 GB (10 GB por TB alojado) y al menos 4 TB de HDD."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "SC"
+        ],
+        "what": "SC por contratos de almacenamiento cumplidos.",
+        "confirmed": true,
+        "howCalculated": "Precios que fija el host por TB/mes; depende de la demanda.",
+        "distribution": "Por contrato tras la prueba de almacenamiento; maduración de 24 h; comisión Siafund del 3.9 %.",
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s3"
+        ]
+      },
+      "costs": {
+        "powerNote": "PC y discos encendidos 24/7.",
+        "bandwidth": "Conexión estable.",
+        "hardware": "Al menos 4 TB de HDD además de SSD.",
+        "servers": null,
+        "other": "Colateral en SC en riesgo si fallas las pruebas.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "evidence": {
+        "team": "yes",
+        "teamNote": "Desarrollado por la Sia Foundation (sin ánimo de lucro).",
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 5,
+        "utility": 7,
+        "utilityNote": "Almacenamiento con clientes reales; precios de mercado.",
+        "src": [
+          "s4"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "medium",
+            "code": "collateral-risk",
+            "text": "Si fallas una prueba de almacenamiento pierdes colateral e ingresos.",
+            "src": [
+              "s3"
+            ]
+          }
+        ],
+        "permissions": null,
+        "dataShared": "Guardas datos cifrados de terceros."
+      },
+      "discrepancies": [],
+      "strengths": [
+        "App para Windows",
+        "Documentación excelente",
+        "Fundación sin ánimo de lucro"
+      ],
+      "weaknesses": [
+        "Requiere comprar SC para colateral",
+        "Mucho almacenamiento recomendado"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://docs.sia.tech/provide-storage/about-hosting-on-sia.md"
+        ],
+        "githubRepo": "SiaFoundation/hostd",
+        "newsKeywords": [
+          "Siacoin",
+          "Sia Foundation",
+          "hostd"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://sia.tech/",
+          "title": "Sia — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.sia.tech/provide-storage/setting-up-hostd/windows.md",
+          "title": "Sia Docs — hostd en Windows",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.sia.tech/provide-storage/about-hosting-on-sia.md",
+          "title": "Sia Docs — About hosting",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s4",
+          "url": "https://docs.sia.tech/",
+          "title": "Sia Docs",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "swarm",
+      "name": "Swarm (Bee node)",
+      "category": "storage",
+      "alsoIn": [
+        "nodes"
+      ],
+      "tagline": "Nodo de almacenamiento que gana xBZZ en el juego de redistribución; exige stake.",
+      "description": "Red de almacenamiento descentralizado sobre Gnosis Chain. Los nodos completos guardan fragmentos y compiten en un juego de redistribución.",
+      "whatYouDo": "Ejecutas un nodo Bee completo, haces stake de xBZZ y mantienes un endpoint RPC de Gnosis.",
+      "links": {
+        "website": "https://ethswarm.org",
+        "docs": "https://docs.ethswarm.org",
+        "github": "https://github.com/ethersphere/bee",
+        "x": "https://x.com/ethswarm",
+        "discord": "https://discord.gg/wdghaQsGq5",
+        "telegram": null,
+        "download": "https://docs.ethswarm.org/docs/bee/installation/getting-started"
+      },
+      "chain": "Gnosis Chain",
+      "token": {
+        "symbol": "BZZ",
+        "coingeckoId": "swarm-bzz",
+        "note": null
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Red activa. Incidente de seguridad el 9-11-2026 (versiones maliciosas de bee-js y Swarm Desktop).",
+      "statusSrc": [
+        "s1",
+        "s4"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": "2026-11-17",
+      "participation": {
+        "methods": [
+          "cli",
+          "docker",
+          "desktop-app"
+        ],
+        "os": {
+          "windows": "wsl",
+          "linux": "yes",
+          "macos": "yes"
+        },
+        "osNote": "Existe binario de Bee para Windows, pero se sugiere WSL. Swarm Desktop no es un nodo completo de almacenamiento.",
+        "gpu": "no",
+        "consumerPc": "limited",
+        "alwaysOn": true,
+        "alwaysOnNote": null,
+        "internet": true,
+        "upfront": "small",
+        "upfrontNote": "Stake mínimo de 10 xBZZ (no reembolsable) y gas en xDAI.",
+        "staking": "required",
+        "stakingNote": "Mínimo 10 xBZZ, «non-refundable»; 20 xBZZ con reserva doble.",
+        "countries": null,
+        "free": false,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Instala Bee 2.8.3 o posterior.",
+          "Consigue un endpoint RPC de Gnosis propio (no se recomiendan los públicos gratuitos).",
+          "Fondea con xDAI y haz stake de xBZZ.",
+          "Configura NAT/reenvío de puertos."
+        ],
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "requirements": {
+        "cpuCores": 2,
+        "ramGB": 0.5,
+        "diskGB": 30,
+        "storageType": "ssd",
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": true,
+        "uptimePct": null,
+        "notes": [
+          "2+ núcleos (4 para redistribución), 500 MB de RAM y 20–30 GB de SSD/NVMe; HDD no recomendado.",
+          "Aviso sobre CGNAT: necesitas poder recibir conexiones."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "xBZZ"
+        ],
+        "what": "xBZZ de los sellos postales repartido entre nodos con stake (juego de redistribución).",
+        "confirmed": true,
+        "howCalculated": "Juego de redistribución; sin tasa de pago publicada.",
+        "distribution": null,
+        "withdrawal": "El stake no es reembolsable (hay una sección de retiros parciales que lo contradice).",
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s3",
+          "s5"
+        ]
+      },
+      "costs": {
+        "powerNote": "Consumo bajo.",
+        "bandwidth": null,
+        "hardware": "SSD recomendado.",
+        "servers": "RPC de Gnosis (puede tener coste).",
+        "other": "Stake no reembolsable y gas en xDAI.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "evidence": {
+        "team": "partial",
+        "teamNote": "Swarm Foundation.",
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 4,
+        "utility": 6,
+        "utilityNote": "Almacenamiento del ecosistema Ethereum; demanda no cuantificada.",
+        "src": [
+          "s1"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "high",
+            "code": "supply-chain-incident",
+            "text": "El 9-11-2026 se publicaron versiones maliciosas de bee-js 13.3.0 y Swarm Desktop 0.56.2. Los equipos afectados deben considerarse comprometidos; usa 0.56.3 o posterior.",
+            "src": [
+              "s4"
+            ]
+          }
+        ],
+        "permissions": "Puertos de entrada.",
+        "dataShared": null
+      },
+      "discrepancies": [
+        {
+          "text": "Gas inicial: 0.1 xDAI en la página de tipos de nodo y ~0.01 xDAI en la de staking.",
+          "src": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Staking: dice «withdrawals are not possible» y a la vez documenta retiros parciales.",
+          "src": [
+            "s3"
+          ]
+        }
+      ],
+      "strengths": [
+        "Código abierto",
+        "Requisitos de hardware bajos"
+      ],
+      "weaknesses": [
+        "Stake no reembolsable",
+        "Incidente de seguridad reciente",
+        "Configuración técnica (RPC, puertos)"
+      ],
+      "history": [
+        {
+          "date": "2026-11-09",
+          "type": "security-incident",
+          "text": "Versiones maliciosas de bee-js 13.3.0 y Swarm Desktop 0.56.2.",
+          "src": [
+            "s4"
+          ]
+        }
+      ],
+      "monitor": {
+        "watch": [
+          "https://docs.ethswarm.org/docs/bee/working-with-bee/staking"
+        ],
+        "githubRepo": "ethersphere/bee",
+        "newsKeywords": [
+          "Ethereum Swarm",
+          "Swarm Bee",
+          "xBZZ",
+          "ethswarm"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://ethswarm.org/",
+          "title": "Swarm — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.ethswarm.org/docs/bee/working-with-bee/node-types",
+          "title": "Swarm Docs — tipos de nodo",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.ethswarm.org/docs/bee/working-with-bee/staking",
+          "title": "Swarm Docs — staking",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s4",
+          "url": "https://ethswarm.org/blog/2026/bee-js-13-3-0-swarm-desktop-0-56-2-incident/",
+          "title": "Swarm Blog — incidente bee-js 13.3.0 / Desktop 0.56.2",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s5",
+          "url": "https://docs.ethswarm.org/docs/concepts/incentives/overview",
+          "title": "Swarm Docs — incentivos",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "filecoin",
+      "name": "Filecoin (Storage Provider)",
+      "category": "storage",
+      "alsoIn": [
+        "nodes"
+      ],
+      "tagline": "Proveedor de almacenamiento profesional; hardware de servidor y FIL en garantía.",
+      "description": "Red de almacenamiento verificable. Hay dos vías: almacenamiento «caliente» con PDP (pagos en USDFC) y minería de consenso con PoRep (block rewards en FIL).",
+      "whatYouDo": "Montas un servidor Linux con Curio (Docker), fondeas la wallet con FIL y esperas la aprobación del grupo de trabajo.",
+      "links": {
+        "website": "https://filecoin.io",
+        "docs": "https://docs.filecoin.io/provide-storage/getting-started",
+        "github": "https://github.com/filecoin-project",
+        "x": null,
+        "discord": null,
+        "telegram": null,
+        "download": "https://docs.filecoin.io/provide-storage/pdp/install-and-run-pdp"
+      },
+      "chain": "Filecoin",
+      "token": {
+        "symbol": "FIL",
+        "coingeckoId": "filecoin",
+        "note": null
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Mainnet activa (versión de red 25 con FIP-0100).",
+      "statusSrc": [
+        "s1"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": null,
+      "participation": {
+        "methods": [
+          "server",
+          "docker"
+        ],
+        "os": {
+          "windows": "no",
+          "linux": "yes",
+          "macos": "yes"
+        },
+        "osNote": "La guía PDP dice «Linux or macOS with Docker»; la guía rápida recomienda Ubuntu/Debian 22.04+.",
+        "gpu": "optional",
+        "consumerPc": "no",
+        "alwaysOn": true,
+        "alwaysOnNote": "Hay penalizaciones por pruebas fallidas y caídas.",
+        "internet": true,
+        "upfront": "large",
+        "upfrontNote": "PDP: ~8 FIL en la wallet. Minería: garantía por sector (ej.: ~640 FIL para 100 TiB).",
+        "staking": "required",
+        "stakingNote": "Garantía inicial (initial pledge) por sector en la minería de consenso.",
+        "countries": null,
+        "free": false,
+        "kyc": null,
+        "approval": true,
+        "steps": [
+          "Revisa los requisitos de hardware.",
+          "Instala Curio-PDP con Docker.",
+          "Fondea la wallet con FIL.",
+          "Espera la aprobación del grupo de trabajo."
+        ],
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "requirements": {
+        "cpuCores": 16,
+        "ramGB": 64,
+        "diskGB": 10000,
+        "storageType": "nvme",
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": true,
+        "uptimePct": null,
+        "notes": [
+          "PDP por nodo: 16+ hilos, 64 GB+ de RAM, 1 TiB+ NVMe y 10 TiB+ HDD; puertos 80/443.",
+          "Minería de consenso: 32+ núcleos, 1 TiB de RAM y GPU de 10 GB+."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "USDFC",
+          "FIL"
+        ],
+        "what": "PDP: USDFC por TiB y conjunto de datos. Minería: block rewards en FIL.",
+        "confirmed": true,
+        "howCalculated": "PDP: 2.5 USDFC/TiB/mes + 0.12 USDFC por conjunto de datos/mes, menos 0.5 % de comisión. Minería: requiere al menos 10 TiB de poder bruto.",
+        "distribution": "Minería: 25 % disponible al instante y 75 % liberado en ~180 días.",
+        "withdrawal": null,
+        "realData": null,
+        "rates": [
+          {
+            "label": "PDP almacenamiento",
+            "value": 2.5,
+            "currency": "USDFC",
+            "per": "TiB-mes"
+          },
+          {
+            "label": "PDP por conjunto de datos",
+            "value": 0.12,
+            "currency": "USDFC",
+            "per": "conjunto-mes"
+          }
+        ],
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "costs": {
+        "powerNote": "Servidor 24/7: consumo alto.",
+        "bandwidth": null,
+        "hardware": "Servidor dedicado de gama alta.",
+        "servers": "Hardware de centro de datos para minería.",
+        "other": "FIL en garantía y buffer para comisiones.",
+        "src": [
+          "s2"
+        ]
+      },
+      "evidence": {
+        "team": "partial",
+        "teamNote": "Protocol Labs / Filecoin Foundation (no revisado en esta ficha).",
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 4,
+        "utility": 7,
+        "utilityNote": "Red grande con clientes institucionales.",
+        "src": [
+          "s1"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "medium",
+            "code": "admin-exposure",
+            "text": "No expongas la GUI de administración (puerto 4701) a internet: puede filtrar claves.",
+            "src": [
+              "s3"
+            ]
+          }
+        ],
+        "permissions": null,
+        "dataShared": null
+      },
+      "discrepancies": [
+        {
+          "text": "Sistema operativo: «Linux or macOS» en la guía PDP y «Ubuntu or Debian» en la guía rápida.",
+          "src": [
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "strengths": [
+        "Tarifas PDP publicadas",
+        "Ecosistema maduro"
+      ],
+      "weaknesses": [
+        "Hardware de servidor",
+        "Capital en FIL",
+        "Requiere aprobación"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://docs.filecoin.io/provide-storage/agent-quickstart.md"
+        ],
+        "githubRepo": "filecoin-project/curio",
+        "newsKeywords": [
+          "Filecoin"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://docs.filecoin.io/provide-storage/getting-started",
+          "title": "Filecoin Docs — Getting started",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.filecoin.io/provide-storage/agent-quickstart",
+          "title": "Filecoin Docs — Quickstart de proveedores",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.filecoin.io/provide-storage/pdp/install-and-run-pdp",
+          "title": "Filecoin Docs — Instalar PDP",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "akash",
+      "name": "Akash Network (Provider)",
+      "category": "nodes",
+      "alsoIn": [
+        "gpu",
+        "cpu"
+      ],
+      "tagline": "Proveedor de nube con Kubernetes; servidores Ubuntu y conocimientos de DevOps.",
+      "description": "Mercado de cómputo en la nube. Los proveedores alojan cargas de inquilinos en Kubernetes y cobran por los arrendamientos.",
+      "whatYouDo": "Montas un clúster Kubernetes (Provider Playbook o Kubespray), pujas por arrendamientos y mantienes el servicio.",
+      "links": {
+        "website": "https://akash.network",
+        "docs": "https://akash.network/docs/providers/getting-started",
+        "github": "https://github.com/akash-network/provider",
+        "x": null,
+        "discord": "https://discord.akash.network",
+        "telegram": null,
+        "download": null
+      },
+      "chain": "Akash (Cosmos)",
+      "token": {
+        "symbol": "AKT",
+        "coingeckoId": "akash-network",
+        "note": "Los arrendamientos se liquidan en ACT."
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Mainnet activa (guía de actualización Mainnet 15).",
+      "statusSrc": [
+        "s1"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": null,
+      "participation": {
+        "methods": [
+          "server"
+        ],
+        "os": {
+          "windows": "no",
+          "linux": "yes",
+          "macos": "no"
+        },
+        "osNote": "Ubuntu 26.04 LTS Server (recomendado) o 24.04; solo x86_64.",
+        "gpu": "optional",
+        "consumerPc": "no",
+        "alwaysOn": true,
+        "alwaysOnNote": "Mantenimiento de 2–4 horas por semana.",
+        "internet": true,
+        "upfront": "small",
+        "upfrontNote": "Depósito de puja en AKT por cada puja y depósito de arrendamiento en ACT.",
+        "staking": "required",
+        "stakingNote": "Depósito de garantía por puja (ver discrepancia).",
+        "countries": null,
+        "free": false,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Prepara servidores Ubuntu x86_64 y un dominio.",
+          "Instala el proveedor con el Provider Playbook.",
+          "Fondea la cuenta para pujas."
+        ],
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "requirements": {
+        "cpuCores": 8,
+        "ramGB": 16,
+        "diskGB": 150,
+        "storageType": "ssd",
+        "uploadMbps": 100,
+        "downloadMbps": 100,
+        "gpuVendors": [
+          "nvidia"
+        ],
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": true,
+        "uptimePct": null,
+        "notes": [
+          "Servidor único: 8 núcleos, 16 GB de RAM y 150 GB de SSD.",
+          "Dominio propio y 100 Mbps simétricos.",
+          "Solo GPUs NVIDIA, un tipo por nodo."
+        ],
+        "src": [
+          "s3"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "ACT"
+        ],
+        "what": "Liquidaciones de arrendamientos en ACT.",
+        "confirmed": true,
+        "howCalculated": "Según los arrendamientos ganados; ingresos «highly variable».",
+        "distribution": null,
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s2"
+        ]
+      },
+      "costs": {
+        "powerNote": "Servidores 24/7.",
+        "bandwidth": "100 Mbps simétricos.",
+        "hardware": "Servidor dedicado.",
+        "servers": "Dominio y servidores.",
+        "other": "Depósitos de puja.",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "evidence": {
+        "team": null,
+        "teamNote": null,
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 4,
+        "utility": 8,
+        "utilityNote": "Mercado de nube descentralizada con uso real.",
+        "src": [
+          "s1"
+        ]
+      },
+      "security": {
+        "flags": [],
+        "permissions": null,
+        "dataShared": null
+      },
+      "discrepancies": [
+        {
+          "text": "Depósito de puja: «0.5 AKT per bid» y «~0.005 AKT bid fee per bid» en la misma página.",
+          "src": [
+            "s2"
+          ]
+        }
+      ],
+      "strengths": [
+        "Código abierto",
+        "Mercado real de cómputo"
+      ],
+      "weaknesses": [
+        "Requiere Kubernetes y Linux",
+        "No es para una PC de escritorio"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://akash.network/docs/providers/getting-started/hardware-requirements"
+        ],
+        "githubRepo": "akash-network/provider",
+        "newsKeywords": [
+          "Akash Network"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://akash.network/docs",
+          "title": "Akash Docs",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s2",
+          "url": "https://akash.network/docs/providers/getting-started/should-i-run-a-provider",
+          "title": "Akash — ¿Debería ser proveedor?",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://akash.network/docs/providers/getting-started/hardware-requirements",
+          "title": "Akash — requisitos de hardware",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "livepeer",
+      "name": "Livepeer (Orchestrator)",
+      "category": "nodes",
+      "alsoIn": [
+        "gpu"
+      ],
+      "tagline": "Transcodificación de video e inferencia de IA con GPU NVIDIA; cobra ETH y LPT.",
+      "description": "Red de video e IA. Los orquestadores ejecutan transcodificación por GPU e inferencia para gateways, y cobran comisiones en ETH e inflación en LPT.",
+      "whatYouDo": "Ejecutas go-livepeer, lo activas en Arbitrum con livepeer_cli y necesitas stake suficiente para entrar en el set activo.",
+      "links": {
+        "website": "https://livepeer.org",
+        "docs": "https://docs.livepeer.org",
+        "github": "https://github.com/livepeer/go-livepeer",
+        "x": null,
+        "discord": "https://discord.gg/55SZFEEH5y",
+        "telegram": null,
+        "download": "https://docs.livepeer.org/network/tutorials/run-your-first-orchestrator"
+      },
+      "chain": "Arbitrum",
+      "token": {
+        "symbol": "LPT",
+        "coingeckoId": "livepeer",
+        "note": null
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Red activa en Arbitrum One.",
+      "statusSrc": [
+        "s1"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": null,
+      "participation": {
+        "methods": [
+          "cli",
+          "docker"
+        ],
+        "os": {
+          "windows": "yes",
+          "linux": "yes",
+          "macos": "unknown"
+        },
+        "osNote": "Windows: «Yes for video transcoding. AI inference requires Linux».",
+        "gpu": "required",
+        "consumerPc": "limited",
+        "alwaysOn": true,
+        "alwaysOnNote": "Si no llamas a reward() en una ronda, pierdes esa recompensa.",
+        "internet": true,
+        "upfront": "large",
+        "upfrontNote": "Sin mínimo fijo de LPT, pero el set activo son los 100 con más stake. Además ≥0.05 ETH para gas.",
+        "staking": "required",
+        "stakingNote": "Para recibir trabajo hay que estar en el top 100 por stake total.",
+        "countries": null,
+        "free": false,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Instala go-livepeer.",
+          "Fondea con ETH en Arbitrum para gas.",
+          "Activa el orquestador con livepeer_cli.",
+          "Consigue stake (propio o delegado)."
+        ],
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": null,
+        "diskGB": null,
+        "storageType": null,
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": [
+          "nvidia"
+        ],
+        "gpuModels": null,
+        "vramGB": 4,
+        "publicIp": true,
+        "uptimePct": null,
+        "notes": [
+          "Solo NVIDIA (AMD e Intel no). 4 GB de VRAM mínimo para transcodificar; driver 525+ y CUDA 12.0+.",
+          "GTX 1060 o superior con NVENC."
+        ],
+        "src": [
+          "s4",
+          "s2"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "ETH",
+          "LPT"
+        ],
+        "what": "Comisiones en ETH por trabajo e inflación en LPT por ronda.",
+        "confirmed": true,
+        "howCalculated": "Comisiones por trabajo (los gateways eligen orquestador) más LPT por ronda según el stake.",
+        "distribution": "Por ronda (LPT) y por trabajo (ETH).",
+        "withdrawal": "Mover LPT en Arbitrum puede tardar de horas a días.",
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s1",
+          "s2"
+        ]
+      },
+      "costs": {
+        "powerNote": "GPU según TDP; nodo 24/7.",
+        "bandwidth": null,
+        "hardware": "GPU NVIDIA con NVENC.",
+        "servers": null,
+        "other": "Gas en ETH y capital en LPT.",
+        "src": [
+          "s2"
+        ]
+      },
+      "evidence": {
+        "team": null,
+        "teamNote": null,
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 4,
+        "utility": 7,
+        "utilityNote": "Infraestructura de video con uso real.",
+        "src": [
+          "s1"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "medium",
+            "code": "keystore",
+            "text": "Haz copia del keystore: si se pierde no se recupera.",
+            "src": [
+              "s2"
+            ]
+          }
+        ],
+        "permissions": null,
+        "dataShared": null
+      },
+      "discrepancies": [],
+      "strengths": [
+        "Funciona en Windows para transcodificar",
+        "Código abierto"
+      ],
+      "weaknesses": [
+        "Necesita mucho stake para recibir trabajo",
+        "Sin trabajo garantizado"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://docs.livepeer.org/network/reference/hardware.md"
+        ],
+        "githubRepo": "livepeer/go-livepeer",
+        "newsKeywords": [
+          "Livepeer"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://docs.livepeer.org/network/explanation/orchestrators",
+          "title": "Livepeer Docs — Orchestrators",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.livepeer.org/network/tutorials/run-your-first-orchestrator",
+          "title": "Livepeer Docs — Primer orquestador",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s3",
+          "url": "https://docs.livepeer.org/network/reference/faq",
+          "title": "Livepeer Docs — FAQ",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        },
+        {
+          "id": "s4",
+          "url": "https://docs.livepeer.org/network/reference/hardware",
+          "title": "Livepeer Docs — Hardware",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "id": "anyone",
+      "name": "Anyone Protocol (Relay)",
+      "category": "nodes",
+      "alsoIn": [
+        "bandwidth"
+      ],
+      "tagline": "Relé de red de privacidad en Linux; recompensas en $ANYONE.",
+      "description": "Red de privacidad por capas (similar a onion routing). Los operadores de relé aportan ancho de banda y cifrado.",
+      "whatYouDo": "Instalas el relé en Debian/Ubuntu (o una máquina virtual en Windows) y lo registras para recompensas.",
+      "links": {
+        "website": "https://www.anyone.io",
+        "docs": "https://docs.anyone.io/relay",
+        "github": "https://github.com/anyone-protocol",
+        "x": "https://x.com/AnyoneFDN",
+        "discord": "https://discord.com/invite/anyoneprotocol",
+        "telegram": "https://t.me/anyoneprotocol",
+        "download": "https://docs.anyone.io/relay/start.md"
+      },
+      "chain": "Ethereum",
+      "token": {
+        "symbol": "ANYONE",
+        "coingeckoId": "airtor-protocol",
+        "note": "En CoinGecko aparece con el id «airtor-protocol»."
+      },
+      "status": [
+        "mainnet",
+        "rewards",
+        "token"
+      ],
+      "statusNote": "Operadores de relé reciben recompensas en $ANYONE; preventa de hardware Router.",
+      "statusSrc": [
+        "s1"
+      ],
+      "discoveredAt": "2026-11-25",
+      "reviewedAt": "2026-11-25",
+      "lastOfficialUpdate": null,
+      "participation": {
+        "methods": [
+          "cli",
+          "hardware"
+        ],
+        "os": {
+          "windows": "vm",
+          "linux": "yes",
+          "macos": "vm"
+        },
+        "osNote": "«Currently designed for Linux». Windows y macOS mediante virtualización.",
+        "gpu": "no",
+        "consumerPc": "limited",
+        "alwaysOn": true,
+        "alwaysOnNote": null,
+        "internet": true,
+        "upfront": "none",
+        "upfrontNote": "El software no tiene coste conocido; el Router es hardware opcional en preventa.",
+        "staking": "unknown",
+        "stakingNote": null,
+        "countries": null,
+        "free": null,
+        "kyc": null,
+        "approval": false,
+        "steps": [
+          "Usa Debian/Ubuntu (o una VM).",
+          "Ejecuta el instalador rápido oficial.",
+          "Registra el relé en el panel de recompensas."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "requirements": {
+        "cpuCores": null,
+        "ramGB": null,
+        "diskGB": null,
+        "storageType": null,
+        "uploadMbps": null,
+        "downloadMbps": null,
+        "gpuVendors": null,
+        "gpuModels": null,
+        "vramGB": null,
+        "publicIp": null,
+        "uptimePct": null,
+        "notes": [
+          "Requisitos en docs.anyone.io/hardware (no revisado)."
+        ],
+        "src": [
+          "s2"
+        ]
+      },
+      "rewards": {
+        "tier": "confirmed",
+        "assets": [
+          "ANYONE"
+        ],
+        "what": "«Relay operators earn rewards... paid in $ANYONE tokens».",
+        "confirmed": true,
+        "howCalculated": null,
+        "distribution": null,
+        "withdrawal": null,
+        "realData": null,
+        "rates": [],
+        "src": [
+          "s1"
+        ]
+      },
+      "costs": {
+        "powerNote": "Bajo para un relé en PC o miniPC.",
+        "bandwidth": "Aporta ancho de banda (sin cifras).",
+        "hardware": "Opcional: Anyone Router (preventa).",
+        "servers": null,
+        "other": null,
+        "src": [
+          "s1"
+        ]
+      },
+      "evidence": {
+        "team": null,
+        "teamNote": null,
+        "openSource": true,
+        "audits": null,
+        "docsQuality": 3,
+        "utility": 6,
+        "utilityNote": "Red de privacidad; parte de los datos del sitio vienen de un resumen automático.",
+        "src": [
+          "s1"
+        ]
+      },
+      "security": {
+        "flags": [
+          {
+            "level": "medium",
+            "code": "relay-traffic",
+            "text": "Evaluación de la app: los relés transportan tráfico cifrado de terceros; si se configura como salida, el tráfico sale por tu IP."
+          },
+          {
+            "level": "low",
+            "code": "token-risk",
+            "text": "El propio sitio advierte de la «posible pérdida de todo el dinero invertido» en el token.",
+            "src": [
+              "s1"
+            ]
+          }
+        ],
+        "permissions": null,
+        "dataShared": null
+      },
+      "discrepancies": [],
+      "strengths": [
+        "Recompensas confirmadas",
+        "Código abierto"
+      ],
+      "weaknesses": [
+        "Pensado para Linux",
+        "Requisitos y fórmula de recompensas sin revisar"
+      ],
+      "history": [],
+      "monitor": {
+        "watch": [
+          "https://docs.anyone.io/relay/start.md"
+        ],
+        "githubRepo": null,
+        "newsKeywords": [
+          "Anyone Protocol",
+          "ANYONE token",
+          "ATOR"
+        ],
+        "officialDomains": []
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.anyone.io/",
+          "title": "Anyone Protocol — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        },
+        {
+          "id": "s2",
+          "url": "https://docs.anyone.io/relay/start.md",
+          "title": "Anyone Docs — iniciar un relé",
+          "consulted": "2026-11-25",
+          "kind": "docs"
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "id": "nodepay",
+      "name": "Nodepay",
+      "reviewedAt": "2026-11-25",
+      "reason": "El sitio oficial ahora se presenta como «plataforma de inteligencia colectiva» de señales y no describe un programa de nodos ni de ancho de banda. La documentación devuelve 403 a consultas automáticas.",
+      "src": [
+        {
+          "id": "s1",
+          "url": "https://nodepay.ai/",
+          "title": "Nodepay — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "id": "pipe-network",
+      "name": "Pipe Network",
+      "reviewedAt": "2026-11-25",
+      "reason": "El sitio vende almacenamiento de objetos, RPC de Solana e inferencia de IA con crédito prepago en USDC. No aparece ningún programa de nodos para participantes.",
+      "src": [
+        {
+          "id": "s1",
+          "url": "https://pipe.network/",
+          "title": "Pipe Network — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "id": "nexus",
+      "name": "Nexus",
+      "reviewedAt": "2026-11-25",
+      "reason": "El sitio se describe como «laboratorio de I+D»; docs.nexus.xyz no resuelve y el repositorio nexus-cli devuelve 404. No hay programa de prover verificable.",
+      "src": [
+        {
+          "id": "s1",
+          "url": "https://nexus.xyz/",
+          "title": "Nexus — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "id": "gradient",
+      "name": "Gradient Network",
+      "reviewedAt": "2026-11-25",
+      "reason": "El sitio no devolvió contenido verificable y docs.gradient.network no resuelve. Sin fuentes oficiales accesibles no se puede evaluar.",
+      "src": [
+        {
+          "id": "s1",
+          "url": "https://gradient.network/",
+          "title": "Gradient Network — sitio oficial",
+          "consulted": "2026-11-25",
+          "kind": "official"
+        }
+      ]
+    }
+  ]
+}

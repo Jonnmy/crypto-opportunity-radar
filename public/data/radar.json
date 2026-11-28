@@ -1,0 +1,1100 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T21:18:29.406Z",
+  "run": {
+    "startedAt": "2026-11-28T21:16:51.928Z",
+    "finishedAt": "2026-11-28T21:18:29.406Z",
+    "ok": true,
+    "sources": [
+      {
+        "id": "sites",
+        "name": "Sitios oficiales",
+        "ok": true,
+        "items": 23,
+        "ms": 6058,
+        "error": null
+      },
+      {
+        "id": "github-repos",
+        "name": "Repositorios de GitHub",
+        "ok": true,
+        "items": 15,
+        "ms": 15603,
+        "error": null
+      },
+      {
+        "id": "watch",
+        "name": "Páginas de requisitos vigiladas",
+        "ok": true,
+        "items": 24,
+        "ms": 4297,
+        "error": null
+      },
+      {
+        "id": "official-feeds",
+        "name": "Blogs oficiales (RSS/Atom)",
+        "ok": true,
+        "items": 3,
+        "ms": 296,
+        "error": null
+      },
+      {
+        "id": "coingecko-tracked",
+        "name": "Precios y tokens (CoinGecko)",
+        "ok": true,
+        "items": 20,
+        "ms": 226,
+        "error": null
+      },
+      {
+        "id": "coingecko-token-search",
+        "name": "Búsqueda de tokens nuevos (CoinGecko)",
+        "ok": true,
+        "items": 1,
+        "ms": 32513,
+        "error": null
+      },
+      {
+        "id": "coingecko-categories",
+        "name": "Categorías DePIN (CoinGecko)",
+        "ok": true,
+        "items": 209,
+        "ms": 6628,
+        "error": null
+      },
+      {
+        "id": "github-search",
+        "name": "Búsqueda de repositorios (GitHub)",
+        "ok": true,
+        "items": 1,
+        "ms": 26291,
+        "error": null
+      },
+      {
+        "id": "news",
+        "name": "Titulares de prensa cripto (RSS)",
+        "ok": true,
+        "items": 19,
+        "ms": 5556,
+        "error": null
+      }
+    ],
+    "trigger": "local-ui"
+  },
+  "projects": {
+    "grass": {
+      "site": {
+        "url": "https://www.grass.io",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://www.grass.io/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:52.421Z",
+        "lastOkAt": "2026-11-28T21:16:52.421Z",
+        "failStreak": 0
+      },
+      "github": null,
+      "market": {
+        "id": "grass",
+        "symbol": "GRASS",
+        "name": "Grass",
+        "image": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048",
+        "priceUsd": 0.351725,
+        "marketCap": 253932572,
+        "rank": 135,
+        "change7d": -5.4662,
+        "homepage": "https://grass.io/",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://grass-foundation.gitbook.io/grass-docs/how-to-guide/grass-points.md",
+          "ok": true,
+          "hash": "b21c9569475b63a835d684652eab14c14a4241f25b808950cde6885fd5002dc8",
+          "length": 6662,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:14.132Z"
+        }
+      ],
+      "feed": {
+        "url": "https://www.grass.io/feed.xml",
+        "latestTitle": "Where Does AI Training Data Come From?",
+        "latestDate": "2026-10-14T00:00:00.000Z",
+        "latestLink": "https://www.grass.io/learn/where-does-ai-training-data-come-from/",
+        "checkedAt": "2026-11-28T21:17:18.191Z"
+      }
+    },
+    "mysterium": {
+      "site": {
+        "url": "https://mystnodes.com",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://www.mystnodes.com/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:52.466Z",
+        "lastOkAt": "2026-11-28T21:16:52.466Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "mysteriumnetwork/node",
+        "pushedAt": "2026-11-16T15:08:55Z",
+        "stars": 1365,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:16:58.328Z",
+        "error": null
+      },
+      "market": {
+        "id": "mysterium",
+        "symbol": "MYST",
+        "name": "Mysterium",
+        "image": "https://coin-images.coingecko.com/coins/images/757/large/mysterium.png?1696501911",
+        "priceUsd": 0.119521,
+        "marketCap": 3876478,
+        "rank": 1686,
+        "change7d": -3.8908,
+        "homepage": "https://mysterium.network/",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://mystnodes.com/",
+          "ok": true,
+          "hash": "ad360eed5e0589198d3374614f16d50ce5779c36ddbe8444ec0b21ee0b03f057",
+          "length": 6811,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:14.001Z"
+        }
+      ],
+      "feed": null
+    },
+    "teneo": {
+      "site": {
+        "url": "https://teneo-protocol.ai",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://teneo-protocol.ai/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:55.320Z",
+        "lastOkAt": "2026-11-28T21:16:55.320Z",
+        "failStreak": 0
+      },
+      "github": null,
+      "market": {
+        "id": "teneo-protocol",
+        "symbol": "TENEO",
+        "name": "Teneo",
+        "image": "https://coin-images.coingecko.com/coins/images/38530/large/Teneo.PNG?1717764841",
+        "priceUsd": null,
+        "marketCap": null,
+        "rank": null,
+        "change7d": null,
+        "homepage": "https://teneo.pro",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:32.318Z"
+      },
+      "watch": [
+        {
+          "url": "https://teneo-protocol.ai/beacon",
+          "ok": true,
+          "hash": "ebbe509b2bb2290073f5f58cef83016a495fcea9896f2e16e5909525fc3a2317",
+          "length": 4663,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:13.838Z"
+        }
+      ],
+      "feed": null
+    },
+    "titan": {
+      "site": {
+        "url": "https://www.titannet.io",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://www.titannet.io/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:53.159Z",
+        "lastOkAt": "2026-11-28T21:16:53.159Z",
+        "failStreak": 0
+      },
+      "github": null,
+      "market": null,
+      "watch": [
+        {
+          "url": "https://www.titannet.io/earn/application",
+          "ok": true,
+          "hash": "e011eb947c2eb020244842bdca8ca7fed7966ea5c3206eef78589700aa21638e",
+          "length": 6226,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:13.747Z"
+        }
+      ],
+      "feed": null
+    },
+    "dawn": {
+      "site": {
+        "url": "https://infrastructure.finance",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://infrastructure.finance/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:52.899Z",
+        "lastOkAt": "2026-11-28T21:16:52.899Z",
+        "failStreak": 0
+      },
+      "github": null,
+      "market": null,
+      "watch": [
+        {
+          "url": "https://docs.infrastructure.finance/participate/validate-the-network.md",
+          "ok": true,
+          "hash": "d04ad531e1c32afb5699bd1156393850ebadc82285ed714cc5fe7a37691df366",
+          "length": 2670,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:14.068Z"
+        }
+      ],
+      "feed": null
+    },
+    "bless": {
+      "site": {
+        "url": "https://bless.network",
+        "ok": false,
+        "blocked": true,
+        "status": 403,
+        "finalUrl": "https://bless.network/",
+        "error": "HTTP 403",
+        "checkedAt": "2026-11-28T21:16:52.740Z",
+        "lastOkAt": "2026-11-28T21:16:52.740Z",
+        "failStreak": 0
+      },
+      "github": null,
+      "market": {
+        "id": "bless-2",
+        "symbol": "BLESS",
+        "name": "Bless",
+        "image": "https://coin-images.coingecko.com/coins/images/69339/large/Layer_1_%284%29.png?1758523043",
+        "priceUsd": 0.01403115,
+        "marketCap": 25840749,
+        "rank": 616,
+        "change7d": 8.868,
+        "homepage": "https://bless.network/",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "hash": null,
+          "length": 0,
+          "monitorable": false,
+          "changedAt": null,
+          "url": "https://docs.bless.network/run-a-node/faq.md",
+          "ok": false,
+          "checkedAt": "2026-11-28T21:17:14.082Z"
+        }
+      ],
+      "feed": null
+    },
+    "io-net": {
+      "site": {
+        "url": "https://io.net",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://io.net/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:52.924Z",
+        "lastOkAt": "2026-11-28T21:16:52.924Z",
+        "failStreak": 0
+      },
+      "github": null,
+      "market": {
+        "id": "io",
+        "symbol": "IO",
+        "name": "io.net",
+        "image": "https://coin-images.coingecko.com/coins/images/37754/large/io_blackbg.png?1715446363",
+        "priceUsd": 0.093093,
+        "marketCap": 39955941,
+        "rank": 459,
+        "change7d": -5.6957,
+        "homepage": "https://io.net",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://io.net/docs/guides/workers/supported-devices.md",
+          "ok": true,
+          "hash": "4de61e3c4e17f12874dc72bef229032a3945a3bc2fedeb683b9a3450a681c786",
+          "length": 1832,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:14.521Z"
+        },
+        {
+          "url": "https://io.net/docs/guides/workers/device-utilization-threshold.md",
+          "ok": true,
+          "hash": "76f6937bb4ac88ca822aab928c29497b636203087a2bc8c582a25ba6ba969fb9",
+          "length": 2449,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:14.709Z"
+        }
+      ],
+      "feed": null
+    },
+    "nosana": {
+      "site": {
+        "url": "https://nosana.com",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://nosana.com/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:53.326Z",
+        "lastOkAt": "2026-11-28T21:16:53.326Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "nosana-ci/nosana-cli",
+        "pushedAt": "2026-10-27T12:08:36Z",
+        "stars": 263,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:16:59.311Z",
+        "error": null
+      },
+      "market": {
+        "id": "nosana",
+        "symbol": "NOS",
+        "name": "Nosana",
+        "image": "https://coin-images.coingecko.com/coins/images/22553/large/POfb_I4u_400x400.jpg?1696521873",
+        "priceUsd": 0.304676,
+        "marketCap": 30467549,
+        "rank": 544,
+        "change7d": -4.4347,
+        "homepage": "https://nosana.io/",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://learn.nosana.com/hosts/grid.html",
+          "ok": true,
+          "hash": "623757c84f87e8a87e574d2c2df757ae243d506d679458caef6b7f196c11e4cd",
+          "length": 3492,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:14.518Z"
+        }
+      ],
+      "feed": null
+    },
+    "clore-ai": {
+      "site": {
+        "url": "https://clore.ai",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://clore.ai/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:53.235Z",
+        "lastOkAt": "2026-11-28T21:16:53.235Z",
+        "failStreak": 0
+      },
+      "github": null,
+      "market": {
+        "id": "clore-ai",
+        "symbol": "CLORE",
+        "name": "Clore.ai",
+        "image": "https://coin-images.coingecko.com/coins/images/30959/large/CLORE_Logo_200x200_PNG.png?1696529798",
+        "priceUsd": 0.00124703,
+        "marketCap": 792756,
+        "rank": 2998,
+        "change7d": -9.1864,
+        "homepage": "https://clore.ai",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://docs.clore.ai/help/faq.md",
+          "ok": true,
+          "hash": "305b3ea72f5fc6f607736894f3eef210a440ded14839197b8f6f5c6093eeaeec",
+          "length": 21280,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:14.297Z"
+        }
+      ],
+      "feed": null
+    },
+    "render": {
+      "site": {
+        "url": "https://rendernetwork.com",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://rendernetwork.com/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:53.552Z",
+        "lastOkAt": "2026-11-28T21:16:53.552Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "rendernetwork/RNPs",
+        "pushedAt": "2026-11-24T21:05:47Z",
+        "stars": 50,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:17:00.415Z",
+        "error": null
+      },
+      "market": {
+        "id": "render-token",
+        "symbol": "RENDER",
+        "name": "Render",
+        "image": "https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529",
+        "priceUsd": 1.31,
+        "marketCap": 729838174,
+        "rank": 78,
+        "change7d": 0.3837,
+        "homepage": "http://renderfoundation.com",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://know.rendernetwork.com/general-render-network/what-role-am-i/how-to-get-started-1/render-compute-network-gpu-compute-node-waitlist-faq.md",
+          "ok": true,
+          "hash": "8b79ced2f8b7ddde715899f83e445d3c123b918b17a17243e79064775f9c9c4a",
+          "length": 10502,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:14.628Z"
+        }
+      ],
+      "feed": null
+    },
+    "aethir": {
+      "site": {
+        "url": "https://aethir.com",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://aethir.com/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:53.745Z",
+        "lastOkAt": "2026-11-28T21:16:53.745Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "AethirApp/checker-client",
+        "pushedAt": "2025-01-14T09:21:23Z",
+        "stars": 0,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:17:01.522Z",
+        "error": null
+      },
+      "market": {
+        "id": "aethir",
+        "symbol": "ATH",
+        "name": "Aethir",
+        "image": "https://coin-images.coingecko.com/coins/images/36179/large/logogram_circle_dark_green_vb_green_%281%29.png?1718232706",
+        "priceUsd": 0.00349244,
+        "marketCap": 70298709,
+        "rank": 306,
+        "change7d": -2.682,
+        "homepage": "https://www.aethir.com/",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://docs.aethir.com/checker-guide/how-to-purchase-checker-nodes/checker-node-sales-closed.md",
+          "ok": true,
+          "hash": "67c07ace3fb5b97918a80496a7ec376005e8d625dc2d48eeecb30e6ec0c7e3da",
+          "length": 4713,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:15.127Z"
+        }
+      ],
+      "feed": null
+    },
+    "theta-edge": {
+      "site": {
+        "url": "https://www.thetatoken.org",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://www.thetatoken.org/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:53.587Z",
+        "lastOkAt": "2026-11-28T21:16:53.587Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "thetatoken/theta-protocol-ledger",
+        "pushedAt": "2026-11-02T13:21:45Z",
+        "stars": 363,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:17:02.583Z",
+        "error": null
+      },
+      "market": {
+        "id": "theta-fuel",
+        "symbol": "TFUEL",
+        "name": "Theta Fuel",
+        "image": "https://coin-images.coingecko.com/coins/images/8029/large/1_0YusgngOrriVg4ZYx4wOFQ.png?1696508251",
+        "priceUsd": 0.00697979,
+        "marketCap": 52660811,
+        "rank": 369,
+        "change7d": 7.7068,
+        "homepage": "https://www.thetatoken.org/",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://docs.thetatoken.org/docs/setup-theta-edge-node.md",
+          "ok": true,
+          "hash": "cdbae88355d2179702632a2d62c9debed2e50cbfeff675c52bb4a788c742d626",
+          "length": 1979,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:17.895Z"
+        }
+      ],
+      "feed": null
+    },
+    "golem": {
+      "site": {
+        "url": "https://www.golem.network",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://www.golem.network/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:53.725Z",
+        "lastOkAt": "2026-11-28T21:16:53.725Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "golemfactory/yagna",
+        "pushedAt": "2026-11-11T18:03:52Z",
+        "stars": 5,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:17:03.721Z",
+        "error": null
+      },
+      "market": {
+        "id": "golem",
+        "symbol": "GLM",
+        "name": "Golem",
+        "image": "https://coin-images.coingecko.com/coins/images/542/large/Golem_Submark_Positive_RGB.png?1696501761",
+        "priceUsd": 0.09422,
+        "marketCap": 94219910,
+        "rank": 246,
+        "change7d": 7.5271,
+        "homepage": "https://golem.network/",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://docs.golem.network/docs/providers/provider-installation",
+          "ok": true,
+          "hash": "608e277608d816d320e9e70d70a383772fbbba382bc8c0828d4fba9d63d807dc",
+          "length": 13594,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:15.092Z"
+        }
+      ],
+      "feed": null
+    },
+    "gridcoin": {
+      "site": {
+        "url": "https://gridcoin.us",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://gridcoin.us/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:53.987Z",
+        "lastOkAt": "2026-11-28T21:16:53.987Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "gridcoin-community/Gridcoin-Research",
+        "pushedAt": "2026-11-28T17:45:37Z",
+        "stars": 613,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:17:04.824Z",
+        "error": null
+      },
+      "market": {
+        "id": "gridcoin-research",
+        "symbol": "GRC",
+        "name": "Gridcoin",
+        "image": "https://coin-images.coingecko.com/coins/images/243/large/gridcoin.png?1696501596",
+        "priceUsd": 0.00519703,
+        "marketCap": 2630194,
+        "rank": 1945,
+        "change7d": -2.207,
+        "homepage": "http://www.gridcoin.us",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://gridcoin.us/guides/earn-grc.htm",
+          "ok": true,
+          "hash": "fa650612c5c9cd9cbcde7de65bdcbd0691a287e86a8234f20a41c4a8940165e8",
+          "length": 13547,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:15.116Z"
+        }
+      ],
+      "feed": null
+    },
+    "gensyn": {
+      "site": {
+        "url": "https://www.gensyn.ai",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://www.gensyn.ai/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:54.920Z",
+        "lastOkAt": "2026-11-28T21:16:54.920Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "gensyn-ai/rl-swarm",
+        "pushedAt": "2026-11-16T23:43:11Z",
+        "stars": 1675,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:17:05.911Z",
+        "error": null
+      },
+      "market": {
+        "id": "gensyn",
+        "symbol": "AI",
+        "name": "Gensyn",
+        "image": "https://coin-images.coingecko.com/coins/images/71027/large/gensyn-foundation-icon-transparent.png?1795885352",
+        "priceUsd": 0.01441035,
+        "marketCap": 18800868,
+        "rank": 769,
+        "change7d": 3.912,
+        "homepage": "https://www.gensyn.ai/",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://docs.gensyn.ai/testnet/rl-swarm",
+          "ok": true,
+          "hash": "468e9a01af98afeac2b2c446f69a066caf064619bedc9cf49a9e4a24890dbb68",
+          "length": 3829,
+          "monitorable": true,
+          "changedAt": "2026-11-28T21:17:15.483Z",
+          "checkedAt": "2026-11-28T21:17:15.483Z"
+        }
+      ],
+      "feed": null
+    },
+    "bittensor": {
+      "site": {
+        "url": "https://bittensor.com",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://www.bittensor.com/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:54.328Z",
+        "lastOkAt": "2026-11-28T21:16:54.328Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "opentensor/subtensor",
+        "pushedAt": "2026-11-28T21:13:04Z",
+        "stars": 409,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:17:07.196Z",
+        "error": null
+      },
+      "market": {
+        "id": "bittensor",
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "image": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
+        "priceUsd": 180.54,
+        "marketCap": 2118247637,
+        "rank": 38,
+        "change7d": -2.3045,
+        "homepage": "https://bittensor.com/",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://bittensor.com/docs/guides/mining",
+          "ok": true,
+          "hash": "4ad26eaaf1cae270c5ddf1decef16d22e0b0d7196b37ba194511b9b4d8b42975",
+          "length": 8680,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:15.422Z"
+        }
+      ],
+      "feed": null
+    },
+    "storj": {
+      "site": {
+        "url": "https://storj.dev/node",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://storj.dev/node",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:54.482Z",
+        "lastOkAt": "2026-11-28T21:16:54.482Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "storj/storj",
+        "pushedAt": "2026-11-27T15:05:13Z",
+        "stars": 3286,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:17:08.115Z",
+        "error": null
+      },
+      "market": {
+        "id": "storj",
+        "symbol": "STORJ",
+        "name": "Storj",
+        "image": "https://coin-images.coingecko.com/coins/images/949/large/storj.png?1696502065",
+        "priceUsd": 0.01223891,
+        "marketCap": 5201543,
+        "rank": 1488,
+        "change7d": -7.3022,
+        "homepage": "https://storj.io",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://storj.dev/node/payouts",
+          "ok": true,
+          "hash": "e6dc25d68c37141678f7cb94b45b0399d052fc977e32e39876e89ffd9ce5167a",
+          "length": 7321,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:15.655Z"
+        },
+        {
+          "url": "https://storj.dev/node/get-started/prerequisites",
+          "ok": true,
+          "hash": "16a349342ba0ba507f8a12eca72f3bec0cae83f61af99cfd96e606bc53000da1",
+          "length": 6139,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:15.702Z"
+        }
+      ],
+      "feed": null
+    },
+    "sia": {
+      "site": {
+        "url": "https://sia.tech",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://sia.tech/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:57.354Z",
+        "lastOkAt": "2026-11-28T21:16:57.354Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "SiaFoundation/hostd",
+        "pushedAt": "2026-11-25T10:54:19Z",
+        "stars": 78,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:17:09.195Z",
+        "error": null
+      },
+      "market": {
+        "id": "siacoin",
+        "symbol": "SC",
+        "name": "Siacoin",
+        "image": "https://coin-images.coingecko.com/coins/images/289/large/shard_transparent_200.png?1752867579",
+        "priceUsd": 0.00058694,
+        "marketCap": 29200968,
+        "rank": 564,
+        "change7d": -4.8481,
+        "homepage": "https://sia.tech/",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://docs.sia.tech/provide-storage/about-hosting-on-sia.md",
+          "ok": true,
+          "hash": "0ee5efc2bb4120f5021a49fbf27ac2b1d1504805577885bb71d955ad233c140a",
+          "length": 16918,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:15.694Z"
+        }
+      ],
+      "feed": {
+        "url": "https://sia.tech/blog/feed.xml",
+        "latestTitle": "What&#x27;s new in Sia Storage 1.15 for iPhone and Android",
+        "latestDate": "2026-11-04T11:00:00.000Z",
+        "latestLink": "https://sia.tech/blog/whats-new-in-sia-storage-1-15",
+        "checkedAt": "2026-11-28T21:17:18.169Z"
+      }
+    },
+    "swarm": {
+      "site": {
+        "url": "https://ethswarm.org",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://www.ethswarm.org/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:57.662Z",
+        "lastOkAt": "2026-11-28T21:16:57.662Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "ethersphere/bee",
+        "pushedAt": "2026-11-27T21:48:43Z",
+        "stars": 1484,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:17:10.287Z",
+        "error": null
+      },
+      "market": {
+        "id": "swarm-bzz",
+        "symbol": "BZZ",
+        "name": "Swarm",
+        "image": "https://coin-images.coingecko.com/coins/images/16509/large/Circle_Orange_onWhite.png?1696516071",
+        "priceUsd": 0.079527,
+        "marketCap": 5022107,
+        "rank": 1518,
+        "change7d": -11.6026,
+        "homepage": "https://ethswarm.org/",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://docs.ethswarm.org/docs/bee/working-with-bee/staking",
+          "ok": true,
+          "hash": "0fb982dc62acdd4cbb1678bbe6d3eca8cbf82d8b39bcb62e8222f09417237f3c",
+          "length": 34017,
+          "monitorable": true,
+          "changedAt": "2026-11-28T21:17:16.534Z",
+          "checkedAt": "2026-11-28T21:17:16.534Z"
+        }
+      ],
+      "feed": null
+    },
+    "filecoin": {
+      "site": {
+        "url": "https://filecoin.io",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://filecoin.io/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:57.994Z",
+        "lastOkAt": "2026-11-28T21:16:57.994Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "filecoin-project/curio",
+        "pushedAt": "2026-11-27T06:17:51Z",
+        "stars": 50,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:17:11.408Z",
+        "error": null
+      },
+      "market": {
+        "id": "filecoin",
+        "symbol": "FIL",
+        "name": "Filecoin",
+        "image": "https://coin-images.coingecko.com/coins/images/12817/large/filecoin.png?1696512609",
+        "priceUsd": 0.503042,
+        "marketCap": 429762550,
+        "rank": 104,
+        "change7d": -2.2708,
+        "homepage": "https://filecoin.io/",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://docs.filecoin.io/provide-storage/agent-quickstart.md",
+          "ok": true,
+          "hash": "4a48b3dac47ed06a95fea2b5b90d232f42af36a4734136c17c1a11061fdb2537",
+          "length": 70630,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:16.025Z"
+        }
+      ],
+      "feed": null
+    },
+    "akash": {
+      "site": {
+        "url": "https://akash.network",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://akash.network/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:55.368Z",
+        "lastOkAt": "2026-11-28T21:16:55.368Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "akash-network/provider",
+        "pushedAt": "2026-11-02T18:12:21Z",
+        "stars": 184,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:17:12.534Z",
+        "error": null
+      },
+      "market": {
+        "id": "akash-network",
+        "symbol": "AKT",
+        "name": "Akash Network",
+        "image": "https://coin-images.coingecko.com/coins/images/12785/large/akash-logo.png?1696512580",
+        "priceUsd": 0.473496,
+        "marketCap": 142196594,
+        "rank": 185,
+        "change7d": -7.1159,
+        "homepage": "https://akash.network",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://akash.network/docs/providers/getting-started/hardware-requirements",
+          "ok": true,
+          "hash": "1bab99214cf24b32844c53d17ea80fb9e8e1083fb134c7d2cad6bb096de3852c",
+          "length": 7054,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:16.234Z"
+        }
+      ],
+      "feed": {
+        "url": "https://akash.network/blog.xml",
+        "latestTitle": "Introducing Akash Compute Forwards: A Forward Market for the GPU-Hour",
+        "latestDate": "2026-11-17T00:00:00.000Z",
+        "latestLink": "https://akash.network/blog/undefined/",
+        "checkedAt": "2026-11-28T21:17:18.056Z"
+      }
+    },
+    "livepeer": {
+      "site": {
+        "url": "https://livepeer.org",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://livepeer.org/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:55.981Z",
+        "lastOkAt": "2026-11-28T21:16:55.981Z",
+        "failStreak": 0
+      },
+      "github": {
+        "repo": "livepeer/go-livepeer",
+        "pushedAt": "2026-11-24T09:53:44Z",
+        "stars": 588,
+        "archived": false,
+        "checkedAt": "2026-11-28T21:17:13.598Z",
+        "error": null
+      },
+      "market": {
+        "id": "livepeer",
+        "symbol": "LPT",
+        "name": "Livepeer",
+        "image": "https://coin-images.coingecko.com/coins/images/7137/large/badge-logo-circuit-green.png?1719357686",
+        "priceUsd": 1.038,
+        "marketCap": 51584320,
+        "rank": 371,
+        "change7d": 2.9266,
+        "homepage": "https://livepeer.org/",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://docs.livepeer.org/network/reference/hardware.md",
+          "ok": true,
+          "hash": "860ad91b10942b1cddd770003073e17f847d7787601087230ccbb8d01fade9ed",
+          "length": 3940,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:16.367Z"
+        }
+      ],
+      "feed": null
+    },
+    "anyone": {
+      "site": {
+        "url": "https://www.anyone.io",
+        "ok": true,
+        "blocked": false,
+        "status": 200,
+        "finalUrl": "https://www.anyone.io/",
+        "error": null,
+        "checkedAt": "2026-11-28T21:16:55.755Z",
+        "lastOkAt": "2026-11-28T21:16:55.755Z",
+        "failStreak": 0
+      },
+      "github": null,
+      "market": {
+        "id": "airtor-protocol",
+        "symbol": "ANYONE",
+        "name": "ANyONe Protocol",
+        "image": "https://coin-images.coingecko.com/coins/images/29690/large/AirTor.png?1696528623",
+        "priceUsd": 0.131546,
+        "marketCap": 12674487,
+        "rank": 955,
+        "change7d": 8.663,
+        "homepage": "https://anyone.io/",
+        "homepageMatch": true,
+        "checkedAt": "2026-11-28T21:17:18.417Z"
+      },
+      "watch": [
+        {
+          "url": "https://docs.anyone.io/relay/start.md",
+          "ok": true,
+          "hash": "bc84ad487e6789b905f4d13fa08095da8e55ba7af3a071f3bc15eb3ff0998fb5",
+          "length": 10382,
+          "monitorable": true,
+          "changedAt": null,
+          "checkedAt": "2026-11-28T21:17:16.489Z"
+        }
+      ],
+      "feed": null
+    }
+  }
+}

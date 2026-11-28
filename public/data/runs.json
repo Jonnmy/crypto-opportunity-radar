@@ -1,0 +1,253 @@
+{
+  "runs": [
+    {
+      "startedAt": "2026-11-28T21:16:51.928Z",
+      "finishedAt": "2026-11-28T21:18:29.406Z",
+      "trigger": "local-ui",
+      "ok": true,
+      "newCandidates": 11,
+      "newEvents": 2,
+      "sources": [
+        {
+          "id": "sites",
+          "name": "Sitios oficiales",
+          "ok": true,
+          "items": 23,
+          "ms": 6058,
+          "error": null
+        },
+        {
+          "id": "github-repos",
+          "name": "Repositorios de GitHub",
+          "ok": true,
+          "items": 15,
+          "ms": 15603,
+          "error": null
+        },
+        {
+          "id": "watch",
+          "name": "Páginas de requisitos vigiladas",
+          "ok": true,
+          "items": 24,
+          "ms": 4297,
+          "error": null
+        },
+        {
+          "id": "official-feeds",
+          "name": "Blogs oficiales (RSS/Atom)",
+          "ok": true,
+          "items": 3,
+          "ms": 296,
+          "error": null
+        },
+        {
+          "id": "coingecko-tracked",
+          "name": "Precios y tokens (CoinGecko)",
+          "ok": true,
+          "items": 20,
+          "ms": 226,
+          "error": null
+        },
+        {
+          "id": "coingecko-token-search",
+          "name": "Búsqueda de tokens nuevos (CoinGecko)",
+          "ok": true,
+          "items": 1,
+          "ms": 32513,
+          "error": null
+        },
+        {
+          "id": "coingecko-categories",
+          "name": "Categorías DePIN (CoinGecko)",
+          "ok": true,
+          "items": 209,
+          "ms": 6628,
+          "error": null
+        },
+        {
+          "id": "github-search",
+          "name": "Búsqueda de repositorios (GitHub)",
+          "ok": true,
+          "items": 1,
+          "ms": 26291,
+          "error": null
+        },
+        {
+          "id": "news",
+          "name": "Titulares de prensa cripto (RSS)",
+          "ok": true,
+          "items": 19,
+          "ms": 5556,
+          "error": null
+        }
+      ],
+      "errors": []
+    },
+    {
+      "startedAt": "2026-11-26T00:55:12.668Z",
+      "finishedAt": "2026-11-26T00:58:16.263Z",
+      "trigger": "local-inicial",
+      "ok": true,
+      "newCandidates": 11,
+      "newEvents": 1,
+      "sources": [
+        {
+          "id": "sites",
+          "name": "Sitios oficiales",
+          "ok": true,
+          "items": 23,
+          "ms": 4690,
+          "error": null
+        },
+        {
+          "id": "github-repos",
+          "name": "Repositorios de GitHub",
+          "ok": true,
+          "items": 15,
+          "ms": 15626,
+          "error": null
+        },
+        {
+          "id": "watch",
+          "name": "Páginas de requisitos vigiladas",
+          "ok": true,
+          "items": 24,
+          "ms": 4434,
+          "error": null
+        },
+        {
+          "id": "official-feeds",
+          "name": "Blogs oficiales (RSS/Atom)",
+          "ok": true,
+          "items": 3,
+          "ms": 355,
+          "error": null
+        },
+        {
+          "id": "coingecko-tracked",
+          "name": "Precios y tokens (CoinGecko)",
+          "ok": true,
+          "items": 20,
+          "ms": 19788,
+          "error": null
+        },
+        {
+          "id": "coingecko-token-search",
+          "name": "Búsqueda de tokens nuevos (CoinGecko)",
+          "ok": true,
+          "items": 1,
+          "ms": 32243,
+          "error": null
+        },
+        {
+          "id": "coingecko-categories",
+          "name": "Categorías DePIN (CoinGecko)",
+          "ok": true,
+          "items": 212,
+          "ms": 75053,
+          "error": null
+        },
+        {
+          "id": "github-search",
+          "name": "Búsqueda de repositorios (GitHub)",
+          "ok": true,
+          "items": 1,
+          "ms": 26355,
+          "error": null
+        },
+        {
+          "id": "news",
+          "name": "Titulares de prensa cripto (RSS)",
+          "ok": true,
+          "items": 11,
+          "ms": 5039,
+          "error": null
+        }
+      ],
+      "errors": []
+    },
+    {
+      "startedAt": "2026-11-26T00:46:56.457Z",
+      "finishedAt": "2026-11-26T00:53:47.355Z",
+      "trigger": "local-inicial",
+      "ok": true,
+      "newCandidates": 1,
+      "newEvents": 5,
+      "sources": [
+        {
+          "id": "sites",
+          "name": "Sitios oficiales",
+          "ok": true,
+          "items": 22,
+          "ms": 6605,
+          "error": null
+        },
+        {
+          "id": "github-repos",
+          "name": "Repositorios de GitHub",
+          "ok": true,
+          "items": 15,
+          "ms": 15664,
+          "error": null
+        },
+        {
+          "id": "watch",
+          "name": "Páginas de requisitos vigiladas",
+          "ok": true,
+          "items": 24,
+          "ms": 4535,
+          "error": null
+        },
+        {
+          "id": "official-feeds",
+          "name": "Blogs oficiales (RSS/Atom)",
+          "ok": true,
+          "items": 3,
+          "ms": 327,
+          "error": null
+        },
+        {
+          "id": "coingecko-tracked",
+          "name": "Precios y tokens (CoinGecko)",
+          "ok": true,
+          "items": 19,
+          "ms": 303919,
+          "error": null
+        },
+        {
+          "id": "coingecko-token-search",
+          "name": "Búsqueda de tokens nuevos (CoinGecko)",
+          "ok": true,
+          "items": 1,
+          "ms": 47583,
+          "error": null
+        },
+        {
+          "id": "coingecko-categories",
+          "name": "Categorías DePIN (CoinGecko)",
+          "ok": true,
+          "items": 212,
+          "ms": 4778,
+          "error": null
+        },
+        {
+          "id": "github-search",
+          "name": "Búsqueda de repositorios (GitHub)",
+          "ok": true,
+          "items": 1,
+          "ms": 26304,
+          "error": null
+        },
+        {
+          "id": "news",
+          "name": "Titulares de prensa cripto (RSS)",
+          "ok": true,
+          "items": 0,
+          "ms": 1177,
+          "error": null
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

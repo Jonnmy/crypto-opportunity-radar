@@ -1,0 +1,75 @@
+{
+  "_doc": "Fuentes de descubrimiento. Ver README, sección «Cómo agregar fuentes».",
+  "coingecko": {
+    "enabled": true,
+    "categories": [
+      "depin"
+    ],
+    "maxPages": 2,
+    "verifyHomepageEveryDays": 28
+  },
+  "github": {
+    "enabled": true,
+    "lookbackDays": 21,
+    "minStars": 5,
+    "queries": [
+      "topic:depin",
+      "topic:depin-node",
+      "depin node in:name,description",
+      "incentivized testnet node in:description",
+      "gpu compute network provider in:description topic:web3"
+    ],
+    "excludePattern": "(bot|farm|auto[-_ ]?(claim|ref|tap)|airdrop[-_ ]?(hunter|claimer|script)|sybil|multi[-_ ]?account|referral|faucet[-_ ]?claimer|drainer)"
+  },
+  "news": {
+    "enabled": true,
+    "lookbackDays": 21,
+    "feeds": [
+      {
+        "name": "The Block",
+        "url": "https://www.theblock.co/rss.xml"
+      },
+      {
+        "name": "Cointelegraph",
+        "url": "https://cointelegraph.com/rss"
+      },
+      {
+        "name": "CoinDesk",
+        "url": "https://www.coindesk.com/arc/outboundfeeds/rss/"
+      },
+      {
+        "name": "Decrypt",
+        "url": "https://decrypt.co/feed"
+      },
+      {
+        "name": "Google News · DePIN crypto",
+        "url": "https://news.google.com/rss/search?q=DePIN%20crypto%20when%3A14d&hl=en-US&gl=US&ceid=US:en"
+      },
+      {
+        "name": "Google News · testnet incentivada",
+        "url": "https://news.google.com/rss/search?q=%22incentivized%20testnet%22%20OR%20%22testnet%20launch%22%20crypto%20when%3A14d&hl=en-US&gl=US&ceid=US:en"
+      },
+      {
+        "name": "Google News · nodos con recompensas",
+        "url": "https://news.google.com/rss/search?q=%22run%20a%20node%22%20OR%20%22node%20operators%22%20rewards%20crypto%20when%3A14d&hl=en-US&gl=US&ceid=US:en"
+      },
+      {
+        "name": "Google News · GPU/ancho de banda descentralizado",
+        "url": "https://news.google.com/rss/search?q=%22decentralized%20GPU%22%20OR%20%22bandwidth%20sharing%22%20OR%20%22decentralized%20compute%22%20crypto%20when%3A14d&hl=en-US&gl=US&ceid=US:en"
+      }
+    ],
+    "discoveryPattern": "\\b(depin|incentivi[sz]ed testnet|testnet (launch|goes live|opens)|node operators?|run a node|points program|points campaign|gpu network|decentralized (compute|storage|bandwidth|wireless|gpu)|bandwidth[- ]sharing|proof of (coverage|bandwidth))\\b"
+  },
+  "officialFeeds": {
+    "enabled": true,
+    "_doc": "El recolector busca <link rel=alternate type=application/rss+xml> en la web oficial de cada proyecto. Puedes forzar una URL aquí.",
+    "overrides": {}
+  },
+  "thresholds": {
+    "staleDays": 180,
+    "siteFailStreakAlert": 2,
+    "candidateRetentionDays": 120,
+    "maxEvents": 600,
+    "maxRuns": 52
+  }
+}

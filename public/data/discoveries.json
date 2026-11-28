@@ -1,0 +1,4875 @@
+{
+  "generatedAt": "2026-11-28T21:18:29.406Z",
+  "baselineAt": "2026-11-26T00:53:47.355Z",
+  "lastRunAt": "2026-11-28T21:17:50.931Z",
+  "candidates": [
+    {
+      "key": "news:62e2af7e071579",
+      "name": "15 December: Ethereum schedules Glamsterdam testnet launch despite gas concerns - www.tmgm.com",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWEtpZWhFSjFET0FBN3hrbVpXX0h0aGJwTVkyc3BGVXU2aUM5UGk0RjVkM21odVdUMHZrTGdZZ3UwclU3STZuSW9NX1pUQTZXNXdPb3VqdXZoRTlrTG9zVVUwV3pUQWl5blI5NWNON0d5TUJybHZEOG8wZDAyOTR4anpvdi03NTVPSHBRMk9HcDVaR2hXcm00QjJjMTQ3anY5RjBlN29ER3k5dXUtcE9WaHFIQ1k2dHkxb1lsOHJ4bXFENFhGY2hwYWdrb2pGd05oRDdTajhrMA?oc=5",
+      "baseline": false,
+      "evidence": "15 December: Ethereum schedules Glamsterdam testnet launch despite gas concerns www.tmgm.com",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-28"
+      },
+      "firstSeen": "2026-11-28T21:17:50.931Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:57d59d10e73a4e",
+      "name": "DePIN Coverage Verification: Can Coverage Maps Prove Real Service? - CoinGabbar",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3NHdXlLRWFRcWM4bGsxbDhxNkwtdXlsSER5V2xfRmJ1eElndlVhc2xKdU9oSndTT0w3YTZ1NllZSVpKQ1VIUWVmRW9NcWtacHhCRU5DZEFoYjRkZ2JjOFZFWmZjZzQxN2c1cm1qc2lad1JNVmdyWUtNSG80c3FQSA?oc=5",
+      "baseline": false,
+      "evidence": "DePIN Coverage Verification: Can Coverage Maps Prove Real Service? CoinGabbar",
+      "guessCategory": null,
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-27"
+      },
+      "firstSeen": "2026-11-28T21:17:50.931Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:5c02ef5220fd90",
+      "name": "DePIN vs Big Tech: Where Compute and Storage Costs Really Differ - Coin Edition",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzBFb25GVUxOUGhGbXJjdUVmc1NUakJRZTZGYXdQN0FEMWJ3NlExZ1ZTa09KUndnd2RLRmN1ZTlvVGxEN2lEMlZsbGJaWlB5Wk9VZkh3bGRVNHJpTjR3QmV5VGZ6NFppY0FrY0N0V2VFU24wVm9kUzR0QndFNjFPaTF2Ui00WEtzSWxBZ1pHR3ZnUQ?oc=5",
+      "baseline": false,
+      "evidence": "DePIN vs Big Tech: Where Compute and Storage Costs Really Differ Coin Edition",
+      "guessCategory": "storage",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-28"
+      },
+      "firstSeen": "2026-11-28T21:17:50.931Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:75ae3ef7e03220",
+      "name": "Ethereum co-founder urges delay of Glamsterdam upgrade over smart contract risks before Dec 15 testnet launch - Pluang",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbktwXzlpb3prbnI2MTkyUkhfMkVISFQ1NE5ESDlleG5NTjluZVozaTVoYUI2RzdXZGtVLW5KVjhfYjNFWGNtRE9mbmp6cEJFY3VvQmdQa2lRSFJITlZxbUlXTm01VnRyeFhIRlpBQ25sY0tONWVaaHJrMmFwZjlaOWVlVlNXV0pYMmVfeXdzLUFOSTVTeC1HSU5yTQ?oc=5",
+      "baseline": false,
+      "evidence": "Ethereum co-founder urges delay of Glamsterdam upgrade over smart contract risks before Dec 15 testnet launch Pluang",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-28"
+      },
+      "firstSeen": "2026-11-28T21:17:50.931Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:2f6d02fff30702",
+      "name": "Ethereum Devs Set Glamsterdam Hoodi Testnet Launch for December 15: What To Know - CoinCodex",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbEJPVHVsclExNllRdU5DNWctZVpFQzE3akdEZ1lZWlRzMHFHd3BpVlFlUkE1MzRFTG9nREtXQjVjT2djQXREYnh3RGNFSVJVMFMzWTNFRnA4OW5SQWpaWGV6eVhuNi04dUR6TkF0TTBwbmxqaEs0VnNGLVdWVVRDem4wdmgwR3ZDQnVIRDl6bTludk1tNmxyc1RHRVZ3NExRMWdGUFk2QkVXdWlKNTM2OWFsMWxid2c?oc=5",
+      "baseline": false,
+      "evidence": "Ethereum Devs Set Glamsterdam Hoodi Testnet Launch for December 15: What To Know CoinCodex",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-28"
+      },
+      "firstSeen": "2026-11-28T21:17:50.931Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:809d966d8e385c",
+      "name": "Ethereum schedules Glamsterdam testnet launch for 15 December despite gas concerns - www.tmgm.com",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTURrdTZTd3d3ZVYxdEwwTjRKZDlaWWJUWk51MUlSTXV2OGNncHRHbXN2TEJQMFVodkhYbWlwOHpfT0liMEN0VDFDTGtOM0JWZlNTd08yVVB4dGwyNFZvLVFqV3AwMnVJeUdJX3hES2RPTjdwelpYR01aN09TRDBnRkRyOUFuMjR3MnE2ZUpjRXg1TUxGRlhvdTJGaGtUT0Y4ZmVQUnNhUDI2QmdwYmw3SHBXRHNpMXc2NHppdjVEeWxfOHA0NHRTdzJsYjQxbi1SUjMwM1pmbjU2Zw?oc=5",
+      "baseline": false,
+      "evidence": "Ethereum schedules Glamsterdam testnet launch for 15 December despite gas concerns www.tmgm.com",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-28"
+      },
+      "firstSeen": "2026-11-28T21:17:50.931Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:010a7274aef783",
+      "name": "Ethereum sets December 15 Glamsterdam testnet launch despite gas concerns - FXStreet",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSUhELU5vbnp5VS1KdE5zaEM3WUtnWTgxbXZtdGRXZHpidjN1Y1p3c3NWM0JReTJTN3FuUWhsUVFkSV95MC0xc09wM3BvVXNWdGNYcVFUSWItQ0ctT0oycTNncEtRNWtyQTNVYVd4RWIwcldRdTRtcDNQTlVyNUpHXzByRzI0T19vM25WOWcxbWhzaUlzbERjOUFoXy1jMjY4b1p1Vkd5ZGtKRTlHejRkT1RxN3FuelJrdllJclBqWm9Lb29MMHZnZVdyWGFsdw?oc=5",
+      "baseline": false,
+      "evidence": "Ethereum sets December 15 Glamsterdam testnet launch despite gas concerns FXStreet",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-28"
+      },
+      "firstSeen": "2026-11-28T21:17:50.931Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:d3982fdf0786f6",
+      "name": "Ethereum sets December 15 Glamsterdam testnet launch despite gas concerns - tmgm.com",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNXNyenJRMFNmRVNQWkpwa09Ha1dQb3JTUV9HbnkzWWNoX2ZhQldCRkp1eWctNWhnczk2MmFOaUI5M19rMmxZN2dZdFB0N24wV25mZHBKNHVIcV9CSHRlWFBtMFVpNFNPNEE0emQ2VHVkUElBZjZiYVJZcjVoNHlVdEJUd0haMVJIcnZvVVVFdEFreHVpMVVVRDNhYUpPRU1IVW1LNmNNSFNwMng2Um9VS0laN0V5TVA1UjdqR2VmV1RpbXJLejZUM3BsMmk4N3I4dWlDXzJkRFg1QQ?oc=5",
+      "baseline": false,
+      "evidence": "Ethereum sets December 15 Glamsterdam testnet launch despite gas concerns tmgm.com",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-28"
+      },
+      "firstSeen": "2026-11-28T21:17:50.931Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:ae958180e71284",
+      "name": "Ethereum’s Glamsterdam Upgrade Gets December 16 Hoodi Testnet Launch - Coin Edition",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHFtc1k1dU52eUFSdWpRQm8zZkUxajRVRFQxaDlIbDJSWVJrSW9LOVJ4ZWhsaW9LSTBrWVllQU0wVUhqRFpsNVZqa3J4dTFGUDVON2wyc05YTEJvMVdQR1owMVFjdzktS0ZVTFJBeGxHWTBpcVhidWhLdTJUc19lT2NHNldQTjFjWGdtUzdQeDU5VkVWV0hJ?oc=5",
+      "baseline": false,
+      "evidence": "Ethereum’s Glamsterdam Upgrade Gets December 16 Hoodi Testnet Launch Coin Edition",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-27"
+      },
+      "firstSeen": "2026-11-28T21:17:50.931Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:908e1d7110cf28",
+      "name": "Gonka Co-Creator Gleb Morgachev on AI Model Verification, GPU Costs and Decentralized Compute - TechBullion",
+      "source": "news",
+      "sourceName": "Google News · GPU/ancho de banda descentralizado",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWWRaeEg2ckd5RDdYeVV0N2NDWjE5aGRSVmdPWms2WDU5T0I0aGg0NzZsTlFRZWE5NjBIQ2tSbnJLUkZhX2toa1lrWlZ2T3J3UmVqWXlicXFkaENrUzBjbG56b0J4WlZYNWR3OHpCOU9JemRvQWgyUjVIUkszYkdYdXFvTjdIRllrX3YtM3M5MW9DUG5pc0oxcl8xYVlPOWtPQ1RzSGlnNTNXcC1BT1d4Mjk4U3Vrc05K?oc=5",
+      "baseline": false,
+      "evidence": "Gonka Co-Creator Gleb Morgachev on AI Model Verification, GPU Costs and Decentralized Compute TechBullion",
+      "guessCategory": "gpu",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-17"
+      },
+      "firstSeen": "2026-11-28T21:17:50.931Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:68e30122c2975f",
+      "name": "Helium Connects 2 Million People Daily as DePIN Finds Real-World Use - KuCoin",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMUFhOVZUVlZpOWtQeVV1QUMwT0M4enpSQnBLdDlpTlZrbDRlODZmb19PT2drTDFER0hjZWZvRTRjalFadjJ3ekIxbGg2eF9pRWFMMmtEU2lIRlhhcnYySUs2QkpEMjRtQm0tbkJnRjZpemFQM0ZvMw?oc=5",
+      "baseline": false,
+      "evidence": "Helium Connects 2 Million People Daily as DePIN Finds Real-World Use KuCoin",
+      "guessCategory": null,
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-27"
+      },
+      "firstSeen": "2026-11-28T21:17:50.931Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:98098264e5cd7d",
+      "name": "Arthur Hayes Says FLOP Labs Devnet Activity Rose Ahead of Testnet Launch - TradingView",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb0ZJNGhQSlV3aHpzNVFGdm1EaEZRdGEwblZETmFyOFlWU1lBaWlDRm00Z1JLSDlhcmFNa1BiOG9RQS1CQXZlSVd5ejAzVE1VaXhjZVBkMVExampMdGRuNWp2UFhsYVMzMFNXNExFWUhCM3BpVDYyVHgxU1dvc1JWQlNRRjRvVmdRNXZOMXFWemZaZ0s4UzhHcFRRSnVKaXdNdTFraV94QkxhZTRvMWN6dEhscmtuYnlkZXRlTjhWSHZGaVBOVENFZ2phSHZPYkI3?oc=5",
+      "baseline": false,
+      "evidence": "Arthur Hayes Says FLOP Labs Devnet Activity Rose Ahead of Testnet Launch TradingView",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-23"
+      },
+      "firstSeen": "2026-11-26T00:56:29.815Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:6abb7740b5e2e1",
+      "name": "Decentralized Physical Infrastructure Network (DePIN) - openPR.com",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPay1Kd2NXVUV4VmdvRmVHUURtNkt4N0EydFZTUU42cXRYTWo1WEtDcnBYRlpIQVZDY0tieHFPNDBIV2xfenl3SnBMb1FpZzhUak5SakQ4bGRKR3c0NFh1aUlpWld6ODZEcTk3LTdINGN5ODJvRzJGSzU0SGFTVkFQYVFQNTRodzJhS21QMjRZb0s?oc=5",
+      "baseline": false,
+      "evidence": "Decentralized Physical Infrastructure Network (DePIN) openPR.com",
+      "guessCategory": null,
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-25"
+      },
+      "firstSeen": "2026-11-26T00:56:29.815Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:ad762549daa77b",
+      "name": "DePIN Data Ownership: Who Controls What a Network Collects? - Coin Gabbar",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPenVqLWxkcWFVRmZhRl90RUZkVHlncVhsVVpLYmVJUk1wLTB0dXJ5UzRBU0gta2JWRFUyb3ppUU5fUnJqNUZGLWI3d2w2QmswcUdYUFhhMk5YbWstUkVpcTJUMEpyN2NsdkNoSlgtYS1KZzJQdmk5MjFFR2g1WUQ5VlhEbw?oc=5",
+      "baseline": false,
+      "evidence": "DePIN Data Ownership: Who Controls What a Network Collects? Coin Gabbar",
+      "guessCategory": null,
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-24"
+      },
+      "firstSeen": "2026-11-26T00:56:29.815Z",
+      "lastSeen": "2026-11-26T00:56:29.815Z"
+    },
+    {
+      "key": "news:3b433d6872ef19",
+      "name": "DIMO Explained: How Car Data Becomes a DePIN Market - FinanceFeeds",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pOU5UaVhxNF9lSUl1cFZpdTM2V01ya2dLVTVHRm85YU5BRC12WEZDZS1lNkRodWFTdWU2OTFrWTFwYTVnN096OG9XQ19DWE5MVHpjdGhlWGlvZjFNZWNzTnNwVjhZUkgycDg5OGQ1OUpWMEZUQ3RLWldqNnI?oc=5",
+      "baseline": false,
+      "evidence": "DIMO Explained: How Car Data Becomes a DePIN Market FinanceFeeds",
+      "guessCategory": null,
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-18"
+      },
+      "firstSeen": "2026-11-26T00:56:29.815Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:19a92a3d24c66a",
+      "name": "Flop Labs Devnet Activity Rises Ahead of Anticipated Testnet Launch - Hokanews",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN2RFaTVJLWNLMlkwRnBKSEtkUk5xNWFmenVrVXBjUlpKeGswbFFCaDRBYlZHdzBnUVRkQ05xTFp6TTFFQnlnc2lMU2dTaXg2VkFFVmxKWmJoazBwN19jdzJVUVNnQ3kwTXRCQVI0S1ppekI4a21GZjJHaXJiZDVyQQ?oc=5",
+      "baseline": false,
+      "evidence": "Flop Labs Devnet Activity Rises Ahead of Anticipated Testnet Launch Hokanews",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-23"
+      },
+      "firstSeen": "2026-11-26T00:56:29.815Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:d22a78534ccb32",
+      "name": "Flop Labs Pushes Back Testnet Launch Amid Final Preparations - U.Today",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcGNKc2doWWRWQ3J2aFRXeXJPS0xNV2lDN2lYYnVmWEE4VnRNc1Vfd2M5eVRFemw4SVNtSEFmNVB2ZnZxaWt3Ry1USnlyeFRaQk9lSXRwSTdqWC1kSTFiVWRVdUZtS0EwN0xBMVFiOWJkTUluenpzQVVTMXBIbHlYcjV30gGHAUFVX3lxTE1sNXg4T21Kb0JCdHJWcVhKRTRpLTg3bXhkQkZtbGttX2hZLXFDVkJjd2hsWk9DWmYzN3NkeVVOTW1laG9PNXZxck5lZzMtS0pBM21KWGhXMndYSGlxZVc1SEREYnBtM3p1UWdieGpCTkszT2F1WnYxYm5YMXBlOUh3dXB6ZkRzRQ?oc=5",
+      "baseline": false,
+      "evidence": "Flop Labs Pushes Back Testnet Launch Amid Final Preparations U.Today",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-24"
+      },
+      "firstSeen": "2026-11-26T00:56:29.815Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:cdfbf3e6468800",
+      "name": "Flop Network Testnet Goes Live: How Agents Can Earn FLOP Credits - Coin Gabbar",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0lfWmlqdUdrX3Npbl93WURqd1Z6ckxtRnBZNF8zWkkxcEdGVGtldFdpUXJ0VWpqN3FrOFpwdEJ6M0xYSnZjUWdVTHktTk04cUhaUWh3YldjT29neHBNMExTaUh5YU13eENnU3hSczZYN0lHaWV3ZEtOOWIxblU0LVU5ZHZNWTlLZHVObA?oc=5",
+      "baseline": false,
+      "evidence": "Flop Network Testnet Goes Live: How Agents Can Earn FLOP Credits Coin Gabbar",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-24"
+      },
+      "firstSeen": "2026-11-26T00:56:29.815Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:b68d5ce443b0a9",
+      "name": "Funding more DePIN teams is key as meme projects face limits in growth and staffing, says TokenPost.ai's toly. - Pluang",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWstUnZwM0xoVTBwVllRc1E4VGh0eUp3Szh3bG15ZXd4NnZFNmdTdDlxRGgxcEluRktiSllJSGlZX1JSdHcza21mYzJ5bUlObjRNN2tNMC13MF9saUE4YlJaamJTMmdGRnI2VUxTcDJHQmFTZV9VZE80QUVOOTFfX2xHYmgwRlNwRkFJOEJhczhhZw?oc=5",
+      "baseline": false,
+      "evidence": "Funding more DePIN teams is key as meme projects face limits in growth and staffing, says TokenPost.ai's toly. Pluang",
+      "guessCategory": "ai-data",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-18"
+      },
+      "firstSeen": "2026-11-26T00:56:29.815Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "news:141338f9ede327",
+      "name": "Helium connects 2 million people daily as DePIN finds real-world use - TOKENPOST",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FNVBucHdoX2d0d2xpX2I3WG1IUl9ncFJJZEJpNFlHN3FHYkRpYXZuQnlZcTdEc000cEhqenljMVc1UkMwMWYzbGxKemtCOTBmRWJXS2ZwcFY?oc=5",
+      "baseline": false,
+      "evidence": "Helium connects 2 million people daily as DePIN finds real-world use TOKENPOST",
+      "guessCategory": null,
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-24"
+      },
+      "firstSeen": "2026-11-26T00:56:29.815Z",
+      "lastSeen": "2026-11-26T00:56:29.815Z"
+    },
+    {
+      "key": "news:6a04165c64836f",
+      "name": "Waves advises node operators on Java vulnerability CVE-2026-114938 - WEEX",
+      "source": "news",
+      "sourceName": "Google News · nodos con recompensas",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUWhjX1dDNGdfLUhzVlJoaGhha0FXWkFicDdJOVVXQVJ5aEJxQVB5dTlfOGlreVlDaWNyQ1h6ZzEtaDdVWEdBamkza1VFbW5nOWVNdlY1Y1VZalNSMXVLOFhkMmlfbTF3NmZfOTdYbURUdGlBcVhPeExmd0I2X1hKQWpJeTZCVm5YY0pONW5IdHdYYW1MVi0xdG1hS3NwVEVNNzFRZDRfSE9YRUE0bWEzSW8xSG10QWVmZEtiU2RsOTI2Zw?oc=5",
+      "baseline": false,
+      "evidence": "Waves advises node operators on Java vulnerability CVE-2026-114938 WEEX",
+      "guessCategory": "nodes",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-18"
+      },
+      "firstSeen": "2026-11-26T00:56:29.815Z",
+      "lastSeen": "2026-11-26T00:56:29.815Z"
+    },
+    {
+      "key": "news:f219e7cd71ee45",
+      "name": "XProtocol Announces XForge, Ethereum DePIN Smartphone for Blockchain Gaming - CoinMarketCap",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVC1nUmlocjd0eElxSXRqa2VvTDBWUlNVNlp6aDYya3FUcXBTOWlkTzJTd1A2ZURRaFBld3huTlFrZmV1YVVpWEMtUTV1NU40WUNxWTlHeTV1YVBlcExFVGZETzMwaFhhckZLY1oySVk0VjVSckgxV0hvSWRGY2xuazFmNW5xRkJqLVV0VTFDejktZWZEWjl6eHp1SEZseTFzRUx5ZlBJQXh4eEluUDhqU2lfOVpyUnM?oc=5",
+      "baseline": false,
+      "evidence": "XProtocol Announces XForge, Ethereum DePIN Smartphone for Blockchain Gaming CoinMarketCap",
+      "guessCategory": null,
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-22"
+      },
+      "firstSeen": "2026-11-26T00:56:29.815Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:375ai",
+      "name": "375ai",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/375ai",
+      "baseline": true,
+      "evidence": "Token EAT listado en la categoría «depin» (puesto 2317 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "EAT",
+        "rank": 2317,
+        "priceUsd": 0.00254984,
+        "image": "https://coin-images.coingecko.com/coins/images/69869/large/375_Mark_1_-_Resized.png?1761789333"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:4everland",
+      "name": "4EVERLAND",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/4everland",
+      "baseline": true,
+      "evidence": "Token 4EVER listado en la categoría «depin» (puesto 3902 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "4EVER",
+        "rank": 3902,
+        "priceUsd": 0.00009809,
+        "image": "https://coin-images.coingecko.com/coins/images/52783/large/4everland.jpg?1734287106"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:acron",
+      "name": "ACRON",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/acron",
+      "baseline": true,
+      "evidence": "Token ACRON listado en la categoría «depin» (puesto 14142 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ACRON",
+        "rank": 14142,
+        "priceUsd": 0.00000225,
+        "image": "https://coin-images.coingecko.com/coins/images/102173667/large/vpzplc6ybdmjt8f0on299ywgdhbb.?1780818682"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:acurast",
+      "name": "Acurast",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/acurast",
+      "baseline": true,
+      "evidence": "Token ACU listado en la categoría «depin» (puesto 409 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ACU",
+        "rank": 409,
+        "priceUsd": 0.100735,
+        "image": "https://coin-images.coingecko.com/coins/images/34367/large/Acurast-symbol-dark-bg.png?1728418440"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:aioz-network",
+      "name": "AIOZ Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/aioz-network",
+      "baseline": true,
+      "evidence": "Token AIOZ listado en la categoría «depin» (puesto 252 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "AIOZ",
+        "rank": 252,
+        "priceUsd": 0.069412,
+        "image": "https://coin-images.coingecko.com/coins/images/14631/large/aioz-logo-200.png?1696514309"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:aleph",
+      "name": "Aleph Cloud",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/aleph",
+      "baseline": true,
+      "evidence": "Token ALEPH listado en la categoría «depin» (puesto 1702 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ALEPH",
+        "rank": 1702,
+        "priceUsd": 0.01072016,
+        "image": "https://coin-images.coingecko.com/coins/images/11676/large/Aleph-Logo-BW.png?1696511566"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:althea",
+      "name": "ALTHEA",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/althea",
+      "baseline": true,
+      "evidence": "Token ALTHEA listado en la categoría «depin» (puesto 5343 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ALTHEA",
+        "rank": 5343,
+        "priceUsd": 0.00811051,
+        "image": "https://coin-images.coingecko.com/coins/images/35269/large/icons-03.png?1708013754"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-26T00:56:29.815Z"
+    },
+    {
+      "key": "cg:ambios-network",
+      "name": "Ambios Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/ambios-network",
+      "baseline": true,
+      "evidence": "Token AMBIOS listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "AMBIOS",
+        "rank": null,
+        "priceUsd": 0.00011317,
+        "image": "https://coin-images.coingecko.com/coins/images/55475/large/coin_color.png?1746211988"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:ankr",
+      "name": "Ankr Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/ankr",
+      "baseline": true,
+      "evidence": "Token ANKR listado en la categoría «depin» (puesto 542 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ANKR",
+        "rank": 542,
+        "priceUsd": 0.00306536,
+        "image": "https://coin-images.coingecko.com/coins/images/4324/large/Ankr_Blue_Symbol.png?1754623142"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:ao-computer",
+      "name": "ao Computer",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/ao-computer",
+      "baseline": true,
+      "evidence": "Token AO listado en la categoría «depin» (puesto 864 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "AO",
+        "rank": 864,
+        "priceUsd": 2.54,
+        "image": "https://coin-images.coingecko.com/coins/images/38335/large/ao.png?1717120361"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:ar-io-network",
+      "name": "AR.IO Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/ar-io-network",
+      "baseline": true,
+      "evidence": "Token ARIO listado en la categoría «depin» (puesto 3140 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ARIO",
+        "rank": 3140,
+        "priceUsd": 0.00093606,
+        "image": "https://coin-images.coingecko.com/coins/images/54840/large/ario-token-logo.png?1769112207"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:architex",
+      "name": "Architex",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/architex",
+      "baseline": true,
+      "evidence": "Token ARCX listado en la categoría «depin» (puesto 3001 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ARCX",
+        "rank": 3001,
+        "priceUsd": 0.07917,
+        "image": "https://coin-images.coingecko.com/coins/images/36026/large/arcx.jpeg?1710387472"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:archivas",
+      "name": "Archivas",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/archivas",
+      "baseline": true,
+      "evidence": "Token RCHV listado en la categoría «depin» (puesto 9223 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "RCHV",
+        "rank": 9223,
+        "priceUsd": 0.00001614,
+        "image": "https://coin-images.coingecko.com/coins/images/70614/large/output-onlinepngtools_%2811%29.png?1762756566"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:arkeo",
+      "name": "ARKEO",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/arkeo",
+      "baseline": true,
+      "evidence": "Token ARKEO listado en la categoría «depin» (puesto 5958 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ARKEO",
+        "rank": 5958,
+        "priceUsd": 0.00259162,
+        "image": "https://coin-images.coingecko.com/coins/images/66164/large/arkeo-logo-200px_t_1.png?1748501149"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:arweave",
+      "name": "Arweave",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/arweave",
+      "baseline": true,
+      "evidence": "Token AR listado en la categoría «depin» (puesto 184 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "AR",
+        "rank": 184,
+        "priceUsd": 2.17,
+        "image": "https://coin-images.coingecko.com/coins/images/4343/large/oRt6SiEN_400x400.jpg?1696504946"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:auki-labs",
+      "name": "Auki",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/auki-labs",
+      "baseline": true,
+      "evidence": "Token AUKI listado en la categoría «depin» (puesto 744 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "AUKI",
+        "rank": 744,
+        "priceUsd": 0.00367001,
+        "image": "https://coin-images.coingecko.com/coins/images/39811/large/COINGECKO-200-x-200_%281%29.png?1724166209"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:autonoma-network",
+      "name": "Autonoma Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/autonoma-network",
+      "baseline": true,
+      "evidence": "Token ATNM listado en la categoría «depin» (puesto 13652 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ATNM",
+        "rank": 13652,
+        "priceUsd": 0.00000267,
+        "image": "https://coin-images.coingecko.com/coins/images/70443/large/atnm.png?1762077448"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:avive",
+      "name": "Avive",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/avive",
+      "baseline": true,
+      "evidence": "Token AVIVE listado en la categoría «depin» (puesto 5764 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "AVIVE",
+        "rank": 5764,
+        "priceUsd": 0.00003131,
+        "image": "https://coin-images.coingecko.com/coins/images/33697/large/avive_token.png?1702814979"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:beamable-network-token",
+      "name": "Beamable Network Token",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/beamable-network-token",
+      "baseline": true,
+      "evidence": "Token BMB listado en la categoría «depin» (puesto 6822 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "BMB",
+        "rank": 6822,
+        "priceUsd": 0.00024325,
+        "image": "https://coin-images.coingecko.com/coins/images/70580/large/SBMB_Token_v2_transparent.png?1762642309"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-26T00:56:29.815Z"
+    },
+    {
+      "key": "cg:beldex",
+      "name": "Beldex",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/beldex",
+      "baseline": true,
+      "evidence": "Token BDX listado en la categoría «depin» (puesto 96 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "BDX",
+        "rank": 96,
+        "priceUsd": 0.063176,
+        "image": "https://coin-images.coingecko.com/coins/images/5111/large/Beldex.png?1696505631"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:big-data-protocol",
+      "name": "Big Data Protocol",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/big-data-protocol",
+      "baseline": true,
+      "evidence": "Token BDP listado en la categoría «depin» (puesto 5244 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "BDP",
+        "rank": 5244,
+        "priceUsd": 0.002361,
+        "image": "https://coin-images.coingecko.com/coins/images/14222/large/logo_BDP_200.png?1696513937"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:bitdoctorai",
+      "name": "BitDoctorAI",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/bitdoctorai",
+      "baseline": true,
+      "evidence": "Token AIDD listado en la categoría «depin» (puesto 8670 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "AIDD",
+        "rank": 8670,
+        "priceUsd": 0.00002034,
+        "image": "https://coin-images.coingecko.com/coins/images/55263/large/200x200.png?1745050434"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:bittorrent",
+      "name": "BitTorrent",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/bittorrent",
+      "baseline": true,
+      "evidence": "Token BTT listado en la categoría «depin» (puesto 123 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "BTT",
+        "rank": 123,
+        "priceUsd": 3.03692e-7,
+        "image": "https://coin-images.coingecko.com/coins/images/22457/large/btt_logo.png?1696521780"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:blendr-network",
+      "name": "Blendr Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/blendr-network",
+      "baseline": true,
+      "evidence": "Token BLENDR listado en la categoría «depin» (puesto 8051 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "BLENDR",
+        "rank": 8051,
+        "priceUsd": 0.00068057,
+        "image": "https://coin-images.coingecko.com/coins/images/35765/large/Blendr_Network.png?1709752266"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:bluzelle",
+      "name": "Bluzelle",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/bluzelle",
+      "baseline": true,
+      "evidence": "Token BLZ listado en la categoría «depin» (puesto 1812 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "BLZ",
+        "rank": 1812,
+        "priceUsd": 0.00644783,
+        "image": "https://coin-images.coingecko.com/coins/images/2848/large/ColorIcon_3x.png?1696503607"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:bware-infra",
+      "name": "Bware",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/bware-infra",
+      "baseline": true,
+      "evidence": "Token INFRA listado en la categoría «depin» (puesto 4731 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "INFRA",
+        "rank": 4731,
+        "priceUsd": 0.04243545,
+        "image": "https://coin-images.coingecko.com/coins/images/30546/large/infra-token-square.png?1696529418"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:cere-network",
+      "name": "Cere Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/cere-network",
+      "baseline": true,
+      "evidence": "Token CERE listado en la categoría «depin» (puesto 2410 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "CERE",
+        "rank": 2410,
+        "priceUsd": 0.00016431,
+        "image": "https://coin-images.coingecko.com/coins/images/20008/large/cere.png?1696519430"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:cestus-network",
+      "name": "Cestus Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/cestus-network",
+      "baseline": true,
+      "evidence": "Token CEST listado en la categoría «depin» (puesto 12405 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "CEST",
+        "rank": 12405,
+        "priceUsd": 0.00000443,
+        "image": "https://coin-images.coingecko.com/coins/images/102178513/large/1fkky91w0a9ku106uuh30z3z1opg.?1789802892"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:chia",
+      "name": "Chia",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/chia",
+      "baseline": true,
+      "evidence": "Token XCH listado en la categoría «depin» (puesto 783 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "XCH",
+        "rank": 783,
+        "priceUsd": 0.931459,
+        "image": "https://coin-images.coingecko.com/coins/images/15174/large/zV5K5y9f_400x400.png?1696514829"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:chirp-token",
+      "name": "Chirp Token",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/chirp-token",
+      "baseline": true,
+      "evidence": "Token CHIRP listado en la categoría «depin» (puesto 3279 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "CHIRP",
+        "rank": 3279,
+        "priceUsd": 0.00403861,
+        "image": "https://coin-images.coingecko.com/coins/images/52894/large/Chirp_Icon_Round1.png?1734608014"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:coldstack",
+      "name": "Coldstack",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/coldstack",
+      "baseline": true,
+      "evidence": "Token CLS listado en la categoría «depin» (puesto 6211 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "CLS",
+        "rank": 6211,
+        "priceUsd": 0.00141173,
+        "image": "https://coin-images.coingecko.com/coins/images/15499/large/logo_200x200.png?1696515143"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:comput3",
+      "name": "Comput3",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/comput3",
+      "baseline": true,
+      "evidence": "Token COM listado en la categoría «depin» (puesto 8746 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "COM",
+        "rank": 8746,
+        "priceUsd": 0.00001967,
+        "image": "https://coin-images.coingecko.com/coins/images/55561/large/cover.jpg?1746685573"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:compute-network-2",
+      "name": "Compute Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/compute-network-2",
+      "baseline": true,
+      "evidence": "Token CPU listado en la categoría «depin» (puesto 13691 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "CPU",
+        "rank": 13691,
+        "priceUsd": 0.00000274,
+        "image": "https://coin-images.coingecko.com/coins/images/102174090/large/ubf4ux4l1ze2zo70aiui57liizrl.?1782281619"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:conduitprotocol",
+      "name": "ConduitProtocol",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/conduitprotocol",
+      "baseline": true,
+      "evidence": "Token CONDUIT listado en la categoría «depin» (puesto 13793 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "CONDUIT",
+        "rank": 13793,
+        "priceUsd": 0.00000253,
+        "image": "https://coin-images.coingecko.com/coins/images/102173414/large/Conduit_Logo.jpg?1779410916"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:crust-network",
+      "name": "Crust Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/crust-network",
+      "baseline": true,
+      "evidence": "Token CRU listado en la categoría «depin» (puesto 5221 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "CRU",
+        "rank": 5221,
+        "priceUsd": 0.00473721,
+        "image": "https://coin-images.coingecko.com/coins/images/12549/large/sAB3KVzD_400x400.jpg?1696512360"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:cudos",
+      "name": "Cudos",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/cudos",
+      "baseline": true,
+      "evidence": "Token CUDOS listado en la categoría «depin» (puesto 3698 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "CUDOS",
+        "rank": 3698,
+        "priceUsd": 0.00073364,
+        "image": "https://coin-images.coingecko.com/coins/images/13651/large/CudosIconTransparent.png?1696513400"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:dabba-token",
+      "name": "Dabba Token",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/dabba-token",
+      "baseline": true,
+      "evidence": "Token DBT listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "DBT",
+        "rank": null,
+        "priceUsd": 0.00091741,
+        "image": "https://coin-images.coingecko.com/coins/images/102172864/large/2026-04-15_14.35.53.jpg?1776351027"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:datagram-network",
+      "name": "Datagram Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/datagram-network",
+      "baseline": true,
+      "evidence": "Token DGRAM listado en la categoría «depin» (puesto 14823 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "DGRAM",
+        "rank": 14823,
+        "priceUsd": 0.00000138,
+        "image": "https://coin-images.coingecko.com/coins/images/70729/large/datagram.png?1763304813"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:decentralgpt",
+      "name": "DecentralGPT",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/decentralgpt",
+      "baseline": true,
+      "evidence": "Token DGC listado en la categoría «depin» (puesto 14047 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "DGC",
+        "rank": 14047,
+        "priceUsd": 1.4229e-8,
+        "image": "https://coin-images.coingecko.com/coins/images/68369/large/decentralgpt.png?1755514467"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:deeper-network",
+      "name": "Deeper Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/deeper-network",
+      "baseline": true,
+      "evidence": "Token DPR listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "DPR",
+        "rank": null,
+        "priceUsd": 0.00008105,
+        "image": "https://coin-images.coingecko.com/coins/images/14748/large/deeper.png?1696514418"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:dent",
+      "name": "Dent",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/dent",
+      "baseline": true,
+      "evidence": "Token DENT listado en la categoría «depin» (puesto 1869 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "DENT",
+        "rank": 1869,
+        "priceUsd": 0.00002913,
+        "image": "https://coin-images.coingecko.com/coins/images/1152/large/DENT_Token.png?1718837065"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:dephy-network",
+      "name": "DePHY Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/dephy-network",
+      "baseline": true,
+      "evidence": "Token PHY listado en la categoría «depin» (puesto 13537 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "PHY",
+        "rank": 13537,
+        "priceUsd": 0.00003874,
+        "image": "https://coin-images.coingecko.com/coins/images/67628/large/dephy.png?1753329478"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:depin",
+      "name": "DEPIN",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/depin",
+      "baseline": true,
+      "evidence": "Token DEPIN listado en la categoría «depin» (puesto 9066 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "DEPIN",
+        "rank": 9066,
+        "priceUsd": 0.00001798,
+        "image": "https://coin-images.coingecko.com/coins/images/53288/large/Depin_logo.jpg?1735996279"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:depinsim",
+      "name": "Depinsim",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/depinsim",
+      "baseline": true,
+      "evidence": "Token ESIM listado en la categoría «depin» (puesto 1982 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ESIM",
+        "rank": 1982,
+        "priceUsd": 0.01876265,
+        "image": "https://coin-images.coingecko.com/coins/images/71358/large/depinsim.png?1767579355"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:destra-network",
+      "name": "Destra Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/destra-network",
+      "baseline": true,
+      "evidence": "Token DSYNC listado en la categoría «depin» (puesto 1574 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "DSYNC",
+        "rank": 1574,
+        "priceUsd": 0.00462029,
+        "image": "https://coin-images.coingecko.com/coins/images/35996/large/Destra_Network.png?1710316001"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:dexnet",
+      "name": "DexNet",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/dexnet",
+      "baseline": true,
+      "evidence": "Token DEXNET listado en la categoría «depin» (puesto 1388 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "DEXNET",
+        "rank": 1388,
+        "priceUsd": 0.00306485,
+        "image": "https://coin-images.coingecko.com/coins/images/36871/large/IMG_20240427_081809_878.jpg?1715403676"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:dimitra",
+      "name": "Dimitra",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/dimitra",
+      "baseline": true,
+      "evidence": "Token DMTR listado en la categoría «depin» (puesto 1540 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "DMTR",
+        "rank": 1540,
+        "priceUsd": 0.00594036,
+        "image": "https://coin-images.coingecko.com/coins/images/18530/large/HqEiru32_400x400.jpg?1696518010"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:dimo",
+      "name": "DIMO",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/dimo",
+      "baseline": true,
+      "evidence": "Token DIMO listado en la categoría «depin» (puesto 1432 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "DIMO",
+        "rank": 1432,
+        "priceUsd": 0.01290678,
+        "image": "https://coin-images.coingecko.com/coins/images/28383/large/square_coin_720.png?1732072773"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:distribute-ai",
+      "name": "Distribute.ai",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/distribute-ai",
+      "baseline": true,
+      "evidence": "Token DIS listado en la categoría «depin» (puesto 4203 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "DIS",
+        "rank": 4203,
+        "priceUsd": 0.00026278,
+        "image": "https://coin-images.coingecko.com/coins/images/55967/large/Token_Image_%282%29.png?1747887865"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:dolphin-2",
+      "name": "Dolphin",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/dolphin-2",
+      "baseline": true,
+      "evidence": "Token POD listado en la categoría «depin» (puesto 579 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "POD",
+        "rank": 579,
+        "priceUsd": 0.335073,
+        "image": "https://coin-images.coingecko.com/coins/images/70187/large/1_to_1_Dolphin_imresizer.jpg?1760947185"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:dtravel",
+      "name": "Dtravel",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/dtravel",
+      "baseline": true,
+      "evidence": "Token TRVL listado en la categoría «depin» (puesto 4881 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "TRVL",
+        "rank": 4881,
+        "priceUsd": 0.00030163,
+        "image": "https://coin-images.coingecko.com/coins/images/20911/large/trvl.jpeg?1696520301"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:dynex",
+      "name": "Dynex",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/dynex",
+      "baseline": true,
+      "evidence": "Token DNX listado en la categoría «depin» (puesto 6464 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "DNX",
+        "rank": 6464,
+        "priceUsd": 0.00054721,
+        "image": "https://coin-images.coingecko.com/coins/images/27776/large/Transparent_Logo.png?1696526797"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:edge",
+      "name": "Edge",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/edge",
+      "baseline": true,
+      "evidence": "Token EDGE listado en la categoría «depin» (puesto 1952 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "EDGE",
+        "rank": 1952,
+        "priceUsd": 0.063776,
+        "image": "https://coin-images.coingecko.com/coins/images/1848/large/EDGE.png?1696502846"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:edge-matrix-computing",
+      "name": "Edge Matrix Computing",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/edge-matrix-computing",
+      "baseline": true,
+      "evidence": "Token EMC listado en la categoría «depin» (puesto 8367 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "EMC",
+        "rank": 8367,
+        "priceUsd": 0.00011298,
+        "image": "https://coin-images.coingecko.com/coins/images/34461/large/cgc.jpg?1725022711"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:etarn",
+      "name": "Etarn",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/etarn",
+      "baseline": true,
+      "evidence": "Token ETAN listado en la categoría «depin» (puesto 7454 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ETAN",
+        "rank": 7454,
+        "priceUsd": 0.0001798,
+        "image": "https://coin-images.coingecko.com/coins/images/68850/large/Etarn_symbolmark_200_00_064d095668.png?1756802284"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:eternalai",
+      "name": "EternalAI",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/eternalai",
+      "baseline": true,
+      "evidence": "Token EAI listado en la categoría «depin» (puesto 3700 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "EAI",
+        "rank": 3700,
+        "priceUsd": 0.00124984,
+        "image": "https://coin-images.coingecko.com/coins/images/38140/large/H9TFKXlh_400x400.png?1716588247"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:ethernity-cloud",
+      "name": "Ethernity Cloud",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/ethernity-cloud",
+      "baseline": true,
+      "evidence": "Token ECLD listado en la categoría «depin» (puesto 4026 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ECLD",
+        "rank": 4026,
+        "priceUsd": 0.0005624,
+        "image": "https://coin-images.coingecko.com/coins/images/20316/large/ZStnNJ8m_400x400.png?1703694027"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:evernode",
+      "name": "Evernode",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/evernode",
+      "baseline": true,
+      "evidence": "Token EVR listado en la categoría «depin» (puesto 1307 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "EVR",
+        "rank": 1307,
+        "priceUsd": 0.098343,
+        "image": "https://coin-images.coingecko.com/coins/images/35514/large/EVERNODE_SYM_BLUE_200.png?1708964321"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:farcana",
+      "name": "FAR Labs",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/farcana",
+      "baseline": true,
+      "evidence": "Token FAR listado en la categoría «depin» (puesto 2449 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "FAR",
+        "rank": 2449,
+        "priceUsd": 0.00028341,
+        "image": "https://coin-images.coingecko.com/coins/images/34690/large/2025-12-16_12.32.57.jpg?1765892251"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:fluence-2",
+      "name": "Fluence",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/fluence-2",
+      "baseline": true,
+      "evidence": "Token FLT listado en la categoría «depin» (puesto 2997 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "FLT",
+        "rank": 2997,
+        "priceUsd": 0.00233075,
+        "image": "https://coin-images.coingecko.com/coins/images/36339/large/IMG_3928.png?1727165842"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:zelcash",
+      "name": "Flux",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/zelcash",
+      "baseline": true,
+      "evidence": "Token FLUX listado en la categoría «depin» (puesto 704 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "FLUX",
+        "rank": 704,
+        "priceUsd": 0.050011,
+        "image": "https://coin-images.coingecko.com/coins/images/5163/large/Flux_symbol_blue-white.png?1696505679"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:foam-protocol",
+      "name": "FOAM",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/foam-protocol",
+      "baseline": true,
+      "evidence": "Token FOAM listado en la categoría «depin» (puesto 6357 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "FOAM",
+        "rank": 6357,
+        "priceUsd": 0.00006351,
+        "image": "https://coin-images.coingecko.com/coins/images/3345/large/K51lJQc.png?1696504049"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-26T00:56:29.815Z"
+    },
+    {
+      "key": "cg:functionland",
+      "name": "Functionland",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/functionland",
+      "baseline": true,
+      "evidence": "Token FULA listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "FULA",
+        "rank": null,
+        "priceUsd": 0.00009705,
+        "image": "https://coin-images.coingecko.com/coins/images/24782/large/FULA_IconGRN_200.png?1742180793"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:gaimin",
+      "name": "GAIMIN",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/gaimin",
+      "baseline": true,
+      "evidence": "Token GMRX listado en la categoría «depin» (puesto 3744 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "GMRX",
+        "rank": 3744,
+        "priceUsd": 0.00000611,
+        "image": "https://coin-images.coingecko.com/coins/images/36295/large/GMRX_Token.png?1754801626"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:gamercoin",
+      "name": "GamerCoin",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/gamercoin",
+      "baseline": true,
+      "evidence": "Token GHX listado en la categoría «depin» (puesto 1455 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "GHX",
+        "rank": 1455,
+        "priceUsd": 0.00783571,
+        "image": "https://coin-images.coingecko.com/coins/images/14714/large/ghx_icon.png?1696514385"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:genius-ai",
+      "name": "GENIUS AI",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/genius-ai",
+      "baseline": true,
+      "evidence": "Token GNUS listado en la categoría «depin» (puesto 1247 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "GNUS",
+        "rank": 1247,
+        "priceUsd": 0.513323,
+        "image": "https://coin-images.coingecko.com/coins/images/36914/large/IMG_5346.png?1712769235"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:geodnet",
+      "name": "Geodnet",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/geodnet",
+      "baseline": true,
+      "evidence": "Token GEOD listado en la categoría «depin» (puesto 188 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "GEOD",
+        "rank": 188,
+        "priceUsd": 0.185902,
+        "image": "https://coin-images.coingecko.com/coins/images/31608/large/Circular_White.png?1696530424"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:gh0stcompute",
+      "name": "Gh0stCompute",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/gh0stcompute",
+      "baseline": true,
+      "evidence": "Token GHST listado en la categoría «depin» (puesto 14086 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "GHST",
+        "rank": 14086,
+        "priceUsd": 0.00000219,
+        "image": "https://coin-images.coingecko.com/coins/images/102178308/large/s0yn3hdc6w82jfzbjw780a83wpwk.?1789272706"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:gigabee-ai",
+      "name": "Gigabee AI",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/gigabee-ai",
+      "baseline": true,
+      "evidence": "Token GB listado en la categoría «depin» (puesto 14279 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "GB",
+        "rank": 14279,
+        "priceUsd": 0.00000194,
+        "image": "https://coin-images.coingecko.com/coins/images/102174432/large/gigabee_%282%29.png?1783670877"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:gonka",
+      "name": "Gonka",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/gonka",
+      "baseline": true,
+      "evidence": "Token GNK listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "GNK",
+        "rank": null,
+        "priceUsd": 0.129925,
+        "image": "https://coin-images.coingecko.com/coins/images/102175779/large/211740702-2.png?1787558624"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:gpu-grid",
+      "name": "GPU Grid",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/gpu-grid",
+      "baseline": true,
+      "evidence": "Token GGRID listado en la categoría «depin» (puesto 13341 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "GGRID",
+        "rank": 13341,
+        "priceUsd": 0.00000337,
+        "image": "https://coin-images.coingecko.com/coins/images/102174499/large/magnific__-__87901.png?1783783407"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:gpunet",
+      "name": "GPUnet",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/gpunet",
+      "baseline": true,
+      "evidence": "Token GPU listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "GPU",
+        "rank": null,
+        "priceUsd": 0.0423634,
+        "image": "https://coin-images.coingecko.com/coins/images/66484/large/IMG_3154.jpeg?1749505264"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:graphai",
+      "name": "GraphAI",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/graphai",
+      "baseline": true,
+      "evidence": "Token GAI listado en la categoría «depin» (puesto 5399 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "GAI",
+        "rank": 5399,
+        "priceUsd": 0.00237473,
+        "image": "https://coin-images.coingecko.com/coins/images/67449/large/Screenshot_2025-07-16_alle_16.13.12.png?1752818029"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:handshake",
+      "name": "Handshake",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/handshake",
+      "baseline": true,
+      "evidence": "Token HNS listado en la categoría «depin» (puesto 3094 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "HNS",
+        "rank": 3094,
+        "priceUsd": 0.00104916,
+        "image": "https://coin-images.coingecko.com/coins/images/10562/large/circle-handshakeLogo.png?1696510545"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:hashai",
+      "name": "HashAI",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/hashai",
+      "baseline": true,
+      "evidence": "Token HASHAI listado en la categoría «depin» (puesto 3099 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "HASHAI",
+        "rank": 3099,
+        "priceUsd": 0.0000082,
+        "image": "https://coin-images.coingecko.com/coins/images/36743/large/HashAi.png?1721618300"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:helium",
+      "name": "Helium",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/helium",
+      "baseline": true,
+      "evidence": "Token HNT listado en la categoría «depin» (puesto 424 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "HNT",
+        "rank": 424,
+        "priceUsd": 0.215508,
+        "image": "https://coin-images.coingecko.com/coins/images/4284/large/helium_logo_use.png?1748092589"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:helium-iot",
+      "name": "Helium IOT",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/helium-iot",
+      "baseline": true,
+      "evidence": "Token IOT listado en la categoría «depin» (puesto 2517 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "IOT",
+        "rank": 2517,
+        "priceUsd": 0.00006445,
+        "image": "https://coin-images.coingecko.com/coins/images/29880/large/Iot_Icon.png?1696528805"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:helium-mobile",
+      "name": "Helium Mobile",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/helium-mobile",
+      "baseline": true,
+      "evidence": "Token MOBILE listado en la categoría «depin» (puesto 1756 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "MOBILE",
+        "rank": 1756,
+        "priceUsd": 0.00003841,
+        "image": "https://coin-images.coingecko.com/coins/images/29879/large/Mobile_Icon.png?1696528804"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:heurist",
+      "name": "Heurist",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/heurist",
+      "baseline": true,
+      "evidence": "Token HEU listado en la categoría «depin» (puesto 5260 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "HEU",
+        "rank": 5260,
+        "priceUsd": 0.00043405,
+        "image": "https://coin-images.coingecko.com/coins/images/51361/large/200X200.png?1733764636"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:hivello",
+      "name": "Hivello",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/hivello",
+      "baseline": true,
+      "evidence": "Token HVLO listado en la categoría «depin» (puesto 3740 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "HVLO",
+        "rank": 3740,
+        "priceUsd": 0.0000406,
+        "image": "https://coin-images.coingecko.com/coins/images/54330/large/Hivello_200x200.png?1739557275"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:hivemapper",
+      "name": "Hivemapper",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/hivemapper",
+      "baseline": true,
+      "evidence": "Token HONEY listado en la categoría «depin» (puesto 1891 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "HONEY",
+        "rank": 1891,
+        "priceUsd": 0.00017184,
+        "image": "https://coin-images.coingecko.com/coins/images/28388/large/honey.png?1696527388"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:holotoken",
+      "name": "Holo",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/holotoken",
+      "baseline": true,
+      "evidence": "Token HOT listado en la categoría «depin» (puesto 361 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "HOT",
+        "rank": 361,
+        "priceUsd": 0.00030847,
+        "image": "https://coin-images.coingecko.com/coins/images/3348/large/hot-mark-med.png?1747766692"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:homebrew-robotics-club",
+      "name": "Homebrew Robotics",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/homebrew-robotics-club",
+      "baseline": true,
+      "evidence": "Token BREW listado en la categoría «depin» (puesto 4555 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "BREW",
+        "rank": 4555,
+        "priceUsd": 0.00019913,
+        "image": "https://coin-images.coingecko.com/coins/images/54557/large/logo_upscaled_centered%281%29.png?1776087411"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:hopr",
+      "name": "HOPR",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/hopr",
+      "baseline": true,
+      "evidence": "Token HOPR listado en la categoría «depin» (puesto 1272 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "HOPR",
+        "rank": 1272,
+        "priceUsd": 0.00940577,
+        "image": "https://coin-images.coingecko.com/coins/images/14061/large/Shared_HOPR_logo_512px.png?1696513786"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:iagon",
+      "name": "Iagon",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/iagon",
+      "baseline": true,
+      "evidence": "Token IAG listado en la categoría «depin» (puesto 1291 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "IAG",
+        "rank": 1291,
+        "priceUsd": 0.01451778,
+        "image": "https://coin-images.coingecko.com/coins/images/3264/large/d8c5hLbX9u0GwYCKcZRbXS2vAQ0Vd-Hfjg-3zQ73ucSZQoFYsLH4NEKN8EQkwwBVR8OPJgrTRG-_dW_XVHL058ezYSvwsSB4bjYtHH7xjZNHBaAaX1NZl7axG8zm2FIRV6AUmgdmxcbP0BcuWvUJkcUKrYYEDf0Msx2_3arxgmS1V85YMb_1SVbWt6E3QnkpvLcGyC0SxN6rGTr.jpg?1696503977"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:iexec-rlc",
+      "name": "iExec RLC",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/iexec-rlc",
+      "baseline": true,
+      "evidence": "Token RLC listado en la categoría «depin» (puesto 625 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "RLC",
+        "rank": 625,
+        "priceUsd": 0.291997,
+        "image": "https://coin-images.coingecko.com/coins/images/646/large/pL1VuXm.png?1696501840"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:impossible-cloud-network-token",
+      "name": "Impossible Cloud Network Token",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/impossible-cloud-network-token",
+      "baseline": true,
+      "evidence": "Token ICNT listado en la categoría «depin» (puesto 325 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ICNT",
+        "rank": 325,
+        "priceUsd": 0.255086,
+        "image": "https://coin-images.coingecko.com/coins/images/55484/large/ICNT_token_%281%29_%281%29.png?1751614146"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:infraxa",
+      "name": "Infraxa",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/infraxa",
+      "baseline": true,
+      "evidence": "Token INFRA listado en la categoría «depin» (puesto 8619 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "INFRA",
+        "rank": 8619,
+        "priceUsd": 0.00002074,
+        "image": "https://coin-images.coingecko.com/coins/images/70676/large/infraxa.png?1763058527"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:iota",
+      "name": "IOTA",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/iota",
+      "baseline": true,
+      "evidence": "Token IOTA listado en la categoría «depin» (puesto 179 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "IOTA",
+        "rank": 179,
+        "priceUsd": 0.03219993,
+        "image": "https://coin-images.coingecko.com/coins/images/692/large/IOTA_Thumbnail_%281%29.png?1743772896"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:iotex",
+      "name": "IoTeX",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/iotex",
+      "baseline": true,
+      "evidence": "Token IOTX listado en la categoría «depin» (puesto 700 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "IOTX",
+        "rank": 700,
+        "priceUsd": 0.00226749,
+        "image": "https://coin-images.coingecko.com/coins/images/3334/large/20250731-171811.png?1754021073"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:jackal-protocol",
+      "name": "Jackal Protocol",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/jackal-protocol",
+      "baseline": true,
+      "evidence": "Token JKL listado en la categoría «depin» (puesto 5871 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "JKL",
+        "rank": 5871,
+        "priceUsd": 0.00063393,
+        "image": "https://coin-images.coingecko.com/coins/images/28025/large/coingeckoJKL.png?1718409293"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:janction",
+      "name": "Janction",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/janction",
+      "baseline": true,
+      "evidence": "Token JCT listado en la categoría «depin» (puesto 797 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "JCT",
+        "rank": 797,
+        "priceUsd": 0.00151285,
+        "image": "https://coin-images.coingecko.com/coins/images/70608/large/janction.png?1762738430"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:jasmycoin",
+      "name": "JasmyCoin",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/jasmycoin",
+      "baseline": true,
+      "evidence": "Token JASMY listado en la categoría «depin» (puesto 177 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "JASMY",
+        "rank": 177,
+        "priceUsd": 0.00310845,
+        "image": "https://coin-images.coingecko.com/coins/images/13876/large/JASMY200x200.jpg?1696513620"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:kenshi-2",
+      "name": "Kenshi",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/kenshi-2",
+      "baseline": true,
+      "evidence": "Token KNS listado en la categoría «depin» (puesto 7540 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "KNS",
+        "rank": 7540,
+        "priceUsd": 0.00003984,
+        "image": "https://coin-images.coingecko.com/coins/images/30759/large/kenshi.jpg?1696529628"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:komputai",
+      "name": "Komputai",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/komputai",
+      "baseline": true,
+      "evidence": "Token KAI listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "KAI",
+        "rank": null,
+        "priceUsd": 0.00416259,
+        "image": "https://coin-images.coingecko.com/coins/images/37145/large/W0WXzwID_400x400.png?1713444313"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:lava-network",
+      "name": "Lava Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/lava-network",
+      "baseline": true,
+      "evidence": "Token LAVA listado en la categoría «depin» (puesto 1162 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "LAVA",
+        "rank": 1162,
+        "priceUsd": 0.01362117,
+        "image": "https://coin-images.coingecko.com/coins/images/37354/large/lava_logo.png?1714098423"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:letronna",
+      "name": "Letronna",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/letronna",
+      "baseline": true,
+      "evidence": "Token LETRO listado en la categoría «depin» (puesto 10878 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "LETRO",
+        "rank": 10878,
+        "priceUsd": 0.00000801,
+        "image": "https://coin-images.coingecko.com/coins/images/102180147/large/my468eqsa07laloh2ut2uk3o66t8.?1794037975"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:limewire-token",
+      "name": "LimeWire",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/limewire-token",
+      "baseline": true,
+      "evidence": "Token LMWR listado en la categoría «depin» (puesto 1679 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "LMWR",
+        "rank": 1679,
+        "priceUsd": 0.00619165,
+        "image": "https://coin-images.coingecko.com/coins/images/30356/large/LimeWire_Logo_Icon_200x200_%281%29.png?1696529256"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:celium",
+      "name": "lium",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/celium",
+      "baseline": true,
+      "evidence": "Token SN51 listado en la categoría «depin» (puesto 232 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SN51",
+        "rank": 232,
+        "priceUsd": 20.67,
+        "image": "https://coin-images.coingecko.com/coins/images/66328/large/lium_Icon_FullColor_500x500.png?1766792920"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:loopin-network",
+      "name": "LooPIN Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/loopin-network",
+      "baseline": true,
+      "evidence": "Token LOOPIN listado en la categoría «depin» (puesto 2189 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "LOOPIN",
+        "rank": 2189,
+        "priceUsd": 0.03259029,
+        "image": "https://coin-images.coingecko.com/coins/images/51810/large/photo_2024-11-19_03-34-39.jpg?1732010671"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:lumerin",
+      "name": "Lumerin",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/lumerin",
+      "baseline": true,
+      "evidence": "Token LMR listado en la categoría «depin» (puesto 5621 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "LMR",
+        "rank": 5621,
+        "priceUsd": 0.00015674,
+        "image": "https://coin-images.coingecko.com/coins/images/24593/large/Lumerin-icon.png?1696523767"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:magic-hash",
+      "name": "Magic Hash",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/magic-hash",
+      "baseline": true,
+      "evidence": "Token MHA listado en la categoría «depin» (puesto 2476 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "MHA",
+        "rank": 2476,
+        "priceUsd": 0.01012397,
+        "image": "https://coin-images.coingecko.com/coins/images/102178503/large/21-logo-vector.png?1789717622"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "gh:makabeez/flop-pc-miner",
+      "name": "Makabeez/flop-pc-miner",
+      "source": "github",
+      "sourceName": "GitHub · búsqueda",
+      "url": "https://github.com/Makabeez/flop-pc-miner",
+      "baseline": false,
+      "evidence": "Run a FLOP devnet miner on your Windows + NVIDIA PC: one WSL distro, official images only, double-click start/stop, live desktop widget. · ★ 5 · creado 2026-11-08",
+      "guessCategory": "gpu",
+      "warnings": [
+        "Repositorio de terceros sin verificar. No ejecutes scripts que pidan claves privadas o frases semilla."
+      ],
+      "extra": {
+        "stars": 5,
+        "created": "2026-11-08",
+        "language": "Shell"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:matrix-ai-network",
+      "name": "Matrix AI Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/matrix-ai-network",
+      "baseline": true,
+      "evidence": "Token MAN listado en la categoría «depin» (puesto 3865 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "MAN",
+        "rank": 3865,
+        "priceUsd": 0.00061235,
+        "image": "https://coin-images.coingecko.com/coins/images/2698/large/Matrix_logo.png?1696503482"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:messiah",
+      "name": "Messiah",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/messiah",
+      "baseline": true,
+      "evidence": "Token MSIA listado en la categoría «depin» (puesto 8403 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "MSIA",
+        "rank": 8403,
+        "priceUsd": 0.00131327,
+        "image": "https://coin-images.coingecko.com/coins/images/67960/large/SVHyDMAX_400x400.jpg?1754412464"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:minera",
+      "name": "Minera",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/minera",
+      "baseline": true,
+      "evidence": "Token MNRA listado en la categoría «depin» (puesto 14367 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "MNRA",
+        "rank": 14367,
+        "priceUsd": 0.00000193,
+        "image": "https://coin-images.coingecko.com/coins/images/102179625/large/minera-logo-200.png?1792400921"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:minima",
+      "name": "Minima",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/minima",
+      "baseline": true,
+      "evidence": "Token MINIMA listado en la categoría «depin» (puesto 2204 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "MINIMA",
+        "rank": 2204,
+        "priceUsd": 0.00267846,
+        "image": "https://coin-images.coingecko.com/coins/images/25657/large/CoinMarketCap_icon_1_%28200x200%29_Black.png?1696524786"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:minotari",
+      "name": "MinoTari (Tari)",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/minotari",
+      "baseline": true,
+      "evidence": "Token XTM listado en la categoría «depin» (puesto 1627 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "XTM",
+        "rank": 1627,
+        "priceUsd": 0.00055559,
+        "image": "https://coin-images.coingecko.com/coins/images/55885/large/XTM-200x200.png?1747557841"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:minutes-network-token",
+      "name": "Minutes Network Token",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/minutes-network-token",
+      "baseline": true,
+      "evidence": "Token MNTX listado en la categoría «depin» (puesto 1852 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "MNTX",
+        "rank": 1852,
+        "priceUsd": 0.03180168,
+        "image": "https://coin-images.coingecko.com/coins/images/55216/large/mntx.jpg?1744736020"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:morphware",
+      "name": "Morphware",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/morphware",
+      "baseline": true,
+      "evidence": "Token XMW listado en la categoría «depin» (puesto 6101 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "XMW",
+        "rank": 6101,
+        "priceUsd": 0.00011276,
+        "image": "https://coin-images.coingecko.com/coins/images/50298/large/XMW_Logo_Transparent_200x200.png?1747386007"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:mass-vehicle-ledger",
+      "name": "MVL",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/mass-vehicle-ledger",
+      "baseline": true,
+      "evidence": "Token MVL listado en la categoría «depin» (puesto 669 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "MVL",
+        "rank": 669,
+        "priceUsd": 0.00083147,
+        "image": "https://coin-images.coingecko.com/coins/images/3476/large/CoinGecko.png?1711620384"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:natix-network",
+      "name": "NATIX Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/natix-network",
+      "baseline": true,
+      "evidence": "Token NATIX listado en la categoría «depin» (puesto 1261 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "NATIX",
+        "rank": 1261,
+        "priceUsd": 0.00012005,
+        "image": "https://coin-images.coingecko.com/coins/images/39016/large/NATIX_Token_Logo.png?1719933418"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:netmind-token",
+      "name": "NetMind Token",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/netmind-token",
+      "baseline": true,
+      "evidence": "Token NMT listado en la categoría «depin» (puesto 2155 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "NMT",
+        "rank": 2155,
+        "priceUsd": 0.03009267,
+        "image": "https://coin-images.coingecko.com/coins/images/35328/large/NMT-logo.png?1708267799"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:neurochainai",
+      "name": "NeurochainAI",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/neurochainai",
+      "baseline": true,
+      "evidence": "Token NCN listado en la categoría «depin» (puesto 9461 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "NCN",
+        "rank": 9461,
+        "priceUsd": 0.00003197,
+        "image": "https://coin-images.coingecko.com/coins/images/38116/large/logo_blue.png?1719960893"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:neutaro",
+      "name": "Neutaro",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/neutaro",
+      "baseline": true,
+      "evidence": "Token NTMPI listado en la categoría «depin» (puesto 4885 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "NTMPI",
+        "rank": 4885,
+        "priceUsd": 0.00079585,
+        "image": "https://coin-images.coingecko.com/coins/images/36277/large/Neutaro_logo.jpg?1711371142"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:nkn",
+      "name": "NKN",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/nkn",
+      "baseline": true,
+      "evidence": "Token NKN listado en la categoría «depin» (puesto 1779 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "NKN",
+        "rank": 1779,
+        "priceUsd": 0.00413042,
+        "image": "https://coin-images.coingecko.com/coins/images/3375/large/nkn.png?1696504074"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:nodeai",
+      "name": "NodeAI",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/nodeai",
+      "baseline": true,
+      "evidence": "Token GPU listado en la categoría «depin» (puesto 3778 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "GPU",
+        "rank": 3778,
+        "priceUsd": 0.00373525,
+        "image": "https://coin-images.coingecko.com/coins/images/35432/large/NodeAI.png?1722373937"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:nodelyai",
+      "name": "NodelyAI",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/nodelyai",
+      "baseline": true,
+      "evidence": "Token $NODE listado en la categoría «depin» (puesto 7892 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "$NODE",
+        "rank": 7892,
+        "priceUsd": 0.00003808,
+        "image": "https://coin-images.coingecko.com/coins/images/50518/large/200X200_LOGO.png?1728043815"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:node-2",
+      "name": "NodeOps",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/node-2",
+      "baseline": true,
+      "evidence": "Token NODE listado en la categoría «depin» (puesto 3954 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "NODE",
+        "rank": 3954,
+        "priceUsd": 0.00199275,
+        "image": "https://coin-images.coingecko.com/coins/images/66913/large/NODE_%281%29.png?1751026714"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:nodle-network",
+      "name": "Nodle Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/nodle-network",
+      "baseline": true,
+      "evidence": "Token NODL listado en la categoría «depin» (puesto 2839 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "NODL",
+        "rank": 2839,
+        "priceUsd": 0.00015553,
+        "image": "https://coin-images.coingecko.com/coins/images/27019/large/nodle.png?1696526071"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:nuco-cloud",
+      "name": "nuco.cloud",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/nuco-cloud",
+      "baseline": true,
+      "evidence": "Token NCDT listado en la categoría «depin» (puesto 4971 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "NCDT",
+        "rank": 4971,
+        "priceUsd": 0.00309135,
+        "image": "https://coin-images.coingecko.com/coins/images/8932/large/NCDT_Token.png?1712562605"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:nunet",
+      "name": "NuNet",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/nunet",
+      "baseline": true,
+      "evidence": "Token NTX listado en la categoría «depin» (puesto 2550 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "NTX",
+        "rank": 2550,
+        "priceUsd": 0.00143614,
+        "image": "https://coin-images.coingecko.com/coins/images/20950/large/Coingecko_NuNet_Update.png?1761124330"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:nym",
+      "name": "Nym",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/nym",
+      "baseline": true,
+      "evidence": "Token NYM listado en la categoría «depin» (puesto 891 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "NYM",
+        "rank": 891,
+        "priceUsd": 0.01738789,
+        "image": "https://coin-images.coingecko.com/coins/images/24488/large/NYM_Token.png?1696523668"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:o-intelligence-coin",
+      "name": "O Intelligence Coin",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/o-intelligence-coin",
+      "baseline": true,
+      "evidence": "Token OI listado en la categoría «depin» (puesto 1496 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "OI",
+        "rank": 1496,
+        "priceUsd": 5120416,
+        "image": "https://coin-images.coingecko.com/coins/images/54232/large/logo_black.png?1739088464"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:obortech",
+      "name": "Obortech",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/obortech",
+      "baseline": true,
+      "evidence": "Token OBOT listado en la categoría «depin» (puesto 3350 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "OBOT",
+        "rank": 3350,
+        "priceUsd": 0.00185985,
+        "image": "https://coin-images.coingecko.com/coins/images/14929/large/OBORTECH_200.png?1696514590"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:ocean-protocol",
+      "name": "Ocean Protocol",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/ocean-protocol",
+      "baseline": true,
+      "evidence": "Token OCEAN listado en la categoría «depin» (puesto 675 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "OCEAN",
+        "rank": 675,
+        "priceUsd": 0.094291,
+        "image": "https://coin-images.coingecko.com/coins/images/3687/large/ocean-protocol-logo.jpg?1696504363"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:octaspace",
+      "name": "OctaSpace",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/octaspace",
+      "baseline": true,
+      "evidence": "Token OCTA listado en la categoría «depin» (puesto 1917 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "OCTA",
+        "rank": 1917,
+        "priceUsd": 0.060604,
+        "image": "https://coin-images.coingecko.com/coins/images/29687/large/logo-256x256.png?1696528621"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:octonetai",
+      "name": "OctonetAI",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/octonetai",
+      "baseline": true,
+      "evidence": "Token OCTO listado en la categoría «depin» (puesto 6238 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "OCTO",
+        "rank": 6238,
+        "priceUsd": 0.00067064,
+        "image": "https://coin-images.coingecko.com/coins/images/51829/large/OctonetAI.png?1732043000"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:omnia",
+      "name": "Omnia Protocol",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/omnia",
+      "baseline": true,
+      "evidence": "Token OMNIA listado en la categoría «depin» (puesto 6301 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "OMNIA",
+        "rank": 6301,
+        "priceUsd": 0.00065809,
+        "image": "https://coin-images.coingecko.com/coins/images/24380/large/OMNIA-Logo-Normal.png?1734253137"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:onocoy-token",
+      "name": "Onocoy Token",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/onocoy-token",
+      "baseline": true,
+      "evidence": "Token ONO listado en la categoría «depin» (puesto 2227 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ONO",
+        "rank": 2227,
+        "priceUsd": 0.01576213,
+        "image": "https://coin-images.coingecko.com/coins/images/67676/large/ono_logo_white.png?1753444240"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:oort",
+      "name": "OORT",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/oort",
+      "baseline": true,
+      "evidence": "Token OORT listado en la categoría «depin» (puesto 2589 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "OORT",
+        "rank": 2589,
+        "priceUsd": 0.00140356,
+        "image": "https://coin-images.coingecko.com/coins/images/34460/large/Token_Logo_Transparent_200x200.png?1704957692"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:open-gpu",
+      "name": "OPEN GPU",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/open-gpu",
+      "baseline": true,
+      "evidence": "Token OGPU listado en la categoría «depin» (puesto 4393 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "OGPU",
+        "rank": 4393,
+        "priceUsd": 0.011407,
+        "image": "https://coin-images.coingecko.com/coins/images/36985/large/icon200_%281%29.png?1724271662"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:openvpp-2",
+      "name": "OpenVPP",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/openvpp-2",
+      "baseline": true,
+      "evidence": "Token OVPP listado en la categoría «depin» (puesto 3499 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "OVPP",
+        "rank": 3499,
+        "priceUsd": 0.00058541,
+        "image": "https://coin-images.coingecko.com/coins/images/102172562/large/OpenVPP.png?1774505305"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:openvpp",
+      "name": "OpenVPP [Old]",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/openvpp",
+      "baseline": true,
+      "evidence": "Token OVPP listado en la categoría «depin» (puesto 12670 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "OVPP",
+        "rank": 12670,
+        "priceUsd": 0.000004,
+        "image": "https://coin-images.coingecko.com/coins/images/68508/large/IMG_9538.jpeg?1756034149"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:opsec",
+      "name": "OpSec",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/opsec",
+      "baseline": true,
+      "evidence": "Token OPSEC listado en la categoría «depin» (puesto 8612 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "OPSEC",
+        "rank": 8612,
+        "priceUsd": 0.0002104,
+        "image": "https://coin-images.coingecko.com/coins/images/34284/large/8c30589e-676d-4c5a-bec4-afffe2f1713b.jpeg?1731735467"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:orchid-protocol",
+      "name": "Orchid Protocol",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/orchid-protocol",
+      "baseline": true,
+      "evidence": "Token OXT listado en la categoría «depin» (puesto 1357 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "OXT",
+        "rank": 1357,
+        "priceUsd": 0.00643553,
+        "image": "https://coin-images.coingecko.com/coins/images/3916/large/download_%285%29.png?1696504574"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:origintrail",
+      "name": "OriginTrail",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/origintrail",
+      "baseline": true,
+      "evidence": "Token TRAC listado en la categoría «depin» (puesto 221 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "TRAC",
+        "rank": 221,
+        "priceUsd": 0.249291,
+        "image": "https://coin-images.coingecko.com/coins/images/1877/large/TRAC.jpg?1696502873"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:ovr",
+      "name": "Ovr",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/ovr",
+      "baseline": true,
+      "evidence": "Token OVR listado en la categoría «depin» (puesto 2194 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "OVR",
+        "rank": 2194,
+        "priceUsd": 0.02146209,
+        "image": "https://coin-images.coingecko.com/coins/images/13429/large/LOGO-OVER-ICON-200X200PX.png?1699396496"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:peaq-2",
+      "name": "peaq",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/peaq-2",
+      "baseline": true,
+      "evidence": "Token PEAQ listado en la categoría «depin» (puesto 365 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "PEAQ",
+        "rank": 365,
+        "priceUsd": 0.02032743,
+        "image": "https://coin-images.coingecko.com/coins/images/51415/large/peaq-token-brand-icon_%281%29.png?1731122664"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:pha",
+      "name": "PHALA",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/pha",
+      "baseline": true,
+      "evidence": "Token PHA listado en la categoría «depin» (puesto 644 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "PHA",
+        "rank": 644,
+        "priceUsd": 0.02814135,
+        "image": "https://coin-images.coingecko.com/coins/images/12451/large/phala.png?1696512270"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:phoenix-global",
+      "name": "Phoenix",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/phoenix-global",
+      "baseline": true,
+      "evidence": "Token PHB listado en la categoría «depin» (puesto 3900 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "PHB",
+        "rank": 3900,
+        "priceUsd": 0.00509427,
+        "image": "https://coin-images.coingecko.com/coins/images/20052/large/Phoenix_logo_blue_bird.png?1696519471"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:pingo",
+      "name": "PinGo",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/pingo",
+      "baseline": true,
+      "evidence": "Token PINGO listado en la categoría «depin» (puesto 2634 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "PINGO",
+        "rank": 2634,
+        "priceUsd": 0.0039997,
+        "image": "https://coin-images.coingecko.com/coins/images/52151/large/pingo-coingecko.png?1732658347"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:pinlink",
+      "name": "PinLink",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/pinlink",
+      "baseline": true,
+      "evidence": "Token PIN listado en la categoría «depin» (puesto 1886 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "PIN",
+        "rank": 1886,
+        "priceUsd": 0.02860568,
+        "image": "https://coin-images.coingecko.com/coins/images/51611/large/pin200.png?1736609796"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:pkt",
+      "name": "PKT",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/pkt",
+      "baseline": true,
+      "evidence": "Token PKT listado en la categoría «depin» (puesto 4546 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "PKT",
+        "rank": 4546,
+        "priceUsd": 0.00005197,
+        "image": "https://coin-images.coingecko.com/coins/images/15293/large/PKT_Icon_smaller_new-01.png?1696514944"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:pocket-network",
+      "name": "Pocket Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/pocket-network",
+      "baseline": true,
+      "evidence": "Token POKT listado en la categoría «depin» (puesto 950 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "POKT",
+        "rank": 950,
+        "priceUsd": 0.00537003,
+        "image": "https://coin-images.coingecko.com/coins/images/22506/large/POKT.jpg?1703257310"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:power-ledger",
+      "name": "Powerledger",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/power-ledger",
+      "baseline": true,
+      "evidence": "Token POWR listado en la categoría «depin» (puesto 680 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "POWR",
+        "rank": 680,
+        "priceUsd": 0.03886177,
+        "image": "https://coin-images.coingecko.com/coins/images/1104/large/Powerledger_Token_logo_%281%29.png?1741750417"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:precipitate-ai",
+      "name": "Precipitate.ai",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/precipitate-ai",
+      "baseline": true,
+      "evidence": "Token RAIN listado en la categoría «depin» (puesto 11253 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "RAIN",
+        "rank": 11253,
+        "priceUsd": 0.00000685,
+        "image": "https://coin-images.coingecko.com/coins/images/32405/large/RAIN_200-removebg-preview.png?1711371589"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:presearch",
+      "name": "Presearch",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/presearch",
+      "baseline": true,
+      "evidence": "Token PRE listado en la categoría «depin» (puesto 4659 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "PRE",
+        "rank": 4659,
+        "priceUsd": 0.00020003,
+        "image": "https://coin-images.coingecko.com/coins/images/1299/large/presearch.png?1696502369"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:prism-4",
+      "name": "prism.",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/prism-4",
+      "baseline": true,
+      "evidence": "Token PRISM listado en la categoría «depin» (puesto 13174 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "PRISM",
+        "rank": 13174,
+        "priceUsd": 0.00000354,
+        "image": "https://coin-images.coingecko.com/coins/images/102176652/large/Copy_of_Prism_Network_%282%29.png?1788418441"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:privasea-ai",
+      "name": "Privasea AI",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/privasea-ai",
+      "baseline": true,
+      "evidence": "Token PRAI listado en la categoría «depin» (puesto 5175 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "PRAI",
+        "rank": 5175,
+        "priceUsd": 0.00063039,
+        "image": "https://coin-images.coingecko.com/coins/images/55714/large/prai.jpg?1747208940"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:qubetics",
+      "name": "Qubetics",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/qubetics",
+      "baseline": true,
+      "evidence": "Token TICS listado en la categoría «depin» (puesto 6082 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "TICS",
+        "rank": 6082,
+        "priceUsd": 0.00030452,
+        "image": "https://coin-images.coingecko.com/coins/images/67042/large/31055.png?1751568292"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:qubit-2",
+      "name": "Qubit",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/qubit-2",
+      "baseline": true,
+      "evidence": "Token QBIT listado en la categoría «depin» (puesto 6904 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "QBIT",
+        "rank": 6904,
+        "priceUsd": 0.00004662,
+        "image": "https://coin-images.coingecko.com/coins/images/66926/large/Logo_Trans_256_Gold.png?1751092498"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:quiver-depin",
+      "name": "Quiver DePIN",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/quiver-depin",
+      "baseline": true,
+      "evidence": "Token QUIVER listado en la categoría «depin» (puesto 13030 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "QUIVER",
+        "rank": 13030,
+        "priceUsd": 0.00000344,
+        "image": "https://coin-images.coingecko.com/coins/images/102174053/large/i4h0m8pd5joil5ls413hwn8yg54g.?1782122892"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:radicle",
+      "name": "Radworks",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/radicle",
+      "baseline": true,
+      "evidence": "Token RAD listado en la categoría «depin» (puesto 1005 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "RAD",
+        "rank": 1005,
+        "priceUsd": 0.194282,
+        "image": "https://coin-images.coingecko.com/coins/images/14013/large/radicle.png?1696513741"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:ratio1",
+      "name": "Ratio1",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/ratio1",
+      "baseline": true,
+      "evidence": "Token R1 listado en la categoría «depin» (puesto 3600 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "R1",
+        "rank": 3600,
+        "priceUsd": 0.376492,
+        "image": "https://coin-images.coingecko.com/coins/images/66614/large/Ratio1_200x200.png?1749974598"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:rivalz-network",
+      "name": "Rivalz Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/rivalz-network",
+      "baseline": true,
+      "evidence": "Token RIZ listado en la categoría «depin» (puesto 4188 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "RIZ",
+        "rank": 4188,
+        "priceUsd": 0.00005319,
+        "image": "https://coin-images.coingecko.com/coins/images/54076/large/Group_1533211238.png?1739213377"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:roam-token",
+      "name": "ROAM Token",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/roam-token",
+      "baseline": true,
+      "evidence": "Token ROAM listado en la categoría «depin» (puesto 1699 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ROAM",
+        "rank": 1699,
+        "priceUsd": 0.01016815,
+        "image": "https://coin-images.coingecko.com/coins/images/54737/large/roam-logo.jpg?1741262856"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:robonomics-network",
+      "name": "Robonomics Network [OLD]",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/robonomics-network",
+      "baseline": true,
+      "evidence": "Token XRT listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "XRT",
+        "rank": null,
+        "priceUsd": 0.02490232,
+        "image": "https://coin-images.coingecko.com/coins/images/7024/large/Robonomics-Network-logo.png?1696507330"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:rovr-network",
+      "name": "ROVR Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/rovr-network",
+      "baseline": true,
+      "evidence": "Token ROVR listado en la categoría «depin» (puesto 3033 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ROVR",
+        "rank": 3033,
+        "priceUsd": 0.0000774,
+        "image": "https://coin-images.coingecko.com/coins/images/66221/large/rovr_200.png?1748764435"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:sable-network-2",
+      "name": "Sable Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/sable-network-2",
+      "baseline": true,
+      "evidence": "Token SABLE listado en la categoría «depin» (puesto 12156 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SABLE",
+        "rank": 12156,
+        "priceUsd": 0.00000522,
+        "image": "https://coin-images.coingecko.com/coins/images/102178410/large/v5cef1lbwbee5a256e312skbbhlb.?1789485313"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:sallar-2",
+      "name": "Sallar",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/sallar-2",
+      "baseline": true,
+      "evidence": "Token ALL listado en la categoría «depin» (puesto 4056 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ALL",
+        "rank": 4056,
+        "priceUsd": 0.00011297,
+        "image": "https://coin-images.coingecko.com/coins/images/51633/large/Sallar_New_Logo_2025_200x200.png?1742180519"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:siaprime-coin",
+      "name": "ScPrime",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/siaprime-coin",
+      "baseline": true,
+      "evidence": "Token SCP listado en la categoría «depin» (puesto 3124 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SCP",
+        "rank": 3124,
+        "priceUsd": 0.01114811,
+        "image": "https://coin-images.coingecko.com/coins/images/7508/large/SPRho_512x512.png?1696507776"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:sentinel",
+      "name": "Sentinel",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/sentinel",
+      "baseline": true,
+      "evidence": "Token P2P listado en la categoría «depin» (puesto 2344 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "P2P",
+        "rank": 2344,
+        "priceUsd": 0.00004404,
+        "image": "https://coin-images.coingecko.com/coins/images/14879/large/200x200.png?1762672966"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:session-token",
+      "name": "Session Token",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/session-token",
+      "baseline": true,
+      "evidence": "Token SESH listado en la categoría «depin» (puesto 2240 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SESH",
+        "rank": 2240,
+        "priceUsd": 0.01270481,
+        "image": "https://coin-images.coingecko.com/coins/images/56073/large/SES_Logo_RGB_Brandmark_Colour.png?1748330955"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:shadow-node",
+      "name": "Shadow Node",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/shadow-node",
+      "baseline": true,
+      "evidence": "Token SVPN listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SVPN",
+        "rank": null,
+        "priceUsd": 0.0001346,
+        "image": "https://coin-images.coingecko.com/coins/images/36124/large/Shadow_Node_-_200.png?1730414277"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:genesysgo-shadow",
+      "name": "Shadow Token",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/genesysgo-shadow",
+      "baseline": true,
+      "evidence": "Token SHDW listado en la categoría «depin» (puesto 1889 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SHDW",
+        "rank": 1889,
+        "priceUsd": 0.01686222,
+        "image": "https://coin-images.coingecko.com/coins/images/22271/large/Property_1_Color.png?1696521615"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:shieldeum",
+      "name": "Shieldeum",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/shieldeum",
+      "baseline": true,
+      "evidence": "Token SDM listado en la categoría «depin» (puesto 8029 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SDM",
+        "rank": 8029,
+        "priceUsd": 0.00006116,
+        "image": "https://coin-images.coingecko.com/coins/images/52254/large/Shieldeum_Coingecko.webp?1732834963"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:silencio",
+      "name": "Silencio",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/silencio",
+      "baseline": true,
+      "evidence": "Token SLC listado en la categoría «depin» (puesto 892 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SLC",
+        "rank": 892,
+        "priceUsd": 0.00041681,
+        "image": "https://coin-images.coingecko.com/coins/images/53710/large/Logo_Silencio_black_128x128_%281%29.png?1758264368"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:silicon-network",
+      "name": "Silicon Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/silicon-network",
+      "baseline": true,
+      "evidence": "Token SIL listado en la categoría «depin» (puesto 11497 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SIL",
+        "rank": 11497,
+        "priceUsd": 0.00000624,
+        "image": "https://coin-images.coingecko.com/coins/images/102179804/large/1000587774.jpg?1793101806"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:sino-2",
+      "name": "SINO",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/sino-2",
+      "baseline": true,
+      "evidence": "Token SINO listado en la categoría «depin» (puesto 1349 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SINO",
+        "rank": 1349,
+        "priceUsd": 0.0065657,
+        "image": "https://coin-images.coingecko.com/coins/images/102174868/large/200_X_200.png?1785246151"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:sogni-ai",
+      "name": "Sogni AI",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/sogni-ai",
+      "baseline": true,
+      "evidence": "Token SOGNI listado en la categoría «depin» (puesto 981 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SOGNI",
+        "rank": 981,
+        "priceUsd": 0.00291148,
+        "image": "https://coin-images.coingecko.com/coins/images/67008/large/sogni.jpg?1751450446"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:solarx-2",
+      "name": "SolarX",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/solarx-2",
+      "baseline": true,
+      "evidence": "Token SXCH listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SXCH",
+        "rank": null,
+        "priceUsd": 0.000057,
+        "image": "https://coin-images.coingecko.com/coins/images/38141/large/solarx.jpeg?1716607106"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:sovren",
+      "name": "Sovren",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/sovren",
+      "baseline": true,
+      "evidence": "Token SOVR listado en la categoría «depin» (puesto 2911 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SOVR",
+        "rank": 2911,
+        "priceUsd": 0.172528,
+        "image": "https://coin-images.coingecko.com/coins/images/102178320/large/Sovrn.webp?1789314854"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:spacecoin-2",
+      "name": "Spacecoin",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/spacecoin-2",
+      "baseline": true,
+      "evidence": "Token SPACE listado en la categoría «depin» (puesto 567 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SPACE",
+        "rank": 567,
+        "priceUsd": 0.00447544,
+        "image": "https://coin-images.coingecko.com/coins/images/68297/large/download.png?1755286383"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:spheron-network",
+      "name": "Spheron Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/spheron-network",
+      "baseline": true,
+      "evidence": "Token SPON listado en la categoría «depin» (puesto 5689 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SPON",
+        "rank": 5689,
+        "priceUsd": 0.00043149,
+        "image": "https://coin-images.coingecko.com/coins/images/38395/large/Dark_icon.png?1753879940"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:stackos",
+      "name": "StackOS",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/stackos",
+      "baseline": true,
+      "evidence": "Token SFX listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SFX",
+        "rank": null,
+        "priceUsd": 0.00203013,
+        "image": "https://coin-images.coingecko.com/coins/images/14989/large/stackos.jpg?1696514653"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:starpower",
+      "name": "Starpower",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/starpower",
+      "baseline": true,
+      "evidence": "Token STAR listado en la categoría «depin» (puesto 1036 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "STAR",
+        "rank": 1036,
+        "priceUsd": 0.02719117,
+        "image": "https://coin-images.coingecko.com/coins/images/102173394/large/starpower.png?1779343117"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:storx",
+      "name": "StorX",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/storx",
+      "baseline": true,
+      "evidence": "Token SRX listado en la categoría «depin» (puesto 548 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SRX",
+        "rank": 548,
+        "priceUsd": 0.04963969,
+        "image": "https://coin-images.coingecko.com/coins/images/16922/large/StorX_Logo_white_300x300-01.png?1696516493"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:stratos",
+      "name": "Stratos",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/stratos",
+      "baseline": true,
+      "evidence": "Token STOS listado en la categoría «depin» (puesto 14660 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "STOS",
+        "rank": 14660,
+        "priceUsd": 0.00002141,
+        "image": "https://coin-images.coingecko.com/coins/images/16213/large/token_512x512.png?1696515814"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:streamr",
+      "name": "Streamr",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/streamr",
+      "baseline": true,
+      "evidence": "Token DATA listado en la categoría «depin» (puesto 3109 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "DATA",
+        "rank": 3109,
+        "priceUsd": 0.00051883,
+        "image": "https://coin-images.coingecko.com/coins/images/17869/large/DATA_new_symbol_3x.png?1696517392"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:subquery-network",
+      "name": "SubQuery Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/subquery-network",
+      "baseline": true,
+      "evidence": "Token SQT listado en la categoría «depin» (puesto 8218 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SQT",
+        "rank": 8218,
+        "priceUsd": 0.00000658,
+        "image": "https://coin-images.coingecko.com/coins/images/23359/large/LinkedIn_Avatar_Op1.png?1724379155"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:sui-depin",
+      "name": "Sui DePIN",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/sui-depin",
+      "baseline": true,
+      "evidence": "Token SUIDEPIN listado en la categoría «depin» (puesto 8014 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SUIDEPIN",
+        "rank": 8014,
+        "priceUsd": 0.00002752,
+        "image": "https://coin-images.coingecko.com/coins/images/53330/large/SUI_Depin_%2811%29_%281%29.png?1736129958"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:swan-chain",
+      "name": "Swan Chain",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/swan-chain",
+      "baseline": true,
+      "evidence": "Token SWAN listado en la categoría «depin» (puesto 5417 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SWAN",
+        "rank": 5417,
+        "priceUsd": 0.00028334,
+        "image": "https://coin-images.coingecko.com/coins/images/52821/large/image_%281%29.png?1734555278"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:switchboard-2",
+      "name": "Switchboard",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/switchboard-2",
+      "baseline": true,
+      "evidence": "Token SWCH listado en la categoría «depin» (puesto 11209 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SWCH",
+        "rank": 11209,
+        "priceUsd": 0.00000774,
+        "image": "https://coin-images.coingecko.com/coins/images/102174261/large/B8NrTf5b_400x400.jpg?1782839321"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:synapse-power",
+      "name": "Synapse Power",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/synapse-power",
+      "baseline": true,
+      "evidence": "Token XNAP listado en la categoría «depin» (puesto 14495 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "XNAP",
+        "rank": 14495,
+        "priceUsd": 0.00001055,
+        "image": "https://coin-images.coingecko.com/coins/images/102171809/large/XNAP.png?1769847289"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:tasq-network",
+      "name": "TasQ Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/tasq-network",
+      "baseline": true,
+      "evidence": "Token TASQ listado en la categoría «depin» (puesto 11960 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "TASQ",
+        "rank": 11960,
+        "priceUsd": 0.00000527,
+        "image": "https://coin-images.coingecko.com/coins/images/102179357/large/tasq.jpg?1791530989"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:the-graph",
+      "name": "The Graph",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/the-graph",
+      "baseline": true,
+      "evidence": "Token GRT listado en la categoría «depin» (puesto 169 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "GRT",
+        "rank": 169,
+        "priceUsd": 0.01584331,
+        "image": "https://coin-images.coingecko.com/coins/images/13397/large/Graph_Token.png?1696513159"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:theta-token",
+      "name": "Theta Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/theta-token",
+      "baseline": true,
+      "evidence": "Token THETA listado en la categoría «depin» (puesto 200 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "THETA",
+        "rank": 200,
+        "priceUsd": 0.128711,
+        "image": "https://coin-images.coingecko.com/coins/images/2538/large/theta-token-logo.png?1696503349"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:threefold-token",
+      "name": "ThreeFold",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/threefold-token",
+      "baseline": true,
+      "evidence": "Token TFT listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "TFT",
+        "rank": null,
+        "priceUsd": 0.00336906,
+        "image": "https://coin-images.coingecko.com/coins/images/6704/large/black_logo_on_white_background_%282%29.jpg?1696507044"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:tina",
+      "name": "TINA",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/tina",
+      "baseline": true,
+      "evidence": "Token TINA listado en la categoría «depin» (puesto 980 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "TINA",
+        "rank": 980,
+        "priceUsd": 0.00241505,
+        "image": "https://coin-images.coingecko.com/coins/images/102180305/large/tina_logo_cgk.png?1794904482"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:truebit-protocol",
+      "name": "Truebit Protocol",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/truebit-protocol",
+      "baseline": true,
+      "evidence": "Token TRU listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "TRU",
+        "rank": null,
+        "priceUsd": 0.00442045,
+        "image": "https://coin-images.coingecko.com/coins/images/15053/large/Truebit.png?1696514712"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:unicorn-ultra",
+      "name": "U2U Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/unicorn-ultra",
+      "baseline": true,
+      "evidence": "Token U2U listado en la categoría «depin» (puesto 4457 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "U2U",
+        "rank": 4457,
+        "priceUsd": 0.00013998,
+        "image": "https://coin-images.coingecko.com/coins/images/32963/large/Logo_U2U.jpeg?1734261244"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:uav",
+      "name": "UAV",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/uav",
+      "baseline": true,
+      "evidence": "Token UAV listado en la categoría «depin» (puesto 8998 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "UAV",
+        "rank": 8998,
+        "priceUsd": 0.00006624,
+        "image": "https://coin-images.coingecko.com/coins/images/102180288/large/uav-fun-logo-01_%282%29_%281%29.png?1794742057"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:uprock",
+      "name": "UpRock",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/uprock",
+      "baseline": true,
+      "evidence": "Token UPT listado en la categoría «depin» (puesto 3418 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "UPT",
+        "rank": 3418,
+        "priceUsd": 0.00146863,
+        "image": "https://coin-images.coingecko.com/coins/images/38566/large/uprock_color.png?1718007266"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:mainframe-2",
+      "name": "UR",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/mainframe-2",
+      "baseline": true,
+      "evidence": "Token SN25 listado en la categoría «depin» (puesto 1659 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "SN25",
+        "rank": 1659,
+        "priceUsd": 0.734794,
+        "image": "https://coin-images.coingecko.com/coins/images/66339/large/ur-logo.png?1789529433"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:validao",
+      "name": "ValiDAO",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/validao",
+      "baseline": true,
+      "evidence": "Token VDO listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "VDO",
+        "rank": null,
+        "priceUsd": 0.055662,
+        "image": "https://coin-images.coingecko.com/coins/images/33748/large/200x200.png?1712694763"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:vortano",
+      "name": "VORTANO",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/vortano",
+      "baseline": true,
+      "evidence": "Token VRTN listado en la categoría «depin» (puesto 11997 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "VRTN",
+        "rank": 11997,
+        "priceUsd": 0.00000517,
+        "image": "https://coin-images.coingecko.com/coins/images/102174483/large/2qbpbp79qyj6a2zjzsxd3zl6pgiy.?1783767232"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:weatherxm-network",
+      "name": "WeatherXM",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/weatherxm-network",
+      "baseline": true,
+      "evidence": "Token WXM listado en la categoría «depin» (puesto 4260 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "WXM",
+        "rank": 4260,
+        "priceUsd": 0.00843207,
+        "image": "https://coin-images.coingecko.com/coins/images/38154/large/weatherxm-network-logo.png?1716668976"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:wesendit",
+      "name": "WeSendit",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/wesendit",
+      "baseline": true,
+      "evidence": "Token WSI listado en la categoría «depin» (puesto 3953 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "WSI",
+        "rank": 3953,
+        "priceUsd": 0.00037399,
+        "image": "https://coin-images.coingecko.com/coins/images/28386/large/wesendit_token_logo_%281%29.png?1696527386"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:wifi",
+      "name": "WiFi Map",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/wifi",
+      "baseline": true,
+      "evidence": "Token WIFI listado en la categoría «depin» (puesto 4226 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "WIFI",
+        "rank": 4226,
+        "priceUsd": 0.00032101,
+        "image": "https://coin-images.coingecko.com/coins/images/29533/large/IMG_4643.png?1696528475"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:wingbits",
+      "name": "Wingbits",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/wingbits",
+      "baseline": true,
+      "evidence": "Token WINGS listado en la categoría «depin» (puesto 2164 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "WINGS",
+        "rank": 2164,
+        "priceUsd": 0.00200724,
+        "image": "https://coin-images.coingecko.com/coins/images/102172968/large/wingbits.jpg?1776904828"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:world-mobile-token",
+      "name": "World Mobile Token",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/world-mobile-token",
+      "baseline": true,
+      "evidence": "Token WMTX listado en la categoría «depin» (puesto 930 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "WMTX",
+        "rank": 930,
+        "priceUsd": 0.01563226,
+        "image": "https://coin-images.coingecko.com/coins/images/17333/large/Token_icon_round_1024.png?1741247846"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:wrapped-minima",
+      "name": "Wrapped Minima",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/wrapped-minima",
+      "baseline": true,
+      "evidence": "Token WMINIMA listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "WMINIMA",
+        "rank": null,
+        "priceUsd": 0.00231806,
+        "image": "https://coin-images.coingecko.com/coins/images/29011/large/wM.png?1732174336"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:wrapped-pokt",
+      "name": "Wrapped POKT",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/wrapped-pokt",
+      "baseline": true,
+      "evidence": "Token WPOKT listado en la categoría «depin» (puesto s/d por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "WPOKT",
+        "rank": null,
+        "priceUsd": 0.00527137,
+        "image": "https://coin-images.coingecko.com/coins/images/31696/large/POKT.jpg?1703257336"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:xl1",
+      "name": "XL1",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/xl1",
+      "baseline": true,
+      "evidence": "Token XL1 listado en la categoría «depin» (puesto 3122 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "XL1",
+        "rank": 3122,
+        "priceUsd": 0.00012086,
+        "image": "https://coin-images.coingecko.com/coins/images/68691/large/XL1_Logo_Icon_Mainnet_200px.png?1756279973"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:xnet-mobile-2",
+      "name": "XNET Mobile",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/xnet-mobile-2",
+      "baseline": true,
+      "evidence": "Token XNET listado en la categoría «depin» (puesto 3486 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "XNET",
+        "rank": 3486,
+        "priceUsd": 0.0011717,
+        "image": "https://coin-images.coingecko.com/coins/images/39772/large/xnetlogonew.png?1724176673"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:xpin-network",
+      "name": "XPIN Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/xpin-network",
+      "baseline": true,
+      "evidence": "Token XPIN listado en la categoría «depin» (puesto 494 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "XPIN",
+        "rank": 494,
+        "priceUsd": 0.00074699,
+        "image": "https://coin-images.coingecko.com/coins/images/68422/large/xpin.png?1755704500"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:xyo-network",
+      "name": "XYO Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/xyo-network",
+      "baseline": true,
+      "evidence": "Token XYO listado en la categoría «depin» (puesto 508 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "XYO",
+        "rank": 508,
+        "priceUsd": 0.00241968,
+        "image": "https://coin-images.coingecko.com/coins/images/4519/large/XYO_Network-logo.png?1696505103"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:yom",
+      "name": "YOM",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/yom",
+      "baseline": true,
+      "evidence": "Token YOM listado en la categoría «depin» (puesto 2666 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "YOM",
+        "rank": 2666,
+        "priceUsd": 0.00896481,
+        "image": "https://coin-images.coingecko.com/coins/images/102172602/large/YOM_TOKEN_LOGO_200x200.png?1774193038"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:zebec-network",
+      "name": "Zebec Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/zebec-network",
+      "baseline": true,
+      "evidence": "Token ZBCN listado en la categoría «depin» (puesto 174 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ZBCN",
+        "rank": 174,
+        "priceUsd": 0.00162454,
+        "image": "https://coin-images.coingecko.com/coins/images/37052/large/zbcn.jpeg?1713168241"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:zulu-network",
+      "name": "Zulu Network",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/zulu-network",
+      "baseline": true,
+      "evidence": "Token ZULU listado en la categoría «depin» (puesto 2891 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ZULU",
+        "rank": 2891,
+        "priceUsd": 0.00235054,
+        "image": "https://coin-images.coingecko.com/coins/images/51492/large/Zulu_Logo_200x200.png?1731406747"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:0chain",
+      "name": "Zus",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/0chain",
+      "baseline": true,
+      "evidence": "Token ZCN listado en la categoría «depin» (puesto 4547 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "ZCN",
+        "rank": 4547,
+        "priceUsd": 0.0012954,
+        "image": "https://coin-images.coingecko.com/coins/images/4934/large/200x200_transparent.png?1696505474"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    },
+    {
+      "key": "cg:shen-nao-lian",
+      "name": "深脑链",
+      "source": "coingecko",
+      "sourceName": "CoinGecko · categoría depin",
+      "url": "https://www.coingecko.com/en/coins/shen-nao-lian",
+      "baseline": true,
+      "evidence": "Token 深脑链 listado en la categoría «depin» (puesto 6954 por capitalización).",
+      "guessCategory": null,
+      "warnings": [
+        "Que un token cotice no significa que haya una forma de participar con tu PC."
+      ],
+      "extra": {
+        "symbol": "深脑链",
+        "rank": 6954,
+        "priceUsd": 0.00004539,
+        "image": "https://coin-images.coingecko.com/coins/images/70017/large/deepbrain_400x400.jpg?1760354010"
+      },
+      "firstSeen": "2026-11-26T00:53:15.096Z",
+      "lastSeen": "2026-11-28T21:17:50.931Z"
+    }
+  ]
+}
