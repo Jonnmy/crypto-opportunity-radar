@@ -29,6 +29,48 @@
       "origin": "auto"
     },
     {
+      "id": "f91180684c51cd82",
+      "date": "2026-11-28T04:38:34.000Z",
+      "projectId": "storj",
+      "type": "press",
+      "title": "Storj (Storage Node) en Google News · DePIN crypto",
+      "detail": "Storj Prices Across Exchanges | STORJ Live Spot & Perp Gaps - CoinGlass",
+      "source": {
+        "name": "Google News · DePIN crypto",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OYk1TbmNNNHdwdkdUZzNSNDIzVFdlZmRmZjVhbzkyM1NvRy1uRHA1dWZLZElCMnYyLW9OcnRWbkZYRmxaTUJHc3JqN3lEb3ZYenduSHpJeWp4ZnJSZ2o0?oc=5"
+      },
+      "verified": false,
+      "origin": "press"
+    },
+    {
+      "id": "d6a7852cf523971a",
+      "date": "2026-11-27T07:33:01.000Z",
+      "projectId": "monero",
+      "type": "press",
+      "title": "Monero (minería con CPU) en CoinDesk",
+      "detail": "Monero suffers biggest single-day slide in over 5 months. Here’s why",
+      "source": {
+        "name": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/11/27/monero-suffers-biggest-single-day-slide-in-over-5-months-here-s-why"
+      },
+      "verified": false,
+      "origin": "press"
+    },
+    {
+      "id": "aafd64203dd910ac",
+      "date": "2026-11-27T00:35:39.000Z",
+      "projectId": "monero",
+      "type": "press",
+      "title": "Monero (minería con CPU) en Cointelegraph",
+      "detail": "Privacy coins face diverging fortunes as KuCoin moves to drop Monero",
+      "source": {
+        "name": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/privacy-coins-kucoin-drop-monero-grayscale-zcash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      "verified": false,
+      "origin": "press"
+    },
+    {
       "id": "ad55c35af04e96c1",
       "date": "2026-11-26T00:56:11.215Z",
       "projectId": "teneo",

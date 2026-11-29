@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-11-28T23:56:50.279Z",
+  "generatedAt": "2026-11-29T16:29:19.774Z",
   "baselineAt": "2026-11-26T00:53:47.355Z",
-  "lastRunAt": "2026-11-28T23:56:50.278Z",
+  "lastRunAt": "2026-11-29T16:29:08.828Z",
   "candidates": [
+    {
+      "key": "news:0ddc9cac24a67c",
+      "name": "Flux: Progressive Node Rewards directs application payments to node operators - 01 Jul 2027 - TradingView",
+      "source": "news",
+      "sourceName": "Google News · nodos con recompensas",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYy1YV1RHd1RhQlQ0VlVKMWlTOFI2cExOamswZDNBRWVXU281ODl0QUYwRVc4T0ZqNGhyWEVBaXdhb3hWUUY0X1hwMFp6NDVUWUd6cVRBU0pCNVhFSXpQUGpoYXM0X1MwcWtRaUJCYVAwUXlLWU5aNzdaelJNQVJKaHJjQU1SX3NndlAtdWJQZWpOeDVpalpJelVfZHBLS2VqaTVFaV9hd2lNcXEwdlBobXU1T05HMUI4dU9HV2dRdGpONmUwcE9nUGxsQm9wVjhXVHVsejZsVjZYZ21QSlVldm9kYXdlMlU?oc=5",
+      "baseline": false,
+      "evidence": "Flux: Progressive Node Rewards directs application payments to node operators - 01 Jul 2027 TradingView",
+      "guessCategory": "nodes",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-29"
+      },
+      "firstSeen": "2026-11-29T16:29:08.828Z",
+      "lastSeen": "2026-11-29T16:29:08.828Z"
+    },
     {
       "key": "dl:alaya-ai",
       "name": "Alaya AI",
@@ -170,7 +188,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-11-28T21:17:50.931Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:57d59d10e73a4e",
@@ -206,7 +224,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-11-28T21:21:30.130Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:75ae3ef7e03220",
@@ -224,7 +242,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-11-28T21:17:50.931Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:2f6d02fff30702",
@@ -242,7 +260,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-11-28T21:21:30.130Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:809d966d8e385c",
@@ -260,7 +278,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-11-28T21:21:30.130Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:010a7274aef783",
@@ -278,16 +296,16 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-11-28T21:21:30.130Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:d3982fdf0786f6",
-      "name": "Ethereum sets December 15 Glamsterdam testnet launch despite gas concerns - tmgm.com",
+      "name": "Ethereum sets December 15 Glamsterdam testnet launch despite gas concerns - www.tmgm.com",
       "source": "news",
       "sourceName": "Google News · testnet incentivada",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNXNyenJRMFNmRVNQWkpwa09Ha1dQb3JTUV9HbnkzWWNoX2ZhQldCRkp1eWctNWhnczk2MmFOaUI5M19rMmxZN2dZdFB0N24wV25mZHBKNHVIcV9CSHRlWFBtMFVpNFNPNEE0emQ2VHVkUElBZjZiYVJZcjVoNHlVdEJUd0haMVJIcnZvVVVFdEFreHVpMVVVRDNhYUpPRU1IVW1LNmNNSFNwMng2Um9VS0laN0V5TVA1UjdqR2VmV1RpbXJLejZUM3BsMmk4N3I4dWlDXzJkRFg1QQ?oc=5",
       "baseline": false,
-      "evidence": "Ethereum sets December 15 Glamsterdam testnet launch despite gas concerns tmgm.com",
+      "evidence": "Ethereum sets December 15 Glamsterdam testnet launch despite gas concerns www.tmgm.com",
       "guessCategory": "testnets",
       "warnings": [
         "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
@@ -296,7 +314,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-11-28T21:17:50.931Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:ae958180e71284",
@@ -314,7 +332,7 @@
         "published": "2026-11-27"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-11-28T21:21:30.130Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:908e1d7110cf28",
@@ -332,7 +350,7 @@
         "published": "2026-11-17"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-11-28T21:17:50.931Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:68e30122c2975f",
@@ -350,7 +368,7 @@
         "published": "2026-11-27"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-11-28T21:21:30.130Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:98098264e5cd7d",
@@ -368,7 +386,7 @@
         "published": "2026-11-23"
       },
       "firstSeen": "2026-11-26T00:56:29.815Z",
-      "lastSeen": "2026-11-28T21:17:50.931Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:6abb7740b5e2e1",
@@ -386,7 +404,7 @@
         "published": "2026-11-25"
       },
       "firstSeen": "2026-11-26T00:56:29.815Z",
-      "lastSeen": "2026-11-28T21:21:30.130Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:ad762549daa77b",
@@ -422,7 +440,7 @@
         "published": "2026-11-18"
       },
       "firstSeen": "2026-11-26T00:56:29.815Z",
-      "lastSeen": "2026-11-28T21:21:30.130Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:19a92a3d24c66a",
@@ -440,7 +458,7 @@
         "published": "2026-11-23"
       },
       "firstSeen": "2026-11-26T00:56:29.815Z",
-      "lastSeen": "2026-11-28T21:21:30.130Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:d22a78534ccb32",
@@ -458,7 +476,7 @@
         "published": "2026-11-24"
       },
       "firstSeen": "2026-11-26T00:56:29.815Z",
-      "lastSeen": "2026-11-28T21:17:50.931Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:cdfbf3e6468800",
@@ -476,7 +494,7 @@
         "published": "2026-11-24"
       },
       "firstSeen": "2026-11-26T00:56:29.815Z",
-      "lastSeen": "2026-11-28T21:17:50.931Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:b68d5ce443b0a9",
@@ -494,7 +512,7 @@
         "published": "2026-11-18"
       },
       "firstSeen": "2026-11-26T00:56:29.815Z",
-      "lastSeen": "2026-11-28T21:21:30.130Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "news:141338f9ede327",
@@ -548,7 +566,7 @@
         "published": "2026-11-22"
       },
       "firstSeen": "2026-11-26T00:56:29.815Z",
-      "lastSeen": "2026-11-28T21:21:30.130Z"
+      "lastSeen": "2026-11-29T16:29:08.828Z"
     },
     {
       "key": "cg:375ai",
