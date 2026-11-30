@@ -1,17 +1,33 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T16:29:19.774Z",
+  "generatedAt": "2026-11-30T19:06:17.556Z",
   "run": {
-    "startedAt": "2026-11-29T16:29:06.840Z",
-    "finishedAt": "2026-11-29T16:29:19.774Z",
-    "ok": true,
+    "startedAt": "2026-11-30T19:04:43.950Z",
+    "finishedAt": "2026-11-30T19:06:17.556Z",
+    "ok": false,
     "sources": [
       {
         "id": "sites",
         "name": "Sitios oficiales",
         "ok": true,
         "items": 24,
-        "ms": 1817,
+        "ms": 2438,
+        "error": null
+      },
+      {
+        "id": "github-repos",
+        "name": "Repositorios de GitHub",
+        "ok": true,
+        "items": 16,
+        "ms": 16771,
+        "error": null
+      },
+      {
+        "id": "watch",
+        "name": "Páginas de requisitos vigiladas",
+        "ok": true,
+        "items": 25,
+        "ms": 2309,
         "error": null
       },
       {
@@ -19,7 +35,39 @@
         "name": "Blogs oficiales (RSS/Atom)",
         "ok": true,
         "items": 4,
-        "ms": 163,
+        "ms": 436,
+        "error": null
+      },
+      {
+        "id": "coingecko-tracked",
+        "name": "Precios y tokens (CoinGecko)",
+        "ok": true,
+        "items": 21,
+        "ms": 1370,
+        "error": null
+      },
+      {
+        "id": "coingecko-token-search",
+        "name": "Búsqueda de tokens nuevos (CoinGecko)",
+        "ok": false,
+        "items": 0,
+        "ms": 45815,
+        "error": "Respuesta no es JSON"
+      },
+      {
+        "id": "coingecko-categories",
+        "name": "Categorías DePIN (CoinGecko)",
+        "ok": true,
+        "items": 209,
+        "ms": 13274,
+        "error": null
+      },
+      {
+        "id": "defillama",
+        "name": "Protocolos DePIN y cómputo (DefiLlama)",
+        "ok": true,
+        "items": 6,
+        "ms": 437,
         "error": null
       },
       {
@@ -27,19 +75,19 @@
         "name": "Búsqueda de repositorios (GitHub)",
         "ok": true,
         "items": 0,
-        "ms": 8998,
+        "ms": 9127,
         "error": null
       },
       {
         "id": "news",
         "name": "Titulares de prensa cripto (RSS)",
         "ok": true,
-        "items": 22,
-        "ms": 1948,
+        "items": 19,
+        "ms": 1621,
         "error": null
       }
     ],
-    "trigger": "schedule-light"
+    "trigger": "schedule"
   },
   "projects": {
     "grass": {
@@ -50,8 +98,8 @@
         "status": 200,
         "finalUrl": "https://www.grass.io/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:07.075Z",
-        "lastOkAt": "2026-11-29T16:29:07.075Z",
+        "checkedAt": "2026-11-30T19:04:44.172Z",
+        "lastOkAt": "2026-11-30T19:04:44.172Z",
         "failStreak": 0
       },
       "github": null,
@@ -60,13 +108,13 @@
         "symbol": "GRASS",
         "name": "Grass",
         "image": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048",
-        "priceUsd": 0.351404,
-        "marketCap": 253863327,
-        "rank": 135,
-        "change7d": -7.5119,
+        "priceUsd": 0.352486,
+        "marketCap": 254465231,
+        "rank": 134,
+        "change7d": -9.4057,
         "homepage": "https://grass.io/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -76,7 +124,7 @@
           "length": 6662,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:37.444Z"
+          "checkedAt": "2026-11-30T19:05:03.265Z"
         }
       ],
       "feed": {
@@ -84,7 +132,7 @@
         "latestTitle": "Where Does AI Training Data Come From?",
         "latestDate": "2026-10-14T00:00:00.000Z",
         "latestLink": "https://www.grass.io/learn/where-does-ai-training-data-come-from/",
-        "checkedAt": "2026-11-29T16:29:08.802Z"
+        "checkedAt": "2026-11-30T19:05:05.645Z"
       }
     },
     "mysterium": {
@@ -95,8 +143,8 @@
         "status": 200,
         "finalUrl": "https://www.mystnodes.com/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:07.202Z",
-        "lastOkAt": "2026-11-29T16:29:07.202Z",
+        "checkedAt": "2026-11-30T19:04:45.018Z",
+        "lastOkAt": "2026-11-30T19:04:45.018Z",
         "failStreak": 0
       },
       "github": {
@@ -104,7 +152,7 @@
         "pushedAt": "2026-11-16T15:08:55Z",
         "stars": 1365,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:21.029Z",
+        "checkedAt": "2026-11-30T19:04:46.770Z",
         "error": null
       },
       "market": {
@@ -112,13 +160,13 @@
         "symbol": "MYST",
         "name": "Mysterium",
         "image": "https://coin-images.coingecko.com/coins/images/757/large/mysterium.png?1696501911",
-        "priceUsd": 0.119194,
-        "marketCap": 3865847,
-        "rank": 1685,
-        "change7d": -3.8239,
+        "priceUsd": 0.115919,
+        "marketCap": 3759621,
+        "rank": 1696,
+        "change7d": -8.8023,
         "homepage": "https://mysterium.network/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -128,7 +176,7 @@
           "length": 6811,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:37.715Z"
+          "checkedAt": "2026-11-30T19:05:03.725Z"
         }
       ],
       "feed": null
@@ -141,8 +189,8 @@
         "status": 200,
         "finalUrl": "https://teneo-protocol.ai/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:07.125Z",
-        "lastOkAt": "2026-11-29T16:29:07.125Z",
+        "checkedAt": "2026-11-30T19:04:44.078Z",
+        "lastOkAt": "2026-11-30T19:04:44.078Z",
         "failStreak": 0
       },
       "github": null,
@@ -157,7 +205,7 @@
         "change7d": null,
         "homepage": "https://teneo.pro",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T21:21:11.030Z"
+        "checkedAt": "2026-11-30T19:05:19.523Z"
       },
       "watch": [
         {
@@ -167,7 +215,7 @@
           "length": 4663,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:37.406Z"
+          "checkedAt": "2026-11-30T19:05:03.212Z"
         }
       ],
       "feed": null
@@ -180,8 +228,8 @@
         "status": 200,
         "finalUrl": "https://www.titannet.io/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:07.320Z",
-        "lastOkAt": "2026-11-29T16:29:07.320Z",
+        "checkedAt": "2026-11-30T19:04:44.282Z",
+        "lastOkAt": "2026-11-30T19:04:44.282Z",
         "failStreak": 0
       },
       "github": null,
@@ -194,7 +242,7 @@
           "length": 6226,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:37.424Z"
+          "checkedAt": "2026-11-30T19:05:04.398Z"
         }
       ],
       "feed": null
@@ -207,8 +255,8 @@
         "status": 200,
         "finalUrl": "https://infrastructure.finance/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:07.753Z",
-        "lastOkAt": "2026-11-29T16:29:07.753Z",
+        "checkedAt": "2026-11-30T19:04:44.492Z",
+        "lastOkAt": "2026-11-30T19:04:44.492Z",
         "failStreak": 0
       },
       "github": null,
@@ -221,7 +269,7 @@
           "length": 2670,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:37.696Z"
+          "checkedAt": "2026-11-30T19:05:03.372Z"
         }
       ],
       "feed": null
@@ -234,8 +282,8 @@
         "status": 403,
         "finalUrl": "https://bless.network/",
         "error": "HTTP 403",
-        "checkedAt": "2026-11-29T16:29:07.238Z",
-        "lastOkAt": "2026-11-29T16:29:07.238Z",
+        "checkedAt": "2026-11-30T19:04:44.257Z",
+        "lastOkAt": "2026-11-30T19:04:44.257Z",
         "failStreak": 0
       },
       "github": null,
@@ -244,13 +292,13 @@
         "symbol": "BLESS",
         "name": "Bless",
         "image": "https://coin-images.coingecko.com/coins/images/69339/large/Layer_1_%284%29.png?1758523043",
-        "priceUsd": 0.01402018,
-        "marketCap": 25818710,
-        "rank": 619,
-        "change7d": 15.9346,
+        "priceUsd": 0.01591162,
+        "marketCap": 29246937,
+        "rank": 564,
+        "change7d": 7.8989,
         "homepage": "https://bless.network/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -260,7 +308,7 @@
           "changedAt": null,
           "url": "https://docs.bless.network/run-a-node/faq.md",
           "ok": false,
-          "checkedAt": "2026-11-28T23:56:37.694Z"
+          "checkedAt": "2026-11-30T19:05:03.438Z"
         }
       ],
       "feed": null
@@ -273,8 +321,8 @@
         "status": 200,
         "finalUrl": "https://io.net/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:07.344Z",
-        "lastOkAt": "2026-11-29T16:29:07.344Z",
+        "checkedAt": "2026-11-30T19:04:44.392Z",
+        "lastOkAt": "2026-11-30T19:04:44.392Z",
         "failStreak": 0
       },
       "github": null,
@@ -283,13 +331,13 @@
         "symbol": "IO",
         "name": "io.net",
         "image": "https://coin-images.coingecko.com/coins/images/37754/large/io_blackbg.png?1715446363",
-        "priceUsd": 0.09382,
-        "marketCap": 40261980,
-        "rank": 457,
-        "change7d": -4.8197,
+        "priceUsd": 0.09283,
+        "marketCap": 39836190,
+        "rank": 458,
+        "change7d": -10.7877,
         "homepage": "https://io.net",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -299,7 +347,7 @@
           "length": 1832,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:37.904Z"
+          "checkedAt": "2026-11-30T19:05:03.519Z"
         },
         {
           "url": "https://io.net/docs/guides/workers/device-utilization-threshold.md",
@@ -308,7 +356,7 @@
           "length": 2449,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:38.049Z"
+          "checkedAt": "2026-11-30T19:05:03.945Z"
         }
       ],
       "feed": null
@@ -321,8 +369,8 @@
         "status": 200,
         "finalUrl": "https://nosana.com/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:07.798Z",
-        "lastOkAt": "2026-11-29T16:29:07.798Z",
+        "checkedAt": "2026-11-30T19:04:45.571Z",
+        "lastOkAt": "2026-11-30T19:04:45.571Z",
         "failStreak": 0
       },
       "github": {
@@ -330,7 +378,7 @@
         "pushedAt": "2026-10-27T12:08:36Z",
         "stars": 263,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:21.922Z",
+        "checkedAt": "2026-11-30T19:04:47.746Z",
         "error": null
       },
       "market": {
@@ -338,13 +386,13 @@
         "symbol": "NOS",
         "name": "Nosana",
         "image": "https://coin-images.coingecko.com/coins/images/22553/large/POfb_I4u_400x400.jpg?1696521873",
-        "priceUsd": 0.304611,
-        "marketCap": 30461044,
-        "rank": 545,
-        "change7d": -3.4931,
+        "priceUsd": 0.305926,
+        "marketCap": 30592350,
+        "rank": 550,
+        "change7d": -7.4077,
         "homepage": "https://nosana.io/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -354,7 +402,7 @@
           "length": 3492,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:38.287Z"
+          "checkedAt": "2026-11-30T19:05:04.250Z"
         }
       ],
       "feed": null
@@ -367,8 +415,8 @@
         "status": 200,
         "finalUrl": "https://clore.ai/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:07.448Z",
-        "lastOkAt": "2026-11-29T16:29:07.448Z",
+        "checkedAt": "2026-11-30T19:04:45.052Z",
+        "lastOkAt": "2026-11-30T19:04:45.052Z",
         "failStreak": 0
       },
       "github": null,
@@ -377,13 +425,13 @@
         "symbol": "CLORE",
         "name": "Clore.ai",
         "image": "https://coin-images.coingecko.com/coins/images/30959/large/CLORE_Logo_200x200_PNG.png?1696529798",
-        "priceUsd": 0.0012732,
-        "marketCap": 809393,
-        "rank": 2976,
-        "change7d": -7.3632,
+        "priceUsd": 0.00126993,
+        "marketCap": 807400,
+        "rank": 2966,
+        "change7d": -8.6569,
         "homepage": "https://clore.ai",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -393,7 +441,7 @@
           "length": 21280,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:37.957Z"
+          "checkedAt": "2026-11-30T19:05:03.936Z"
         }
       ],
       "feed": null
@@ -406,8 +454,8 @@
         "status": 200,
         "finalUrl": "https://rendernetwork.com/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:07.633Z",
-        "lastOkAt": "2026-11-29T16:29:07.633Z",
+        "checkedAt": "2026-11-30T19:04:44.820Z",
+        "lastOkAt": "2026-11-30T19:04:44.820Z",
         "failStreak": 0
       },
       "github": {
@@ -415,7 +463,7 @@
         "pushedAt": "2026-11-24T21:05:47Z",
         "stars": 50,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:23.028Z",
+        "checkedAt": "2026-11-30T19:04:48.919Z",
         "error": null
       },
       "market": {
@@ -423,13 +471,13 @@
         "symbol": "RENDER",
         "name": "Render",
         "image": "https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529",
-        "priceUsd": 1.31,
-        "marketCap": 731935941,
-        "rank": 78,
-        "change7d": 0.1758,
+        "priceUsd": 1.26,
+        "marketCap": 704251283,
+        "rank": 81,
+        "change7d": -5.1614,
         "homepage": "http://renderfoundation.com",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -439,7 +487,7 @@
           "length": 10502,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:41.104Z"
+          "checkedAt": "2026-11-30T19:05:04.128Z"
         }
       ],
       "feed": null
@@ -452,8 +500,8 @@
         "status": 200,
         "finalUrl": "https://aethir.com/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:07.902Z",
-        "lastOkAt": "2026-11-29T16:29:07.902Z",
+        "checkedAt": "2026-11-30T19:04:45.317Z",
+        "lastOkAt": "2026-11-30T19:04:45.317Z",
         "failStreak": 0
       },
       "github": {
@@ -461,7 +509,7 @@
         "pushedAt": "2025-01-14T09:21:23Z",
         "stars": 0,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:24.152Z",
+        "checkedAt": "2026-11-30T19:04:50.070Z",
         "error": null
       },
       "market": {
@@ -469,13 +517,13 @@
         "symbol": "ATH",
         "name": "Aethir",
         "image": "https://coin-images.coingecko.com/coins/images/36179/large/logogram_circle_dark_green_vb_green_%281%29.png?1718232706",
-        "priceUsd": 0.00352524,
-        "marketCap": 70961644,
-        "rank": 302,
-        "change7d": -1.0236,
+        "priceUsd": 0.00366596,
+        "marketCap": 73778774,
+        "rank": 301,
+        "change7d": -4.5777,
         "homepage": "https://www.aethir.com/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -485,7 +533,7 @@
           "length": 4713,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:38.602Z"
+          "checkedAt": "2026-11-30T19:05:04.503Z"
         }
       ],
       "feed": null
@@ -498,8 +546,8 @@
         "status": 200,
         "finalUrl": "https://www.thetatoken.org/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:07.567Z",
-        "lastOkAt": "2026-11-29T16:29:07.567Z",
+        "checkedAt": "2026-11-30T19:04:44.902Z",
+        "lastOkAt": "2026-11-30T19:04:44.902Z",
         "failStreak": 0
       },
       "github": {
@@ -507,7 +555,7 @@
         "pushedAt": "2026-11-02T13:21:45Z",
         "stars": 363,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:25.230Z",
+        "checkedAt": "2026-11-30T19:04:51.127Z",
         "error": null
       },
       "market": {
@@ -515,13 +563,13 @@
         "symbol": "TFUEL",
         "name": "Theta Fuel",
         "image": "https://coin-images.coingecko.com/coins/images/8029/large/1_0YusgngOrriVg4ZYx4wOFQ.png?1696508251",
-        "priceUsd": 0.00700285,
-        "marketCap": 52809094,
-        "rank": 369,
-        "change7d": 6.6203,
+        "priceUsd": 0.00659791,
+        "marketCap": 49788279,
+        "rank": 388,
+        "change7d": -0.5068,
         "homepage": "https://www.thetatoken.org/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -531,7 +579,7 @@
           "length": 1979,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:38.685Z"
+          "checkedAt": "2026-11-30T19:05:04.329Z"
         }
       ],
       "feed": null
@@ -544,8 +592,8 @@
         "status": 200,
         "finalUrl": "https://www.golem.network/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:07.785Z",
-        "lastOkAt": "2026-11-29T16:29:07.785Z",
+        "checkedAt": "2026-11-30T19:04:45.068Z",
+        "lastOkAt": "2026-11-30T19:04:45.068Z",
         "failStreak": 0
       },
       "github": {
@@ -553,7 +601,7 @@
         "pushedAt": "2026-11-11T18:03:52Z",
         "stars": 5,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:26.310Z",
+        "checkedAt": "2026-11-30T19:04:52.215Z",
         "error": null
       },
       "market": {
@@ -561,13 +609,13 @@
         "symbol": "GLM",
         "name": "Golem",
         "image": "https://coin-images.coingecko.com/coins/images/542/large/Golem_Submark_Positive_RGB.png?1696501761",
-        "priceUsd": 0.093171,
-        "marketCap": 93175507,
-        "rank": 247,
-        "change7d": 7.3271,
+        "priceUsd": 0.092318,
+        "marketCap": 92315376,
+        "rank": 248,
+        "change7d": 1.9744,
         "homepage": "https://golem.network/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -577,7 +625,7 @@
           "length": 13594,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:39.292Z"
+          "checkedAt": "2026-11-30T19:05:04.610Z"
         }
       ],
       "feed": null
@@ -590,16 +638,16 @@
         "status": 200,
         "finalUrl": "https://gridcoin.us/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:07.833Z",
-        "lastOkAt": "2026-11-29T16:29:07.833Z",
+        "checkedAt": "2026-11-30T19:04:45.261Z",
+        "lastOkAt": "2026-11-30T19:04:45.261Z",
         "failStreak": 0
       },
       "github": {
         "repo": "gridcoin-community/Gridcoin-Research",
-        "pushedAt": "2026-11-28T17:45:37Z",
+        "pushedAt": "2026-11-30T18:14:39Z",
         "stars": 613,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:27.438Z",
+        "checkedAt": "2026-11-30T19:04:53.348Z",
         "error": null
       },
       "market": {
@@ -607,13 +655,13 @@
         "symbol": "GRC",
         "name": "Gridcoin",
         "image": "https://coin-images.coingecko.com/coins/images/243/large/gridcoin.png?1696501596",
-        "priceUsd": 0.00519668,
-        "marketCap": 2630007,
-        "rank": 1947,
-        "change7d": -2.3406,
+        "priceUsd": 0.00488459,
+        "marketCap": 2472060,
+        "rank": 1992,
+        "change7d": -4.0392,
         "homepage": "http://www.gridcoin.us",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -623,7 +671,7 @@
           "length": 13547,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:38.872Z"
+          "checkedAt": "2026-11-30T19:05:04.605Z"
         }
       ],
       "feed": null
@@ -636,8 +684,8 @@
         "status": 200,
         "finalUrl": "https://www.gensyn.ai/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:08.648Z",
-        "lastOkAt": "2026-11-29T16:29:08.648Z",
+        "checkedAt": "2026-11-30T19:04:45.680Z",
+        "lastOkAt": "2026-11-30T19:04:45.680Z",
         "failStreak": 0
       },
       "github": {
@@ -645,7 +693,7 @@
         "pushedAt": "2026-11-16T23:43:11Z",
         "stars": 1675,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:28.522Z",
+        "checkedAt": "2026-11-30T19:04:54.410Z",
         "error": null
       },
       "market": {
@@ -653,23 +701,23 @@
         "symbol": "AI",
         "name": "Gensyn",
         "image": "https://coin-images.coingecko.com/coins/images/71027/large/gensyn-foundation-icon-transparent.png?1795885352",
-        "priceUsd": 0.01431702,
-        "marketCap": 18679420,
-        "rank": 769,
-        "change7d": 1.9165,
+        "priceUsd": 0.01532346,
+        "marketCap": 19989484,
+        "rank": 738,
+        "change7d": -4.8767,
         "homepage": "https://www.gensyn.ai/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
           "url": "https://docs.gensyn.ai/testnet/rl-swarm",
           "ok": true,
-          "hash": "468e9a01af98afeac2b2c446f69a066caf064619bedc9cf49a9e4a24890dbb68",
+          "hash": "8f5d756f90d4e28a70b787930dbd0196ba112439035e6881dd3694d682e1bace",
           "length": 3829,
           "monitorable": true,
-          "changedAt": "2026-11-28T21:17:15.483Z",
-          "checkedAt": "2026-11-28T23:56:39.004Z"
+          "changedAt": "2026-11-30T19:05:04.697Z",
+          "checkedAt": "2026-11-30T19:05:04.697Z"
         }
       ],
       "feed": null
@@ -682,16 +730,16 @@
         "status": 200,
         "finalUrl": "https://www.bittensor.com/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:08.137Z",
-        "lastOkAt": "2026-11-29T16:29:08.137Z",
+        "checkedAt": "2026-11-30T19:04:45.215Z",
+        "lastOkAt": "2026-11-30T19:04:45.215Z",
         "failStreak": 0
       },
       "github": {
         "repo": "opentensor/subtensor",
-        "pushedAt": "2026-11-28T23:44:45Z",
-        "stars": 409,
+        "pushedAt": "2026-11-30T16:54:25Z",
+        "stars": 410,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:29.813Z",
+        "checkedAt": "2026-11-30T19:04:55.783Z",
         "error": null
       },
       "market": {
@@ -699,13 +747,13 @@
         "symbol": "TAO",
         "name": "Bittensor",
         "image": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
-        "priceUsd": 181.69,
-        "marketCap": 2131773445,
-        "rank": 38,
-        "change7d": -2.3796,
+        "priceUsd": 179.04,
+        "marketCap": 2101165846,
+        "rank": 39,
+        "change7d": -7.7245,
         "homepage": "https://bittensor.com/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -715,7 +763,7 @@
           "length": 8680,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:39.277Z"
+          "checkedAt": "2026-11-30T19:05:04.612Z"
         }
       ],
       "feed": null
@@ -728,8 +776,8 @@
         "status": 200,
         "finalUrl": "https://storj.dev/node",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:07.934Z",
-        "lastOkAt": "2026-11-29T16:29:07.934Z",
+        "checkedAt": "2026-11-30T19:04:45.273Z",
+        "lastOkAt": "2026-11-30T19:04:45.273Z",
         "failStreak": 0
       },
       "github": {
@@ -737,7 +785,7 @@
         "pushedAt": "2026-11-27T15:05:13Z",
         "stars": 3286,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:30.719Z",
+        "checkedAt": "2026-11-30T19:04:56.740Z",
         "error": null
       },
       "market": {
@@ -745,13 +793,13 @@
         "symbol": "STORJ",
         "name": "Storj",
         "image": "https://coin-images.coingecko.com/coins/images/949/large/storj.png?1696502065",
-        "priceUsd": 0.0122387,
-        "marketCap": 5201621,
-        "rank": 1488,
-        "change7d": -7.3798,
+        "priceUsd": 0.01164702,
+        "marketCap": 4949949,
+        "rank": 1521,
+        "change7d": -13.6628,
         "homepage": "https://storj.io",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -761,7 +809,7 @@
           "length": 7321,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:39.542Z"
+          "checkedAt": "2026-11-30T19:05:04.656Z"
         },
         {
           "url": "https://storj.dev/node/get-started/prerequisites",
@@ -770,7 +818,7 @@
           "length": 6139,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:39.588Z"
+          "checkedAt": "2026-11-30T19:05:05.018Z"
         }
       ],
       "feed": null
@@ -783,8 +831,8 @@
         "status": 200,
         "finalUrl": "https://sia.tech/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:08.215Z",
-        "lastOkAt": "2026-11-29T16:29:08.215Z",
+        "checkedAt": "2026-11-30T19:04:45.783Z",
+        "lastOkAt": "2026-11-30T19:04:45.783Z",
         "failStreak": 0
       },
       "github": {
@@ -792,7 +840,7 @@
         "pushedAt": "2026-11-25T10:54:19Z",
         "stars": 78,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:31.818Z",
+        "checkedAt": "2026-11-30T19:04:58.019Z",
         "error": null
       },
       "market": {
@@ -800,13 +848,13 @@
         "symbol": "SC",
         "name": "Siacoin",
         "image": "https://coin-images.coingecko.com/coins/images/289/large/shard_transparent_200.png?1752867579",
-        "priceUsd": 0.00059132,
-        "marketCap": 29418750,
-        "rank": 561,
-        "change7d": -3.4206,
+        "priceUsd": 0.00057686,
+        "marketCap": 28743979,
+        "rank": 569,
+        "change7d": -2.1184,
         "homepage": "https://sia.tech/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -816,7 +864,7 @@
           "length": 16918,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:39.501Z"
+          "checkedAt": "2026-11-30T19:05:04.853Z"
         }
       ],
       "feed": {
@@ -824,7 +872,7 @@
         "latestTitle": "What&#x27;s new in Sia Storage 1.15 for iPhone and Android",
         "latestDate": "2026-11-04T11:00:00.000Z",
         "latestLink": "https://sia.tech/blog/whats-new-in-sia-storage-1-15",
-        "checkedAt": "2026-11-29T16:29:08.772Z"
+        "checkedAt": "2026-11-30T19:05:05.698Z"
       }
     },
     "swarm": {
@@ -835,16 +883,16 @@
         "status": 200,
         "finalUrl": "https://www.ethswarm.org/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:08.192Z",
-        "lastOkAt": "2026-11-29T16:29:08.192Z",
+        "checkedAt": "2026-11-30T19:04:45.352Z",
+        "lastOkAt": "2026-11-30T19:04:45.352Z",
         "failStreak": 0
       },
       "github": {
         "repo": "ethersphere/bee",
-        "pushedAt": "2026-11-28T21:43:34Z",
+        "pushedAt": "2026-11-30T18:19:07Z",
         "stars": 1485,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:32.959Z",
+        "checkedAt": "2026-11-30T19:04:58.787Z",
         "error": null
       },
       "market": {
@@ -852,13 +900,13 @@
         "symbol": "BZZ",
         "name": "Swarm",
         "image": "https://coin-images.coingecko.com/coins/images/16509/large/Circle_Orange_onWhite.png?1696516071",
-        "priceUsd": 0.07896,
-        "marketCap": 4986256,
-        "rank": 1524,
-        "change7d": -10.1348,
+        "priceUsd": 0.083562,
+        "marketCap": 5276875,
+        "rank": 1473,
+        "change7d": -7.3743,
         "homepage": "https://ethswarm.org/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -868,7 +916,7 @@
           "length": 34017,
           "monitorable": true,
           "changedAt": "2026-11-28T21:17:16.534Z",
-          "checkedAt": "2026-11-28T23:56:40.548Z"
+          "checkedAt": "2026-11-30T19:05:04.898Z"
         }
       ],
       "feed": null
@@ -881,16 +929,16 @@
         "status": 200,
         "finalUrl": "https://filecoin.io/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:08.263Z",
-        "lastOkAt": "2026-11-29T16:29:08.263Z",
+        "checkedAt": "2026-11-30T19:04:45.585Z",
+        "lastOkAt": "2026-11-30T19:04:45.585Z",
         "failStreak": 0
       },
       "github": {
         "repo": "filecoin-project/curio",
-        "pushedAt": "2026-11-27T06:17:51Z",
+        "pushedAt": "2026-11-30T17:09:42Z",
         "stars": 50,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:34.110Z",
+        "checkedAt": "2026-11-30T19:04:59.962Z",
         "error": null
       },
       "market": {
@@ -898,13 +946,13 @@
         "symbol": "FIL",
         "name": "Filecoin",
         "image": "https://coin-images.coingecko.com/coins/images/12817/large/filecoin.png?1696512609",
-        "priceUsd": 0.507662,
-        "marketCap": 433750309,
-        "rank": 103,
-        "change7d": -0.9125,
+        "priceUsd": 0.512009,
+        "marketCap": 437340588,
+        "rank": 102,
+        "change7d": -9.5154,
         "homepage": "https://filecoin.io/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -914,7 +962,7 @@
           "length": 70630,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:42.747Z"
+          "checkedAt": "2026-11-30T19:05:04.970Z"
         }
       ],
       "feed": null
@@ -927,8 +975,8 @@
         "status": 200,
         "finalUrl": "https://akash.network/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:08.291Z",
-        "lastOkAt": "2026-11-29T16:29:08.291Z",
+        "checkedAt": "2026-11-30T19:04:45.856Z",
+        "lastOkAt": "2026-11-30T19:04:45.856Z",
         "failStreak": 0
       },
       "github": {
@@ -936,7 +984,7 @@
         "pushedAt": "2026-11-02T18:12:21Z",
         "stars": 184,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:35.501Z",
+        "checkedAt": "2026-11-30T19:05:01.031Z",
         "error": null
       },
       "market": {
@@ -944,13 +992,13 @@
         "symbol": "AKT",
         "name": "Akash Network",
         "image": "https://coin-images.coingecko.com/coins/images/12785/large/akash-logo.png?1696512580",
-        "priceUsd": 0.469595,
-        "marketCap": 141024503,
-        "rank": 187,
-        "change7d": -7.4883,
+        "priceUsd": 0.478952,
+        "marketCap": 143866028,
+        "rank": 184,
+        "change7d": -5.908,
         "homepage": "https://akash.network",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -960,7 +1008,7 @@
           "length": 7054,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:40.106Z"
+          "checkedAt": "2026-11-30T19:05:05.177Z"
         }
       ],
       "feed": {
@@ -968,7 +1016,7 @@
         "latestTitle": "Introducing Akash Compute Forwards: A Forward Market for the GPU-Hour",
         "latestDate": "2026-11-17T00:00:00.000Z",
         "latestLink": "https://akash.network/blog/undefined/",
-        "checkedAt": "2026-11-29T16:29:08.785Z"
+        "checkedAt": "2026-11-30T19:05:05.622Z"
       }
     },
     "livepeer": {
@@ -979,8 +1027,8 @@
         "status": 200,
         "finalUrl": "https://livepeer.org/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:08.345Z",
-        "lastOkAt": "2026-11-29T16:29:08.345Z",
+        "checkedAt": "2026-11-30T19:04:45.719Z",
+        "lastOkAt": "2026-11-30T19:04:45.719Z",
         "failStreak": 0
       },
       "github": {
@@ -988,7 +1036,7 @@
         "pushedAt": "2026-11-24T09:53:44Z",
         "stars": 588,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:36.245Z",
+        "checkedAt": "2026-11-30T19:05:02.090Z",
         "error": null
       },
       "market": {
@@ -996,13 +1044,13 @@
         "symbol": "LPT",
         "name": "Livepeer",
         "image": "https://coin-images.coingecko.com/coins/images/7137/large/badge-logo-circuit-green.png?1719357686",
-        "priceUsd": 1.044,
-        "marketCap": 51871379,
-        "rank": 371,
-        "change7d": 3.8511,
+        "priceUsd": 1.06,
+        "marketCap": 52671762,
+        "rank": 372,
+        "change7d": 1.434,
         "homepage": "https://livepeer.org/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -1012,7 +1060,7 @@
           "length": 3940,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:43.389Z"
+          "checkedAt": "2026-11-30T19:05:05.088Z"
         }
       ],
       "feed": null
@@ -1025,8 +1073,8 @@
         "status": 200,
         "finalUrl": "https://www.anyone.io/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:08.416Z",
-        "lastOkAt": "2026-11-29T16:29:08.416Z",
+        "checkedAt": "2026-11-30T19:04:45.779Z",
+        "lastOkAt": "2026-11-30T19:04:45.779Z",
         "failStreak": 0
       },
       "github": null,
@@ -1035,13 +1083,13 @@
         "symbol": "ANYONE",
         "name": "ANyONe Protocol",
         "image": "https://coin-images.coingecko.com/coins/images/29690/large/AirTor.png?1696528623",
-        "priceUsd": 0.132945,
-        "marketCap": 12810635,
-        "rank": 952,
-        "change7d": 9.1812,
+        "priceUsd": 0.128605,
+        "marketCap": 12390974,
+        "rank": 967,
+        "change7d": -14.2636,
         "homepage": "https://anyone.io/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:43.994Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -1051,7 +1099,7 @@
           "length": 10382,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:40.782Z"
+          "checkedAt": "2026-11-30T19:05:05.284Z"
         }
       ],
       "feed": null
@@ -1064,16 +1112,16 @@
         "status": 200,
         "finalUrl": "https://www.getmonero.org/",
         "error": null,
-        "checkedAt": "2026-11-29T16:29:08.664Z",
-        "lastOkAt": "2026-11-29T16:29:08.664Z",
+        "checkedAt": "2026-11-30T19:04:46.394Z",
+        "lastOkAt": "2026-11-30T19:04:46.394Z",
         "failStreak": 0
       },
       "github": {
         "repo": "xmrig/xmrig",
         "pushedAt": "2026-11-28T14:47:57Z",
-        "stars": 10239,
+        "stars": 10238,
         "archived": false,
-        "checkedAt": "2026-11-28T23:56:37.307Z",
+        "checkedAt": "2026-11-30T19:05:03.166Z",
         "error": null
       },
       "market": {
@@ -1081,13 +1129,13 @@
         "symbol": "XMR",
         "name": "Monero",
         "image": "https://coin-images.coingecko.com/coins/images/69/large/monero_logo.png?1696501460",
-        "priceUsd": 432.58,
-        "marketCap": 8147836061,
+        "priceUsd": 384.39,
+        "marketCap": 7238190517,
         "rank": 14,
-        "change7d": -11.6085,
+        "change7d": -24.1022,
         "homepage": "https://www.getmonero.org/",
         "homepageMatch": true,
-        "checkedAt": "2026-11-28T23:56:50.278Z"
+        "checkedAt": "2026-11-30T19:05:07.282Z"
       },
       "watch": [
         {
@@ -1097,7 +1145,7 @@
           "length": 5117,
           "monitorable": true,
           "changedAt": null,
-          "checkedAt": "2026-11-28T23:56:40.964Z"
+          "checkedAt": "2026-11-30T19:05:05.475Z"
         }
       ],
       "feed": {
@@ -1105,7 +1153,7 @@
         "latestTitle": "Monero 0.18.5.4 'Fluorine Fermi' released",
         "latestDate": "2026-10-16T00:00:00.000Z",
         "latestLink": "https://www.getmonero.org/2026/10/16/monero-0.18.5.4-released.html",
-        "checkedAt": "2026-11-29T16:29:08.827Z"
+        "checkedAt": "2026-11-30T19:05:05.912Z"
       }
     }
   }

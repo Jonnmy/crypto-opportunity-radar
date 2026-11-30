@@ -1,6 +1,99 @@
 {
   "runs": [
     {
+      "startedAt": "2026-11-30T19:04:43.950Z",
+      "finishedAt": "2026-11-30T19:06:17.556Z",
+      "trigger": "schedule",
+      "ok": false,
+      "newCandidates": 1,
+      "newEvents": 1,
+      "sources": [
+        {
+          "id": "sites",
+          "name": "Sitios oficiales",
+          "ok": true,
+          "items": 24,
+          "ms": 2438,
+          "error": null
+        },
+        {
+          "id": "github-repos",
+          "name": "Repositorios de GitHub",
+          "ok": true,
+          "items": 16,
+          "ms": 16771,
+          "error": null
+        },
+        {
+          "id": "watch",
+          "name": "Páginas de requisitos vigiladas",
+          "ok": true,
+          "items": 25,
+          "ms": 2309,
+          "error": null
+        },
+        {
+          "id": "official-feeds",
+          "name": "Blogs oficiales (RSS/Atom)",
+          "ok": true,
+          "items": 4,
+          "ms": 436,
+          "error": null
+        },
+        {
+          "id": "coingecko-tracked",
+          "name": "Precios y tokens (CoinGecko)",
+          "ok": true,
+          "items": 21,
+          "ms": 1370,
+          "error": null
+        },
+        {
+          "id": "coingecko-token-search",
+          "name": "Búsqueda de tokens nuevos (CoinGecko)",
+          "ok": false,
+          "items": 0,
+          "ms": 45815,
+          "error": "Respuesta no es JSON"
+        },
+        {
+          "id": "coingecko-categories",
+          "name": "Categorías DePIN (CoinGecko)",
+          "ok": true,
+          "items": 209,
+          "ms": 13274,
+          "error": null
+        },
+        {
+          "id": "defillama",
+          "name": "Protocolos DePIN y cómputo (DefiLlama)",
+          "ok": true,
+          "items": 6,
+          "ms": 437,
+          "error": null
+        },
+        {
+          "id": "github-search",
+          "name": "Búsqueda de repositorios (GitHub)",
+          "ok": true,
+          "items": 0,
+          "ms": 9127,
+          "error": null
+        },
+        {
+          "id": "news",
+          "name": "Titulares de prensa cripto (RSS)",
+          "ok": true,
+          "items": 19,
+          "ms": 1621,
+          "error": null
+        }
+      ],
+      "errors": [
+        "Búsqueda de tokens nuevos (CoinGecko): Respuesta no es JSON"
+      ]
+    },
+    {
       "startedAt": "2026-11-29T16:29:06.840Z",
       "finishedAt": "2026-11-29T16:29:19.774Z",
       "trigger": "schedule-light",

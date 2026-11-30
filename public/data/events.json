@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "id": "a54a7de826eec0a7",
+      "date": "2026-11-29T23:08:32.000Z",
+      "projectId": "filecoin",
+      "type": "press",
+      "title": "Filecoin (Storage Provider) en Google News · DePIN crypto",
+      "detail": "Filecoin Drops 3.12% Amid Broad Altcoin Risk-Off Session - CoinMarketCap",
+      "source": {
+        "name": "Google News · DePIN crypto",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBY01sNTkxT1d4QVBfM1dvd09YWGtabko1ZGowTndJWW1sbE9HUXJCQWp6NUE4aXFqY1A2MVd3RjcwOTZlUUhoR2xBVmk0LWVSVGFVTmd6em04bDFpMkJsc1VQT2hEbWJISkd4Q0Q0bVE?oc=5"
+      },
+      "verified": false,
+      "origin": "press"
+    },
+    {
       "id": "eba6fef919e8e7b0",
       "date": "2026-11-28T21:17:16.537Z",
       "projectId": "swarm",
