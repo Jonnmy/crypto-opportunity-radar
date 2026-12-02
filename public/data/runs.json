@@ -1,6 +1,49 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-02T04:57:38.704Z",
+      "finishedAt": "2026-12-02T04:57:51.325Z",
+      "trigger": "schedule-light",
+      "ok": true,
+      "newCandidates": 1,
+      "newEvents": 0,
+      "sources": [
+        {
+          "id": "sites",
+          "name": "Sitios oficiales",
+          "ok": true,
+          "items": 24,
+          "ms": 1688,
+          "error": null
+        },
+        {
+          "id": "official-feeds",
+          "name": "Blogs oficiales (RSS/Atom)",
+          "ok": true,
+          "items": 4,
+          "ms": 266,
+          "error": null
+        },
+        {
+          "id": "github-search",
+          "name": "Búsqueda de repositorios (GitHub)",
+          "ok": true,
+          "items": 0,
+          "ms": 9061,
+          "error": null
+        },
+        {
+          "id": "news",
+          "name": "Titulares de prensa cripto (RSS)",
+          "ok": true,
+          "items": 14,
+          "ms": 1601,
+          "error": null
+        }
+      ],
+      "errors": []
+    },
+    {
       "startedAt": "2026-11-30T19:04:43.950Z",
       "finishedAt": "2026-11-30T19:06:17.556Z",
       "trigger": "schedule",
