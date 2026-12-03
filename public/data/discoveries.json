@@ -1,8 +1,44 @@
 {
-  "generatedAt": "2026-12-02T04:57:51.325Z",
+  "generatedAt": "2026-12-03T09:24:36.578Z",
   "baselineAt": "2026-11-26T00:53:47.355Z",
-  "lastRunAt": "2026-12-02T04:57:40.663Z",
+  "lastRunAt": "2026-12-03T09:24:25.749Z",
   "candidates": [
+    {
+      "key": "news:b3a8a914bca943",
+      "name": "AI Agent Wallets and DePIN Robotics: How Autonomous Machines Pay - CoinGabbar",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZFkzU3ZxUkJuU2ZhV2F5Z0V3R09xM2JqRlZpM3VOQmd0c2ZacjJnWmZ2UTdQV3ZxTnJjS3pGSWpXSldXQWJzY1RJWXBiemlCckJ3VHRYSXEwa3RtbWUweTlqVFBub1FubklpRVFITlNTeXJIWEtlSVVmYmJkZ0Q2RHJyVQ?oc=5",
+      "baseline": false,
+      "evidence": "AI Agent Wallets and DePIN Robotics: How Autonomous Machines Pay CoinGabbar",
+      "guessCategory": "ai-data",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-03"
+      },
+      "firstSeen": "2026-12-03T09:24:25.749Z",
+      "lastSeen": "2026-12-03T09:24:25.749Z"
+    },
+    {
+      "key": "news:7ff47ae38d4a8f",
+      "name": "Flop Labs Pushes Back Testnet Launch Amid Final Preparations - TradingView",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdi1DZ0wtdVBpeV9jZ1RxMWFaeGx6Ul84OURyZFFnd2Q3b1B6ZWZiUnJZRDROQlJSX3A1N2F3QkRFeWdYQVBISTdFQ3BEYnJvcW5YakRjbXNLQTFnd2FkR1djS01hWEtVWlRRazZ5N09RUWJxN3FKZEFLTThqNkVTNVZfTUNCOV9XTWNIZ0YyS3c5cVREZWFFTEktRHRsb0psOVphcGdfcDJtSGRJa0tRVFgyVzlKempHQmc?oc=5",
+      "baseline": false,
+      "evidence": "Flop Labs Pushes Back Testnet Launch Amid Final Preparations TradingView",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-24"
+      },
+      "firstSeen": "2026-12-03T09:24:25.749Z",
+      "lastSeen": "2026-12-03T09:24:25.749Z"
+    },
     {
       "key": "news:8d62014baf8511",
       "name": "Crypto ecomap: Bridge leads with 11.4% weekly gain as DePIN falls 2.2% - www.tokenpost.com",
@@ -19,7 +55,7 @@
         "published": "2026-12-01"
       },
       "firstSeen": "2026-12-02T04:57:40.663Z",
-      "lastSeen": "2026-12-02T04:57:40.663Z"
+      "lastSeen": "2026-12-03T09:24:25.749Z"
     },
     {
       "key": "news:01d362b156e877",
@@ -37,7 +73,7 @@
         "published": "2026-11-30"
       },
       "firstSeen": "2026-11-30T19:05:53.097Z",
-      "lastSeen": "2026-12-02T04:57:40.663Z"
+      "lastSeen": "2026-12-03T09:24:25.749Z"
     },
     {
       "key": "news:0ddc9cac24a67c",
@@ -55,7 +91,7 @@
         "published": "2026-11-29"
       },
       "firstSeen": "2026-11-29T16:29:08.828Z",
-      "lastSeen": "2026-12-02T04:57:40.663Z"
+      "lastSeen": "2026-12-03T09:24:25.749Z"
     },
     {
       "key": "dl:alaya-ai",
@@ -224,7 +260,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-02T04:57:40.663Z"
+      "lastSeen": "2026-12-03T09:24:25.749Z"
     },
     {
       "key": "news:57d59d10e73a4e",
@@ -242,7 +278,7 @@
         "published": "2026-11-27"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-11-28T21:21:30.130Z"
+      "lastSeen": "2026-12-03T09:24:25.749Z"
     },
     {
       "key": "news:5c02ef5220fd90",
@@ -260,7 +296,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-02T04:57:40.663Z"
+      "lastSeen": "2026-12-03T09:24:25.749Z"
     },
     {
       "key": "news:d3982fdf0786f6",
@@ -278,7 +314,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-02T04:57:40.663Z"
+      "lastSeen": "2026-12-03T09:24:25.749Z"
     },
     {
       "key": "news:75ae3ef7e03220",
@@ -296,7 +332,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-02T04:57:40.663Z"
+      "lastSeen": "2026-12-03T09:24:25.749Z"
     },
     {
       "key": "news:2f6d02fff30702",
@@ -332,7 +368,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-02T04:57:40.663Z"
+      "lastSeen": "2026-12-03T09:24:25.749Z"
     },
     {
       "key": "news:010a7274aef783",
@@ -350,7 +386,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-02T04:57:40.663Z"
+      "lastSeen": "2026-12-03T09:24:25.749Z"
     },
     {
       "key": "news:ae958180e71284",
@@ -368,7 +404,7 @@
         "published": "2026-11-27"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-02T04:57:40.663Z"
+      "lastSeen": "2026-12-03T09:24:25.749Z"
     },
     {
       "key": "news:908e1d7110cf28",
@@ -440,7 +476,7 @@
         "published": "2026-11-25"
       },
       "firstSeen": "2026-11-26T00:56:29.815Z",
-      "lastSeen": "2026-12-02T04:57:40.663Z"
+      "lastSeen": "2026-12-03T09:24:25.749Z"
     },
     {
       "key": "news:ad762549daa77b",
@@ -602,7 +638,7 @@
         "published": "2026-11-22"
       },
       "firstSeen": "2026-11-26T00:56:29.815Z",
-      "lastSeen": "2026-12-02T04:57:40.663Z"
+      "lastSeen": "2026-12-03T09:24:25.749Z"
     },
     {
       "key": "cg:375ai",
