@@ -1,6 +1,55 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-04T16:22:56.321Z",
+      "finishedAt": "2026-12-04T16:24:26.746Z",
+      "trigger": "schedule-light",
+      "ok": true,
+      "newCandidates": 0,
+      "newEvents": 0,
+      "sources": [
+        {
+          "id": "sites",
+          "name": "Sitios oficiales",
+          "ok": true,
+          "items": 24,
+          "ms": 1916,
+          "error": null
+        },
+        {
+          "id": "official-feeds",
+          "name": "Blogs oficiales (RSS/Atom)",
+          "ok": true,
+          "items": 4,
+          "ms": 367,
+          "error": null
+        },
+        {
+          "id": "github-search",
+          "name": "Búsqueda de repositorios (GitHub)",
+          "ok": true,
+          "items": 0,
+          "ms": 9047,
+          "error": null
+        },
+        {
+          "id": "news",
+          "name": "Titulares de prensa cripto (RSS)",
+          "ok": true,
+          "items": 0,
+          "ms": 79088,
+          "error": null
+        }
+      ],
+      "errors": [
+        "Feed CoinDesk: HTTP 429",
+        "Feed Google News · DePIN crypto: HTTP 503",
+        "Feed Google News · testnet incentivada: HTTP 503",
+        "Feed Google News · nodos con recompensas: HTTP 503",
+        "Feed Google News · GPU/ancho de banda descentralizado: HTTP 503"
+      ]
+    },
+    {
       "startedAt": "2026-12-03T09:24:23.998Z",
       "finishedAt": "2026-12-03T09:24:36.578Z",
       "trigger": "schedule-light",
