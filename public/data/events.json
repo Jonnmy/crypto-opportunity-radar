@@ -1,6 +1,120 @@
 {
   "events": [
     {
+      "id": "fa346bd5a175f1f9",
+      "date": "2026-12-07T19:10:47.073Z",
+      "projectId": "filecoin",
+      "type": "requirements-change",
+      "title": "Filecoin (Storage Provider): cambio en requisitos",
+      "detail": "Cambió el contenido de una página oficial vigilada (requisitos o condiciones). Revísala y actualiza la ficha si corresponde.",
+      "source": {
+        "name": "Página oficial",
+        "url": "https://docs.filecoin.io/provide-storage/agent-quickstart.md"
+      },
+      "verified": true,
+      "origin": "auto",
+      "change": {
+        "field": "Contenido de la página (no se guarda el texto)",
+        "before": "70630 caracteres · huella 4a48b3da",
+        "after": "72063 caracteres · huella 778ecffa"
+      }
+    },
+    {
+      "id": "46cdbf8b6865ad3c",
+      "date": "2026-12-07T19:10:46.697Z",
+      "projectId": "bittensor",
+      "type": "requirements-change",
+      "title": "Bittensor (minería en subredes): cambio en requisitos",
+      "detail": "Cambió el contenido de una página oficial vigilada (requisitos o condiciones). Revísala y actualiza la ficha si corresponde.",
+      "source": {
+        "name": "Página oficial",
+        "url": "https://bittensor.com/docs/guides/mining"
+      },
+      "verified": true,
+      "origin": "auto",
+      "change": {
+        "field": "Contenido de la página (no se guarda el texto)",
+        "before": "8680 caracteres · huella 4ad26eaa",
+        "after": "8750 caracteres · huella 1567fe8a"
+      }
+    },
+    {
+      "id": "60764155fbec548a",
+      "date": "2026-12-07T19:10:46.577Z",
+      "projectId": "gensyn",
+      "type": "requirements-change",
+      "title": "Gensyn (RL Swarm): cambio en requisitos",
+      "detail": "Cambió el contenido de una página oficial vigilada (requisitos o condiciones). Revísala y actualiza la ficha si corresponde.",
+      "source": {
+        "name": "Página oficial",
+        "url": "https://docs.gensyn.ai/testnet/rl-swarm"
+      },
+      "verified": true,
+      "origin": "auto",
+      "change": {
+        "field": "Contenido de la página (no se guarda el texto)",
+        "before": "3829 caracteres · huella 8f5d756f",
+        "after": "3829 caracteres · huella 1429358c"
+      }
+    },
+    {
+      "id": "8a64cb8bbb857f8e",
+      "date": "2026-12-07T19:10:45.124Z",
+      "projectId": "titan",
+      "type": "requirements-change",
+      "title": "Titan Network: cambio en requisitos",
+      "detail": "Cambió el contenido de una página oficial vigilada (requisitos o condiciones). Revísala y actualiza la ficha si corresponde.",
+      "source": {
+        "name": "Página oficial",
+        "url": "https://www.titannet.io/earn/application"
+      },
+      "verified": true,
+      "origin": "auto",
+      "change": {
+        "field": "Contenido de la página (no se guarda el texto)",
+        "before": "6226 caracteres · huella e011eb94",
+        "after": "6401 caracteres · huella e7f05c74"
+      }
+    },
+    {
+      "id": "796cc670206d86e7",
+      "date": "2026-12-07T19:10:45.121Z",
+      "projectId": "teneo",
+      "type": "requirements-change",
+      "title": "Teneo Protocol: cambio en requisitos",
+      "detail": "Cambió el contenido de una página oficial vigilada (requisitos o condiciones). Revísala y actualiza la ficha si corresponde.",
+      "source": {
+        "name": "Página oficial",
+        "url": "https://teneo-protocol.ai/beacon"
+      },
+      "verified": true,
+      "origin": "auto",
+      "change": {
+        "field": "Contenido de la página (no se guarda el texto)",
+        "before": "4663 caracteres · huella ebbe509b",
+        "after": "4457 caracteres · huella 089541af"
+      }
+    },
+    {
+      "id": "f561d3a424e44fc7",
+      "date": "2026-12-07T19:10:43.991Z",
+      "projectId": "livepeer",
+      "type": "stale",
+      "title": "Livepeer (Orchestrator): proyecto sin actualizaciones",
+      "detail": "El repositorio livepeer/go-livepeer está archivado.",
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/livepeer/go-livepeer"
+      },
+      "verified": true,
+      "origin": "auto",
+      "change": {
+        "field": "Repositorio",
+        "before": "Activo",
+        "after": "Archivado"
+      }
+    },
+    {
       "id": "a54a7de826eec0a7",
       "date": "2026-11-29T23:08:32.000Z",
       "projectId": "filecoin",
