@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T19:11:42.608Z",
+  "generatedAt": "2026-12-08T19:44:44.125Z",
   "run": {
-    "startedAt": "2026-12-07T19:10:26.040Z",
-    "finishedAt": "2026-12-07T19:11:42.608Z",
+    "startedAt": "2026-12-08T19:44:25.879Z",
+    "finishedAt": "2026-12-08T19:44:44.125Z",
     "ok": true,
     "sources": [
       {
@@ -11,23 +11,7 @@
         "name": "Sitios oficiales",
         "ok": true,
         "items": 24,
-        "ms": 2196,
-        "error": null
-      },
-      {
-        "id": "github-repos",
-        "name": "Repositorios de GitHub",
-        "ok": true,
-        "items": 16,
-        "ms": 16811,
-        "error": null
-      },
-      {
-        "id": "watch",
-        "name": "Páginas de requisitos vigiladas",
-        "ok": true,
-        "items": 25,
-        "ms": 2291,
+        "ms": 2024,
         "error": null
       },
       {
@@ -35,39 +19,7 @@
         "name": "Blogs oficiales (RSS/Atom)",
         "ok": true,
         "items": 4,
-        "ms": 255,
-        "error": null
-      },
-      {
-        "id": "coingecko-tracked",
-        "name": "Precios y tokens (CoinGecko)",
-        "ok": true,
-        "items": 21,
-        "ms": 436,
-        "error": null
-      },
-      {
-        "id": "coingecko-token-search",
-        "name": "Búsqueda de tokens nuevos (CoinGecko)",
-        "ok": true,
-        "items": 1,
-        "ms": 32287,
-        "error": null
-      },
-      {
-        "id": "coingecko-categories",
-        "name": "Categorías DePIN (CoinGecko)",
-        "ok": true,
-        "items": 208,
-        "ms": 6829,
-        "error": null
-      },
-      {
-        "id": "defillama",
-        "name": "Protocolos DePIN y cómputo (DefiLlama)",
-        "ok": true,
-        "items": 6,
-        "ms": 469,
+        "ms": 340,
         "error": null
       },
       {
@@ -75,19 +27,19 @@
         "name": "Búsqueda de repositorios (GitHub)",
         "ok": true,
         "items": 0,
-        "ms": 9030,
+        "ms": 9056,
         "error": null
       },
       {
         "id": "news",
         "name": "Titulares de prensa cripto (RSS)",
         "ok": true,
-        "items": 10,
-        "ms": 5957,
+        "items": 12,
+        "ms": 6820,
         "error": null
       }
     ],
-    "trigger": "schedule"
+    "trigger": "schedule-light"
   },
   "projects": {
     "grass": {
@@ -98,8 +50,8 @@
         "status": 200,
         "finalUrl": "https://www.grass.io/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:26.423Z",
-        "lastOkAt": "2026-12-07T19:10:26.423Z",
+        "checkedAt": "2026-12-08T19:44:26.104Z",
+        "lastOkAt": "2026-12-08T19:44:26.104Z",
         "failStreak": 0
       },
       "github": null,
@@ -132,7 +84,7 @@
         "latestTitle": "Where Does AI Training Data Come From?",
         "latestDate": "2026-10-14T00:00:00.000Z",
         "latestLink": "https://www.grass.io/learn/where-does-ai-training-data-come-from/",
-        "checkedAt": "2026-12-07T19:10:47.598Z"
+        "checkedAt": "2026-12-08T19:44:28.249Z"
       }
     },
     "mysterium": {
@@ -143,8 +95,8 @@
         "status": 200,
         "finalUrl": "https://www.mystnodes.com/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:26.419Z",
-        "lastOkAt": "2026-12-07T19:10:26.419Z",
+        "checkedAt": "2026-12-08T19:44:26.186Z",
+        "lastOkAt": "2026-12-08T19:44:26.186Z",
         "failStreak": 0
       },
       "github": {
@@ -189,8 +141,8 @@
         "status": 200,
         "finalUrl": "https://teneo-protocol.ai/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:26.270Z",
-        "lastOkAt": "2026-12-07T19:10:26.270Z",
+        "checkedAt": "2026-12-08T19:44:26.048Z",
+        "lastOkAt": "2026-12-08T19:44:26.048Z",
         "failStreak": 0
       },
       "github": null,
@@ -228,8 +180,8 @@
         "status": 200,
         "finalUrl": "https://www.titannet.io/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:26.412Z",
-        "lastOkAt": "2026-12-07T19:10:26.412Z",
+        "checkedAt": "2026-12-08T19:44:26.138Z",
+        "lastOkAt": "2026-12-08T19:44:26.138Z",
         "failStreak": 0
       },
       "github": null,
@@ -255,8 +207,8 @@
         "status": 200,
         "finalUrl": "https://infrastructure.finance/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:26.898Z",
-        "lastOkAt": "2026-12-07T19:10:26.898Z",
+        "checkedAt": "2026-12-08T19:44:26.824Z",
+        "lastOkAt": "2026-12-08T19:44:26.824Z",
         "failStreak": 0
       },
       "github": null,
@@ -282,8 +234,8 @@
         "status": 403,
         "finalUrl": "https://bless.network/",
         "error": "HTTP 403",
-        "checkedAt": "2026-12-07T19:10:26.492Z",
-        "lastOkAt": "2026-12-07T19:10:26.492Z",
+        "checkedAt": "2026-12-08T19:44:26.183Z",
+        "lastOkAt": "2026-12-08T19:44:26.183Z",
         "failStreak": 0
       },
       "github": null,
@@ -321,8 +273,8 @@
         "status": 200,
         "finalUrl": "https://io.net/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:26.705Z",
-        "lastOkAt": "2026-12-07T19:10:26.705Z",
+        "checkedAt": "2026-12-08T19:44:26.409Z",
+        "lastOkAt": "2026-12-08T19:44:26.409Z",
         "failStreak": 0
       },
       "github": null,
@@ -369,8 +321,8 @@
         "status": 200,
         "finalUrl": "https://nosana.com/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:27.659Z",
-        "lastOkAt": "2026-12-07T19:10:27.659Z",
+        "checkedAt": "2026-12-08T19:44:26.730Z",
+        "lastOkAt": "2026-12-08T19:44:26.730Z",
         "failStreak": 0
       },
       "github": {
@@ -415,8 +367,8 @@
         "status": 200,
         "finalUrl": "https://clore.ai/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:27.107Z",
-        "lastOkAt": "2026-12-07T19:10:27.107Z",
+        "checkedAt": "2026-12-08T19:44:26.270Z",
+        "lastOkAt": "2026-12-08T19:44:26.270Z",
         "failStreak": 0
       },
       "github": null,
@@ -454,8 +406,8 @@
         "status": 200,
         "finalUrl": "https://rendernetwork.com/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:26.851Z",
-        "lastOkAt": "2026-12-07T19:10:26.851Z",
+        "checkedAt": "2026-12-08T19:44:26.447Z",
+        "lastOkAt": "2026-12-08T19:44:26.447Z",
         "failStreak": 0
       },
       "github": {
@@ -500,8 +452,8 @@
         "status": 200,
         "finalUrl": "https://aethir.com/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:27.212Z",
-        "lastOkAt": "2026-12-07T19:10:27.212Z",
+        "checkedAt": "2026-12-08T19:44:26.944Z",
+        "lastOkAt": "2026-12-08T19:44:26.944Z",
         "failStreak": 0
       },
       "github": {
@@ -546,8 +498,8 @@
         "status": 200,
         "finalUrl": "https://www.thetatoken.org/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:27.077Z",
-        "lastOkAt": "2026-12-07T19:10:27.077Z",
+        "checkedAt": "2026-12-08T19:44:26.527Z",
+        "lastOkAt": "2026-12-08T19:44:26.527Z",
         "failStreak": 0
       },
       "github": {
@@ -592,8 +544,8 @@
         "status": 200,
         "finalUrl": "https://www.golem.network/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:27.110Z",
-        "lastOkAt": "2026-12-07T19:10:27.110Z",
+        "checkedAt": "2026-12-08T19:44:27.059Z",
+        "lastOkAt": "2026-12-08T19:44:27.059Z",
         "failStreak": 0
       },
       "github": {
@@ -638,8 +590,8 @@
         "status": 200,
         "finalUrl": "https://gridcoin.us/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:27.598Z",
-        "lastOkAt": "2026-12-07T19:10:27.598Z",
+        "checkedAt": "2026-12-08T19:44:26.752Z",
+        "lastOkAt": "2026-12-08T19:44:26.752Z",
         "failStreak": 0
       },
       "github": {
@@ -684,8 +636,8 @@
         "status": 200,
         "finalUrl": "https://www.gensyn.ai/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:28.003Z",
-        "lastOkAt": "2026-12-07T19:10:28.003Z",
+        "checkedAt": "2026-12-08T19:44:27.362Z",
+        "lastOkAt": "2026-12-08T19:44:27.362Z",
         "failStreak": 0
       },
       "github": {
@@ -730,8 +682,8 @@
         "status": 200,
         "finalUrl": "https://www.bittensor.com/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:27.394Z",
-        "lastOkAt": "2026-12-07T19:10:27.394Z",
+        "checkedAt": "2026-12-08T19:44:27.119Z",
+        "lastOkAt": "2026-12-08T19:44:27.119Z",
         "failStreak": 0
       },
       "github": {
@@ -776,8 +728,8 @@
         "status": 200,
         "finalUrl": "https://storj.dev/node",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:27.343Z",
-        "lastOkAt": "2026-12-07T19:10:27.343Z",
+        "checkedAt": "2026-12-08T19:44:26.915Z",
+        "lastOkAt": "2026-12-08T19:44:26.915Z",
         "failStreak": 0
       },
       "github": {
@@ -831,8 +783,8 @@
         "status": 200,
         "finalUrl": "https://sia.tech/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:27.842Z",
-        "lastOkAt": "2026-12-07T19:10:27.842Z",
+        "checkedAt": "2026-12-08T19:44:27.086Z",
+        "lastOkAt": "2026-12-08T19:44:27.086Z",
         "failStreak": 0
       },
       "github": {
@@ -872,7 +824,7 @@
         "latestTitle": "Accelerating Post-Quantum Adoption",
         "latestDate": "2026-12-03T00:00:00.000Z",
         "latestLink": "https://sia.tech/blog/post-quantum-sia",
-        "checkedAt": "2026-12-07T19:10:47.490Z"
+        "checkedAt": "2026-12-08T19:44:28.018Z"
       }
     },
     "swarm": {
@@ -883,8 +835,8 @@
         "status": 200,
         "finalUrl": "https://www.ethswarm.org/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:27.803Z",
-        "lastOkAt": "2026-12-07T19:10:27.803Z",
+        "checkedAt": "2026-12-08T19:44:27.202Z",
+        "lastOkAt": "2026-12-08T19:44:27.202Z",
         "failStreak": 0
       },
       "github": {
@@ -929,8 +881,8 @@
         "status": 200,
         "finalUrl": "https://filecoin.io/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:27.925Z",
-        "lastOkAt": "2026-12-07T19:10:27.925Z",
+        "checkedAt": "2026-12-08T19:44:27.355Z",
+        "lastOkAt": "2026-12-08T19:44:27.355Z",
         "failStreak": 0
       },
       "github": {
@@ -975,8 +927,8 @@
         "status": 200,
         "finalUrl": "https://akash.network/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:28.239Z",
-        "lastOkAt": "2026-12-07T19:10:28.239Z",
+        "checkedAt": "2026-12-08T19:44:27.231Z",
+        "lastOkAt": "2026-12-08T19:44:27.231Z",
         "failStreak": 0
       },
       "github": {
@@ -1016,7 +968,7 @@
         "latestTitle": "November at Akash: AKT on Solana, and an easier first deploy",
         "latestDate": "2026-12-01T00:00:00.000Z",
         "latestLink": "https://akash.network/blog/undefined/",
-        "checkedAt": "2026-12-07T19:10:47.447Z"
+        "checkedAt": "2026-12-08T19:44:27.959Z"
       }
     },
     "livepeer": {
@@ -1027,8 +979,8 @@
         "status": 200,
         "finalUrl": "https://livepeer.org/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:28.078Z",
-        "lastOkAt": "2026-12-07T19:10:28.078Z",
+        "checkedAt": "2026-12-08T19:44:27.361Z",
+        "lastOkAt": "2026-12-08T19:44:27.361Z",
         "failStreak": 0
       },
       "github": {
@@ -1073,8 +1025,8 @@
         "status": 200,
         "finalUrl": "https://www.anyone.io/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:27.991Z",
-        "lastOkAt": "2026-12-07T19:10:27.991Z",
+        "checkedAt": "2026-12-08T19:44:27.908Z",
+        "lastOkAt": "2026-12-08T19:44:27.908Z",
         "failStreak": 0
       },
       "github": null,
@@ -1112,8 +1064,8 @@
         "status": 200,
         "finalUrl": "https://www.getmonero.org/",
         "error": null,
-        "checkedAt": "2026-12-07T19:10:28.124Z",
-        "lastOkAt": "2026-12-07T19:10:28.124Z",
+        "checkedAt": "2026-12-08T19:44:27.793Z",
+        "lastOkAt": "2026-12-08T19:44:27.793Z",
         "failStreak": 0
       },
       "github": {
@@ -1153,7 +1105,7 @@
         "latestTitle": "Monero 0.18.5.5 'Fluorine Fermi' released",
         "latestDate": "2026-12-07T00:00:00.000Z",
         "latestLink": "https://www.getmonero.org/2026/12/07/monero-0.18.5.5-released.html",
-        "checkedAt": "2026-12-07T19:10:47.589Z"
+        "checkedAt": "2026-12-08T19:44:28.045Z"
       }
     }
   }

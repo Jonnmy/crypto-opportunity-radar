@@ -1,8 +1,44 @@
 {
-  "generatedAt": "2026-12-07T19:11:42.608Z",
+  "generatedAt": "2026-12-08T19:44:44.125Z",
   "baselineAt": "2026-11-26T00:53:47.355Z",
-  "lastRunAt": "2026-12-07T19:11:20.322Z",
+  "lastRunAt": "2026-12-08T19:44:28.249Z",
   "candidates": [
+    {
+      "key": "news:e2864b55bafa32",
+      "name": "AIOZ Network Released AIOZ DePIN v4.3.0 - TradingView",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3VVWU43LXZjOGVyVXBGemxDRkNOQ3o0UDk0a2FmTFhQRDh5b1R1U3dCaGx5UWg3VURDOVVQZ3Q3T0lQMEg2U0Rad09GcmFkbVN3bU9nOV9lX3V1MTlkSlY0bVpvNzFjcUN1OFdiN2R1SFF0aHFMbDk0NXVPQ2hIR1pUYTdhUnRqWHFMeGl4QUh3M0dxbURMVk9ROEswZw?oc=5",
+      "baseline": false,
+      "evidence": "AIOZ Network Released AIOZ DePIN v4.3.0 TradingView",
+      "guessCategory": null,
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-08"
+      },
+      "firstSeen": "2026-12-08T19:44:28.249Z",
+      "lastSeen": "2026-12-08T19:44:28.249Z"
+    },
+    {
+      "key": "news:76cc25e17e6d7f",
+      "name": "Zcash Price Outlook Ahead of Post-Quantum Testnet Launch - Cryptonews.net",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoeTJhQTE5S3p6QTA3T0Vuc0plWFM5UXBqZV9hX2ZSWDlkNWNiOFJDVktMaExuM1NjUFRKUlBIaF9WTFB2bjVJYmNSdlV2V0MxWWN1T0VUQmpyWGs?oc=5",
+      "baseline": false,
+      "evidence": "Zcash Price Outlook Ahead of Post-Quantum Testnet Launch Cryptonews.net",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-07"
+      },
+      "firstSeen": "2026-12-08T19:44:28.249Z",
+      "lastSeen": "2026-12-08T19:44:28.249Z"
+    },
     {
       "key": "news:ac2a1fef963dbf",
       "name": "BNB Chain targets a January 2027 testnet launch for its first post-quantum signature tools. - Pluang",
@@ -19,7 +55,7 @@
         "published": "2026-12-04"
       },
       "firstSeen": "2026-12-07T19:11:20.322Z",
-      "lastSeen": "2026-12-07T19:11:20.322Z"
+      "lastSeen": "2026-12-08T19:44:28.249Z"
     },
     {
       "key": "news:51dc4c48669e7c",
@@ -37,7 +73,7 @@
         "published": "2026-12-07"
       },
       "firstSeen": "2026-12-07T19:11:20.322Z",
-      "lastSeen": "2026-12-07T19:11:20.322Z"
+      "lastSeen": "2026-12-08T19:44:28.249Z"
     },
     {
       "key": "news:5d2cdec558c4cc",
@@ -88,10 +124,10 @@
         "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
       ],
       "extra": {
-        "published": "2026-11-29"
+        "published": "2026-11-28"
       },
       "firstSeen": "2026-12-06T16:34:32.446Z",
-      "lastSeen": "2026-12-06T16:34:32.446Z"
+      "lastSeen": "2026-12-08T19:44:28.249Z"
     },
     {
       "key": "news:e05cd02ef1b5dd",
@@ -127,7 +163,7 @@
         "published": "2026-12-03"
       },
       "firstSeen": "2026-12-06T16:34:32.446Z",
-      "lastSeen": "2026-12-07T19:11:20.322Z"
+      "lastSeen": "2026-12-08T19:44:28.249Z"
     },
     {
       "key": "news:b3a8a914bca943",
@@ -145,7 +181,7 @@
         "published": "2026-12-03"
       },
       "firstSeen": "2026-12-03T09:24:25.749Z",
-      "lastSeen": "2026-12-06T16:34:32.446Z"
+      "lastSeen": "2026-12-08T19:44:28.249Z"
     },
     {
       "key": "news:7ff47ae38d4a8f",
@@ -181,7 +217,7 @@
         "published": "2026-12-01"
       },
       "firstSeen": "2026-12-02T04:57:40.663Z",
-      "lastSeen": "2026-12-07T19:11:20.322Z"
+      "lastSeen": "2026-12-08T19:44:28.249Z"
     },
     {
       "key": "news:01d362b156e877",
@@ -199,7 +235,7 @@
         "published": "2026-11-30"
       },
       "firstSeen": "2026-11-30T19:05:53.097Z",
-      "lastSeen": "2026-12-07T19:11:20.322Z"
+      "lastSeen": "2026-12-08T19:44:28.249Z"
     },
     {
       "key": "news:0ddc9cac24a67c",
@@ -422,7 +458,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-03T09:24:25.749Z"
+      "lastSeen": "2026-12-08T19:44:28.249Z"
     },
     {
       "key": "news:d3982fdf0786f6",

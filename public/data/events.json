@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "id": "eecaf72085eed680",
+      "date": "2026-12-07T19:33:43.000Z",
+      "projectId": "monero",
+      "type": "security-incident",
+      "title": "Monero (minería con CPU) en Decrypt",
+      "detail": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+      "source": {
+        "name": "Decrypt",
+        "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero"
+      },
+      "verified": false,
+      "origin": "press"
+    },
+    {
       "id": "fa346bd5a175f1f9",
       "date": "2026-12-07T19:10:47.073Z",
       "projectId": "filecoin",
