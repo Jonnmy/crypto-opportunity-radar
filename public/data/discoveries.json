@@ -1,8 +1,98 @@
 {
-  "generatedAt": "2026-12-08T19:44:44.125Z",
+  "generatedAt": "2026-12-09T22:44:11.209Z",
   "baselineAt": "2026-11-26T00:53:47.355Z",
-  "lastRunAt": "2026-12-08T19:44:28.249Z",
+  "lastRunAt": "2026-12-09T22:43:56.338Z",
   "candidates": [
+    {
+      "key": "news:4cf41cf7943635",
+      "name": "ARC Mesh: Building a Decentralized GPU Evaluation Node for AI Agents - HackerNoon",
+      "source": "news",
+      "sourceName": "Google News · GPU/ancho de banda descentralizado",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR2ZJcUxOclM3YURKMnluQ3FwTXQ5MHc5c0R0U0tIaWFnTTQtc2xTdHR1TktBUkJsQUgzODM0UzlpSnlJS0w5RkxTcGh0RDEyQXZ5VkRiSFEtc3RqTmdkOTVMTkpPdjFVVGVRRFh6dHM1dTJUdkxaZ0tjSjNkTDUwM2VsMmdIMmtGM1lxTDExc0tvUV82?oc=5",
+      "baseline": false,
+      "evidence": "ARC Mesh: Building a Decentralized GPU Evaluation Node for AI Agents HackerNoon",
+      "guessCategory": "gpu",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-09"
+      },
+      "firstSeen": "2026-12-09T22:43:56.338Z",
+      "lastSeen": "2026-12-09T22:43:56.338Z"
+    },
+    {
+      "key": "news:b04bddf4cd66d4",
+      "name": "Starknet Opens Post-Quantum L1 Node Code, Targets 40-Day Testnet Launch for STRK - CryptoNinjas",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeDBiSTZrRHQ0NUxiNjZWNklvcW9hcUc1MlJRN3JWRWs4VDN2UWtydWNhNjJ0cDNteGtJazd1VTcxYUhQQnJScEZXU2trS2dBLXJfYUxmR0NNSlNhRzdwWnN5QmoxOWhfT1R2VHFLNXMxYklFdXlwRjQxeHlBRkZWRjVrandFYkpvQnhSYTJxZUp6RlNvMHBLWXBVODV6R2dXSXljQUxhUXlGWUtxMzBCX0lIUVjSAboBQVVfeXFMUDIwWHF0emF0NVpaUEVDYkVWNXFSbmRTVjVPbE5RTUhPWmNpenpTbTRjT0o2RFVNT3oxcEc4ZkRLcHgwVmdiRkJIZWZmMEc4VFZVZU9kOG9kY0NzTkNNcExfS1FkRzEtUHBRY2E1aWxqNFlIUU9MWGtMTEdXdWtyRHh6V25YWVdSNGV1YnJHdVVaT2ZGRjJJNkdvX2w2MWlDTFFjWFdEWmx3eVlyQmNXMkVoVFM2Nkp2X19n?oc=5",
+      "baseline": false,
+      "evidence": "Starknet Opens Post-Quantum L1 Node Code, Targets 40-Day Testnet Launch for STRK CryptoNinjas",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-09"
+      },
+      "firstSeen": "2026-12-09T22:43:56.338Z",
+      "lastSeen": "2026-12-09T22:43:56.338Z"
+    },
+    {
+      "key": "news:a9e7108abd863d",
+      "name": "Starknet Releases Layer-1 Code, Plans Testnet Launch in 40 Days - bloomingbit",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MVmJnWVFWbWVwWHF6ckU2Rk8xekFwZDNwU2FwUXpLYkdVbFpDSTFCN1hwOXlRRnk5dHpOSmk0V2ViSGVLa2doNFNlTmdKVWYxb3ZSTw?oc=5",
+      "baseline": false,
+      "evidence": "Starknet Releases Layer-1 Code, Plans Testnet Launch in 40 Days bloomingbit",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-09"
+      },
+      "firstSeen": "2026-12-09T22:43:56.338Z",
+      "lastSeen": "2026-12-09T22:43:56.338Z"
+    },
+    {
+      "key": "news:107f16672b25f3",
+      "name": "THORChain node operators approved an upgrade to... - Pluang",
+      "source": "news",
+      "sourceName": "Google News · nodos con recompensas",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdDNKbzdEZ1NFRTNucy1YQzlkckdwdE0wcHM2b2w4cWVRc1pRcTZIZ2V4UGc4V2R3TFM5YW9tNHBBYXROR1FYTTMxVTY1ZVgyUkJuZUZNcnY0SzNBSUVDZFZTWFdrQlVYLXplV0hacUVwcnBJUVpMaTlCemZ6Qmx4ZXZLQ2k3ajJIZG41WDQ1XzF6c1VRM3NlN1g3VQ?oc=5",
+      "baseline": false,
+      "evidence": "THORChain node operators approved an upgrade to... Pluang",
+      "guessCategory": "nodes",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-09"
+      },
+      "firstSeen": "2026-12-09T22:43:56.338Z",
+      "lastSeen": "2026-12-09T22:43:56.338Z"
+    },
+    {
+      "key": "news:74f0577fd325d8",
+      "name": "What Running AI on Other People’s GPUs Taught Me About Decentralized Compute | HackerNoon - Howl.Link",
+      "source": "news",
+      "sourceName": "Google News · GPU/ancho de banda descentralizado",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9xUVBod1NNcjQtbkhsV2stTTBfRU5QTlRTeDFhODNZczgwd0ZpT3VjbWw1amxtU1pnTW1r?oc=5",
+      "baseline": false,
+      "evidence": "What Running AI on Other People’s GPUs Taught Me About Decentralized Compute | HackerNoon Howl.Link",
+      "guessCategory": "ai-data",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-09"
+      },
+      "firstSeen": "2026-12-09T22:43:56.338Z",
+      "lastSeen": "2026-12-09T22:43:56.338Z"
+    },
     {
       "key": "news:e2864b55bafa32",
       "name": "AIOZ Network Released AIOZ DePIN v4.3.0 - TradingView",
@@ -19,7 +109,7 @@
         "published": "2026-12-08"
       },
       "firstSeen": "2026-12-08T19:44:28.249Z",
-      "lastSeen": "2026-12-08T19:44:28.249Z"
+      "lastSeen": "2026-12-09T22:43:56.338Z"
     },
     {
       "key": "news:76cc25e17e6d7f",
@@ -37,7 +127,7 @@
         "published": "2026-12-07"
       },
       "firstSeen": "2026-12-08T19:44:28.249Z",
-      "lastSeen": "2026-12-08T19:44:28.249Z"
+      "lastSeen": "2026-12-09T22:43:56.338Z"
     },
     {
       "key": "news:ac2a1fef963dbf",
@@ -55,7 +145,7 @@
         "published": "2026-12-04"
       },
       "firstSeen": "2026-12-07T19:11:20.322Z",
-      "lastSeen": "2026-12-08T19:44:28.249Z"
+      "lastSeen": "2026-12-09T22:43:56.338Z"
     },
     {
       "key": "news:51dc4c48669e7c",
@@ -73,7 +163,7 @@
         "published": "2026-12-07"
       },
       "firstSeen": "2026-12-07T19:11:20.322Z",
-      "lastSeen": "2026-12-08T19:44:28.249Z"
+      "lastSeen": "2026-12-09T22:43:56.338Z"
     },
     {
       "key": "news:5d2cdec558c4cc",
@@ -127,7 +217,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-12-06T16:34:32.446Z",
-      "lastSeen": "2026-12-08T19:44:28.249Z"
+      "lastSeen": "2026-12-09T22:43:56.338Z"
     },
     {
       "key": "news:e05cd02ef1b5dd",
@@ -163,7 +253,7 @@
         "published": "2026-12-03"
       },
       "firstSeen": "2026-12-06T16:34:32.446Z",
-      "lastSeen": "2026-12-08T19:44:28.249Z"
+      "lastSeen": "2026-12-09T22:43:56.338Z"
     },
     {
       "key": "news:b3a8a914bca943",
@@ -181,7 +271,7 @@
         "published": "2026-12-03"
       },
       "firstSeen": "2026-12-03T09:24:25.749Z",
-      "lastSeen": "2026-12-08T19:44:28.249Z"
+      "lastSeen": "2026-12-09T22:43:56.338Z"
     },
     {
       "key": "news:7ff47ae38d4a8f",
@@ -217,7 +307,7 @@
         "published": "2026-12-01"
       },
       "firstSeen": "2026-12-02T04:57:40.663Z",
-      "lastSeen": "2026-12-08T19:44:28.249Z"
+      "lastSeen": "2026-12-09T22:43:56.338Z"
     },
     {
       "key": "news:01d362b156e877",
@@ -235,7 +325,7 @@
         "published": "2026-11-30"
       },
       "firstSeen": "2026-11-30T19:05:53.097Z",
-      "lastSeen": "2026-12-08T19:44:28.249Z"
+      "lastSeen": "2026-12-09T22:43:56.338Z"
     },
     {
       "key": "news:0ddc9cac24a67c",
@@ -458,7 +548,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-08T19:44:28.249Z"
+      "lastSeen": "2026-12-09T22:43:56.338Z"
     },
     {
       "key": "news:d3982fdf0786f6",

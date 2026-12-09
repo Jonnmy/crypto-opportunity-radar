@@ -185,6 +185,20 @@
       "origin": "press"
     },
     {
+      "id": "44cd5aa00ac88131",
+      "date": "2026-11-27T08:00:00.000Z",
+      "projectId": "filecoin",
+      "type": "press",
+      "title": "Filecoin (Storage Provider) en Google News · DePIN crypto",
+      "detail": "Filecoin(FIL) Price Today, FIL to USD Real-Time, Latest Discussions, Interactive Chart & News - Stocktwits",
+      "source": {
+        "name": "Google News · DePIN crypto",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QLXJYYXl1bENtZTliTjU5RklXVXpWUk03MVRtQzBsRV9MT1dKSjZvTU5Xb01MNm1uWjJDQlNRTWszMzhia2RobEY3c0pLUQ?oc=5"
+      },
+      "verified": false,
+      "origin": "press"
+    },
+    {
       "id": "56392934d1ff9c62",
       "date": "2026-11-27T08:00:00.000Z",
       "projectId": "aethir",
