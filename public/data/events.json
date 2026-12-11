@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "id": "2d846cfbb9a7fbc1",
+      "date": "2026-12-10T20:40:56.000Z",
+      "projectId": "monero",
+      "type": "press",
+      "title": "Monero (minería con CPU) en The Block",
+      "detail": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
+      "source": {
+        "name": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288"
+      },
+      "verified": false,
+      "origin": "press"
+    },
+    {
       "id": "eecaf72085eed680",
       "date": "2026-12-07T19:33:43.000Z",
       "projectId": "monero",

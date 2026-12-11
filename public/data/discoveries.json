@@ -1,8 +1,98 @@
 {
-  "generatedAt": "2026-12-09T22:44:11.209Z",
+  "generatedAt": "2026-12-11T00:37:06.611Z",
   "baselineAt": "2026-11-26T00:53:47.355Z",
-  "lastRunAt": "2026-12-09T22:43:56.338Z",
+  "lastRunAt": "2026-12-11T00:36:51.909Z",
   "candidates": [
+    {
+      "key": "news:4954c776b4343e",
+      "name": "Bitcoin node operators can choose to reject tra... - Pluang",
+      "source": "news",
+      "sourceName": "Google News · nodos con recompensas",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcWVqLWR0cHpwVDVyUE9VSE0zb3BaWTZUbG5nQndrU3IzdTROVVlpMWQzdEl1QnYzU0VYZ3hyS0dYRjh4bEN5LXYyTGFOMnFLdjIxbTZKUFhlMFpqUFRmVm8xcUk1OXdfYXdyNUI0U05VOWJsUG9ENXMwLXY1YVlZNHNFclhZUVVfUWJLYTRvMjVxVm5KYklDdw?oc=5",
+      "baseline": false,
+      "evidence": "Bitcoin node operators can choose to reject tra... Pluang",
+      "guessCategory": "nodes",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-10"
+      },
+      "firstSeen": "2026-12-11T00:36:51.909Z",
+      "lastSeen": "2026-12-11T00:36:51.909Z"
+    },
+    {
+      "key": "news:9a3a21f35e016e",
+      "name": "FET fell despite the ASI chain’s public testnet launch, extending its decline amid persistent selling pressure. - Pluang",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLXdzZTdybUU3LUxZT29BRmdrN2JuZUpqemRyRWRHSnRGWlBvank5THJHSmpEN1pIWHJEdG9ZQklTWW9YSUVneGNBUjJVUDVPeWdsMFY4aDFCeU9hNXJ2VUM1TzV5UkFXR0JLcnVsQlV5TmFUTFlUTTRNakdEd3d2WlB5aUlzck5qVmYteGxmR1hHREhE?oc=5",
+      "baseline": false,
+      "evidence": "FET fell despite the ASI chain’s public testnet launch, extending its decline amid persistent selling pressure. Pluang",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-10"
+      },
+      "firstSeen": "2026-12-11T00:36:51.909Z",
+      "lastSeen": "2026-12-11T00:36:51.909Z"
+    },
+    {
+      "key": "news:a1338bba4f8c5e",
+      "name": "FET Rises 7.03% Two Days After ASI Chain Testnet Opens - TOKENPOST",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41ZEhPNHd5eG02U0JPN05oSlFPSFdKdHJULXN0THZBTHFuU1Rlc2tOaUhTb0ZCclBjakFvRVpTZW43bzVwdUQ0dDVjSW1Ia2E0YldMM3g5U0FkUQ?oc=5",
+      "baseline": false,
+      "evidence": "FET Rises 7.03% Two Days After ASI Chain Testnet Opens TOKENPOST",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-10"
+      },
+      "firstSeen": "2026-12-11T00:36:51.909Z",
+      "lastSeen": "2026-12-11T00:36:51.909Z"
+    },
+    {
+      "key": "news:0fca000a7fca22",
+      "name": "Hedera Accelerates Quantum Security Roadmap, Targets Testnet Launch by Q1 2027 - Hokanews",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yT0QtQ29VUGR0d3VYdU11aU14NERMcUEtRWZLS2VWdHZOaFFDQVI2TmtiZ2JFWGFWc2QtTGdwc09Ybi1uZVl4aWRQTjJya25oQU5OSUlEaXNWdV9jcm9xRldCS0pSanFiNXVvY0pxRS1KbWUydWl5elhBMlE0dw?oc=5",
+      "baseline": false,
+      "evidence": "Hedera Accelerates Quantum Security Roadmap, Targets Testnet Launch by Q1 2027 Hokanews",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-10"
+      },
+      "firstSeen": "2026-12-11T00:36:51.909Z",
+      "lastSeen": "2026-12-11T00:36:51.909Z"
+    },
+    {
+      "key": "news:3f2adb2fefc2b7",
+      "name": "What Running AI on Other People’s GPUs Taught Me About Decentralized Compute - HackerNoon",
+      "source": "news",
+      "sourceName": "Google News · GPU/ancho de banda descentralizado",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVjR1TmVHUVlFSndkS052dVFBdm5obHhwTW9GM2ZRTV9DeDNwMFk3VUxETERLVC1EZmltMEJibHNtdEpNQThwWl9RRUVuc0hrOEVJWmFvWkgwbEluVzBwNnpfNmo0eWZVUnd5Q0JFUjRUQ2hEcmZhbmF2MjQyU3pWblhiR3hiaVdlZkF3OFNKMlkzTk9Ndl9yTWsxbHJGQUE?oc=5",
+      "baseline": false,
+      "evidence": "What Running AI on Other People’s GPUs Taught Me About Decentralized Compute HackerNoon",
+      "guessCategory": "ai-data",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-09"
+      },
+      "firstSeen": "2026-12-11T00:36:51.909Z",
+      "lastSeen": "2026-12-11T00:36:51.909Z"
+    },
     {
       "key": "news:4cf41cf7943635",
       "name": "ARC Mesh: Building a Decentralized GPU Evaluation Node for AI Agents - HackerNoon",
@@ -19,7 +109,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-09T22:43:56.338Z"
+      "lastSeen": "2026-12-11T00:36:51.909Z"
     },
     {
       "key": "news:b04bddf4cd66d4",
@@ -37,7 +127,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-09T22:43:56.338Z"
+      "lastSeen": "2026-12-11T00:36:51.909Z"
     },
     {
       "key": "news:a9e7108abd863d",
@@ -55,7 +145,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-09T22:43:56.338Z"
+      "lastSeen": "2026-12-11T00:36:51.909Z"
     },
     {
       "key": "news:107f16672b25f3",
@@ -73,7 +163,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-09T22:43:56.338Z"
+      "lastSeen": "2026-12-11T00:36:51.909Z"
     },
     {
       "key": "news:74f0577fd325d8",
@@ -109,7 +199,7 @@
         "published": "2026-12-08"
       },
       "firstSeen": "2026-12-08T19:44:28.249Z",
-      "lastSeen": "2026-12-09T22:43:56.338Z"
+      "lastSeen": "2026-12-11T00:36:51.909Z"
     },
     {
       "key": "news:76cc25e17e6d7f",
@@ -127,7 +217,7 @@
         "published": "2026-12-07"
       },
       "firstSeen": "2026-12-08T19:44:28.249Z",
-      "lastSeen": "2026-12-09T22:43:56.338Z"
+      "lastSeen": "2026-12-11T00:36:51.909Z"
     },
     {
       "key": "news:ac2a1fef963dbf",
@@ -163,7 +253,7 @@
         "published": "2026-12-07"
       },
       "firstSeen": "2026-12-07T19:11:20.322Z",
-      "lastSeen": "2026-12-09T22:43:56.338Z"
+      "lastSeen": "2026-12-11T00:36:51.909Z"
     },
     {
       "key": "news:5d2cdec558c4cc",
@@ -217,7 +307,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-12-06T16:34:32.446Z",
-      "lastSeen": "2026-12-09T22:43:56.338Z"
+      "lastSeen": "2026-12-11T00:36:51.909Z"
     },
     {
       "key": "news:e05cd02ef1b5dd",
@@ -325,7 +415,7 @@
         "published": "2026-11-30"
       },
       "firstSeen": "2026-11-30T19:05:53.097Z",
-      "lastSeen": "2026-12-09T22:43:56.338Z"
+      "lastSeen": "2026-12-11T00:36:51.909Z"
     },
     {
       "key": "news:0ddc9cac24a67c",
@@ -548,7 +638,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-09T22:43:56.338Z"
+      "lastSeen": "2026-12-11T00:36:51.909Z"
     },
     {
       "key": "news:d3982fdf0786f6",
@@ -566,7 +656,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-03T09:24:25.749Z"
+      "lastSeen": "2026-12-11T00:36:51.909Z"
     },
     {
       "key": "news:75ae3ef7e03220",
