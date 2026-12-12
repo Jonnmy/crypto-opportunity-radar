@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "id": "39ba9e874d34b450",
+      "date": "2026-12-11T21:58:00.000Z",
+      "projectId": "render",
+      "type": "press",
+      "title": "Render Network en Google News · nodos con recompensas",
+      "detail": "Render Network Passes Budget Cutting RENDER Issuance by 23% and Raising Node Rewards by 20% - Wisevoter",
+      "source": {
+        "name": "Google News · nodos con recompensas",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWUtTDdwUmRudlg4MzlxR3EwTHczSFJJeENodWtheWpYZEsyU1V3azdEaWFvS0JMT2J6TEFHNW9JYjB4TDRoNGY3Wmg1MGtHMUNQWTUwd09NaGtRdUNxejJHMzUtR3JVMDhpaTNWTV9MTXg5SmlqeFBwNzZMem5rREtDWHhDMXhKNHpIVzdwOGNrMm8?oc=5"
+      },
+      "verified": false,
+      "origin": "press"
+    },
+    {
       "id": "2d846cfbb9a7fbc1",
       "date": "2026-12-10T20:40:56.000Z",
       "projectId": "monero",

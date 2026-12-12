@@ -1,6 +1,51 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-12T00:48:15.350Z",
+      "finishedAt": "2026-12-12T00:48:32.219Z",
+      "trigger": "schedule-light",
+      "ok": true,
+      "newCandidates": 3,
+      "newEvents": 1,
+      "sources": [
+        {
+          "id": "sites",
+          "name": "Sitios oficiales",
+          "ok": true,
+          "items": 24,
+          "ms": 1643,
+          "error": null
+        },
+        {
+          "id": "official-feeds",
+          "name": "Blogs oficiales (RSS/Atom)",
+          "ok": true,
+          "items": 4,
+          "ms": 253,
+          "error": null
+        },
+        {
+          "id": "github-search",
+          "name": "Búsqueda de repositorios (GitHub)",
+          "ok": true,
+          "items": 0,
+          "ms": 9021,
+          "error": null
+        },
+        {
+          "id": "news",
+          "name": "Titulares de prensa cripto (RSS)",
+          "ok": true,
+          "items": 21,
+          "ms": 5946,
+          "error": null
+        }
+      ],
+      "errors": [
+        "Feed CoinDesk: HTTP 429"
+      ]
+    },
+    {
       "startedAt": "2026-12-11T00:36:50.208Z",
       "finishedAt": "2026-12-11T00:37:06.611Z",
       "trigger": "schedule-light",

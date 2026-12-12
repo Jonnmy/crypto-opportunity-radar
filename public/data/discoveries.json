@@ -1,8 +1,62 @@
 {
-  "generatedAt": "2026-12-11T00:37:06.611Z",
+  "generatedAt": "2026-12-12T00:48:32.219Z",
   "baselineAt": "2026-11-26T00:53:47.355Z",
-  "lastRunAt": "2026-12-11T00:36:51.909Z",
+  "lastRunAt": "2026-12-12T00:48:17.250Z",
   "candidates": [
+    {
+      "key": "news:49706357b53a0d",
+      "name": "Daily Financial Breakfast 28 November 2026: 99% Fed Hike Odds as Ethereum Developers Schedule December 15 Testnet Launch - www.tmgm.com",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02NjR0Q25kMzEwMVBoSmF2bDZsakRDUTJuSGtHQ0JYajllRkJacVRIQlFRMWJoZVhhX3ctMFpYN2JfbWxLd1BndFFyNmhXeHBxQ2U5UGs1eHBUZ2FYZFBSZUhIRE9LLUx0TmNKd3g3ZlhQa1FGenpmRFFMUk45UQ?oc=5",
+      "baseline": false,
+      "evidence": "Daily Financial Breakfast 28 November 2026: 99% Fed Hike Odds as Ethereum Developers Schedule December 15 Testnet Launch www.tmgm.com",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-11-29"
+      },
+      "firstSeen": "2026-12-12T00:48:17.250Z",
+      "lastSeen": "2026-12-12T00:48:17.250Z"
+    },
+    {
+      "key": "news:ef5cc9c00c29d4",
+      "name": "THORChain proposal offers nodes a way to turn away illicit funds",
+      "source": "news",
+      "sourceName": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "baseline": false,
+      "evidence": "THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards.",
+      "guessCategory": "nodes",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-11"
+      },
+      "firstSeen": "2026-12-12T00:48:17.250Z",
+      "lastSeen": "2026-12-12T00:48:17.250Z"
+    },
+    {
+      "key": "news:ac2fc976d8451d",
+      "name": "THORChain proposal would let node operators scr... - Pluang",
+      "source": "news",
+      "sourceName": "Google News · nodos con recompensas",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcmFsbDdkYkRtMVQwWHpudmI1Y0F0QzYtX04xNFpUYTR2SGxFS2RJUnpSXzFlZDZ4OU9wT2ZsVEVHeFpuZ2Nwa1ROZ1ZDaW1MeFp2YXgwSlZRRFBiZkdJbkxRNzE5d2VBb1VjTFIwSm9na1dyWGh2ZHM3Uy1qOGtIZU5Hdmtta240VEhROTdDN3VFSmVuQjFVNWR3?oc=5",
+      "baseline": false,
+      "evidence": "THORChain proposal would let node operators scr... Pluang",
+      "guessCategory": "nodes",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-11"
+      },
+      "firstSeen": "2026-12-12T00:48:17.250Z",
+      "lastSeen": "2026-12-12T00:48:17.250Z"
+    },
     {
       "key": "news:4954c776b4343e",
       "name": "Bitcoin node operators can choose to reject tra... - Pluang",
@@ -19,7 +73,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-11T00:36:51.909Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "news:9a3a21f35e016e",
@@ -73,7 +127,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-11T00:36:51.909Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "news:3f2adb2fefc2b7",
@@ -127,7 +181,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-11T00:36:51.909Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "news:a9e7108abd863d",
@@ -145,7 +199,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-11T00:36:51.909Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "news:107f16672b25f3",
@@ -163,7 +217,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-11T00:36:51.909Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "news:74f0577fd325d8",
@@ -199,7 +253,7 @@
         "published": "2026-12-08"
       },
       "firstSeen": "2026-12-08T19:44:28.249Z",
-      "lastSeen": "2026-12-11T00:36:51.909Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "news:76cc25e17e6d7f",
@@ -217,7 +271,7 @@
         "published": "2026-12-07"
       },
       "firstSeen": "2026-12-08T19:44:28.249Z",
-      "lastSeen": "2026-12-11T00:36:51.909Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "news:ac2a1fef963dbf",
@@ -253,7 +307,7 @@
         "published": "2026-12-07"
       },
       "firstSeen": "2026-12-07T19:11:20.322Z",
-      "lastSeen": "2026-12-11T00:36:51.909Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "news:5d2cdec558c4cc",
@@ -307,7 +361,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-12-06T16:34:32.446Z",
-      "lastSeen": "2026-12-11T00:36:51.909Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "news:e05cd02ef1b5dd",
@@ -415,7 +469,7 @@
         "published": "2026-11-30"
       },
       "firstSeen": "2026-11-30T19:05:53.097Z",
-      "lastSeen": "2026-12-11T00:36:51.909Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "news:0ddc9cac24a67c",
@@ -433,7 +487,7 @@
         "published": "2026-11-29"
       },
       "firstSeen": "2026-11-29T16:29:08.828Z",
-      "lastSeen": "2026-12-03T09:24:25.749Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "dl:alaya-ai",
@@ -638,7 +692,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-11T00:36:51.909Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "news:d3982fdf0786f6",
@@ -656,7 +710,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-11T00:36:51.909Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "news:75ae3ef7e03220",
@@ -710,7 +764,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-03T09:24:25.749Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "news:010a7274aef783",
@@ -728,7 +782,7 @@
         "published": "2026-11-28"
       },
       "firstSeen": "2026-11-28T21:17:50.931Z",
-      "lastSeen": "2026-12-06T16:34:32.446Z"
+      "lastSeen": "2026-12-12T00:48:17.250Z"
     },
     {
       "key": "news:ae958180e71284",
