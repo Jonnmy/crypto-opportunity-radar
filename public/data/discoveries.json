@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-12T00:48:32.219Z",
+  "generatedAt": "2026-12-12T23:21:19.698Z",
   "baselineAt": "2026-11-26T00:53:47.355Z",
-  "lastRunAt": "2026-12-12T00:48:17.250Z",
+  "lastRunAt": "2026-12-12T23:21:04.950Z",
   "candidates": [
+    {
+      "key": "news:d14d02c847291b",
+      "name": "THORChain proposal would let node operators screen wallets for illicit funds - PrimeXBT",
+      "source": "news",
+      "sourceName": "Google News · nodos con recompensas",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVTl3UVdmei1YS1hycjRIX0ZWOS1QWDVhZzBTMktHRXJfR0llT2luQUdjRkFrb2t5U2hvbkdMMjZzWXcwM1duanZNZmN4NV9jVFZhVVVqU29QQjdmcVE1Y1pGNlZjUUxza2MySkJvbmFZNS1SdXlKc0RQaV8wYk9wLXQyWThiaVR5ZURkQmh4X2R3TjUtVGxMblVGLXpnVHI3aU43ZEFn?oc=5",
+      "baseline": false,
+      "evidence": "THORChain proposal would let node operators screen wallets for illicit funds PrimeXBT",
+      "guessCategory": "nodes",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-11"
+      },
+      "firstSeen": "2026-12-12T23:21:04.950Z",
+      "lastSeen": "2026-12-12T23:21:04.950Z"
+    },
     {
       "key": "news:49706357b53a0d",
       "name": "Daily Financial Breakfast 28 November 2026: 99% Fed Hike Odds as Ethereum Developers Schedule December 15 Testnet Launch - www.tmgm.com",
@@ -19,7 +37,7 @@
         "published": "2026-11-29"
       },
       "firstSeen": "2026-12-12T00:48:17.250Z",
-      "lastSeen": "2026-12-12T00:48:17.250Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "news:ef5cc9c00c29d4",
@@ -37,7 +55,7 @@
         "published": "2026-12-11"
       },
       "firstSeen": "2026-12-12T00:48:17.250Z",
-      "lastSeen": "2026-12-12T00:48:17.250Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "news:ac2fc976d8451d",
@@ -55,7 +73,7 @@
         "published": "2026-12-11"
       },
       "firstSeen": "2026-12-12T00:48:17.250Z",
-      "lastSeen": "2026-12-12T00:48:17.250Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "news:4954c776b4343e",
@@ -73,7 +91,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-12T00:48:17.250Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "news:9a3a21f35e016e",
@@ -91,7 +109,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-11T00:36:51.909Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "news:a1338bba4f8c5e",
@@ -127,7 +145,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-12T00:48:17.250Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "news:3f2adb2fefc2b7",
@@ -181,7 +199,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-12T00:48:17.250Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "news:a9e7108abd863d",
@@ -199,7 +217,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-12T00:48:17.250Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "news:107f16672b25f3",
@@ -217,7 +235,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-12T00:48:17.250Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "news:74f0577fd325d8",
@@ -253,7 +271,7 @@
         "published": "2026-12-08"
       },
       "firstSeen": "2026-12-08T19:44:28.249Z",
-      "lastSeen": "2026-12-12T00:48:17.250Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "news:76cc25e17e6d7f",
@@ -271,7 +289,7 @@
         "published": "2026-12-07"
       },
       "firstSeen": "2026-12-08T19:44:28.249Z",
-      "lastSeen": "2026-12-12T00:48:17.250Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "news:ac2a1fef963dbf",
@@ -307,7 +325,7 @@
         "published": "2026-12-07"
       },
       "firstSeen": "2026-12-07T19:11:20.322Z",
-      "lastSeen": "2026-12-12T00:48:17.250Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "news:5d2cdec558c4cc",
@@ -397,7 +415,7 @@
         "published": "2026-12-03"
       },
       "firstSeen": "2026-12-06T16:34:32.446Z",
-      "lastSeen": "2026-12-09T22:43:56.338Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "news:b3a8a914bca943",
@@ -469,7 +487,7 @@
         "published": "2026-11-30"
       },
       "firstSeen": "2026-11-30T19:05:53.097Z",
-      "lastSeen": "2026-12-12T00:48:17.250Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "news:0ddc9cac24a67c",
@@ -487,7 +505,7 @@
         "published": "2026-11-29"
       },
       "firstSeen": "2026-11-29T16:29:08.828Z",
-      "lastSeen": "2026-12-12T00:48:17.250Z"
+      "lastSeen": "2026-12-12T23:21:04.950Z"
     },
     {
       "key": "dl:alaya-ai",
