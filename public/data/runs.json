@@ -1,6 +1,99 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-15T01:31:30.995Z",
+      "finishedAt": "2026-12-15T01:32:47.253Z",
+      "trigger": "schedule",
+      "ok": true,
+      "newCandidates": 2,
+      "newEvents": 5,
+      "sources": [
+        {
+          "id": "sites",
+          "name": "Sitios oficiales",
+          "ok": true,
+          "items": 24,
+          "ms": 1823,
+          "error": null
+        },
+        {
+          "id": "github-repos",
+          "name": "Repositorios de GitHub",
+          "ok": true,
+          "items": 16,
+          "ms": 16868,
+          "error": null
+        },
+        {
+          "id": "watch",
+          "name": "Páginas de requisitos vigiladas",
+          "ok": true,
+          "items": 25,
+          "ms": 2900,
+          "error": null
+        },
+        {
+          "id": "official-feeds",
+          "name": "Blogs oficiales (RSS/Atom)",
+          "ok": true,
+          "items": 4,
+          "ms": 210,
+          "error": null
+        },
+        {
+          "id": "coingecko-tracked",
+          "name": "Precios y tokens (CoinGecko)",
+          "ok": true,
+          "items": 21,
+          "ms": 323,
+          "error": null
+        },
+        {
+          "id": "coingecko-token-search",
+          "name": "Búsqueda de tokens nuevos (CoinGecko)",
+          "ok": true,
+          "items": 1,
+          "ms": 32314,
+          "error": null
+        },
+        {
+          "id": "coingecko-categories",
+          "name": "Categorías DePIN (CoinGecko)",
+          "ok": true,
+          "items": 205,
+          "ms": 6501,
+          "error": null
+        },
+        {
+          "id": "defillama",
+          "name": "Protocolos DePIN y cómputo (DefiLlama)",
+          "ok": true,
+          "items": 6,
+          "ms": 313,
+          "error": null
+        },
+        {
+          "id": "github-search",
+          "name": "Búsqueda de repositorios (GitHub)",
+          "ok": true,
+          "items": 0,
+          "ms": 9076,
+          "error": null
+        },
+        {
+          "id": "news",
+          "name": "Titulares de prensa cripto (RSS)",
+          "ok": true,
+          "items": 10,
+          "ms": 5924,
+          "error": null
+        }
+      ],
+      "errors": [
+        "Feed CoinDesk: HTTP 429"
+      ]
+    },
+    {
       "startedAt": "2026-12-13T23:05:40.242Z",
       "finishedAt": "2026-12-13T23:05:56.805Z",
       "trigger": "schedule-light",

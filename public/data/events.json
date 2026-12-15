@@ -1,6 +1,101 @@
 {
   "events": [
     {
+      "id": "b11c8b21423cb2af",
+      "date": "2026-12-15T01:31:52.380Z",
+      "projectId": "livepeer",
+      "type": "requirements-change",
+      "title": "Livepeer (Orchestrator): cambio en requisitos",
+      "detail": "Cambió el contenido de una página oficial vigilada (requisitos o condiciones). Revísala y actualiza la ficha si corresponde.",
+      "source": {
+        "name": "Página oficial",
+        "url": "https://docs.livepeer.org/network/reference/hardware.md"
+      },
+      "verified": true,
+      "origin": "auto",
+      "change": {
+        "field": "Contenido de la página (no se guarda el texto)",
+        "before": "3940 caracteres · huella 860ad91b",
+        "after": "4308 caracteres · huella b8b65f1e"
+      }
+    },
+    {
+      "id": "b0d6aa83abfe8193",
+      "date": "2026-12-15T01:31:52.080Z",
+      "projectId": "gensyn",
+      "type": "requirements-change",
+      "title": "Gensyn (RL Swarm): cambio en requisitos",
+      "detail": "Cambió el contenido de una página oficial vigilada (requisitos o condiciones). Revísala y actualiza la ficha si corresponde.",
+      "source": {
+        "name": "Página oficial",
+        "url": "https://docs.gensyn.ai/testnet/rl-swarm"
+      },
+      "verified": true,
+      "origin": "auto",
+      "change": {
+        "field": "Contenido de la página (no se guarda el texto)",
+        "before": "3829 caracteres · huella 1429358c",
+        "after": "3829 caracteres · huella ee57b69b"
+      }
+    },
+    {
+      "id": "54ffdcccf864309a",
+      "date": "2026-12-15T01:31:50.460Z",
+      "projectId": "io-net",
+      "type": "requirements-change",
+      "title": "io.net (IO Worker): cambio en requisitos",
+      "detail": "Cambió el contenido de una página oficial vigilada (requisitos o condiciones). Revísala y actualiza la ficha si corresponde.",
+      "source": {
+        "name": "Página oficial",
+        "url": "https://io.net/docs/guides/workers/device-utilization-threshold.md"
+      },
+      "verified": true,
+      "origin": "auto",
+      "change": {
+        "field": "Contenido de la página (no se guarda el texto)",
+        "before": "2449 caracteres · huella 76f6937b",
+        "after": "2811 caracteres · huella 4eab8b6b"
+      }
+    },
+    {
+      "id": "82e33d3ca211cfd2",
+      "date": "2026-12-15T01:31:50.314Z",
+      "projectId": "io-net",
+      "type": "requirements-change",
+      "title": "io.net (IO Worker): cambio en requisitos",
+      "detail": "Cambió el contenido de una página oficial vigilada (requisitos o condiciones). Revísala y actualiza la ficha si corresponde.",
+      "source": {
+        "name": "Página oficial",
+        "url": "https://io.net/docs/guides/workers/supported-devices.md"
+      },
+      "verified": true,
+      "origin": "auto",
+      "change": {
+        "field": "Contenido de la página (no se guarda el texto)",
+        "before": "1832 caracteres · huella 4de61e3c",
+        "after": "2194 caracteres · huella 2e495e0b"
+      }
+    },
+    {
+      "id": "15cc92bde7c3045e",
+      "date": "2026-12-15T01:31:49.784Z",
+      "projectId": "teneo",
+      "type": "requirements-change",
+      "title": "Teneo Protocol: cambio en requisitos",
+      "detail": "Cambió el contenido de una página oficial vigilada (requisitos o condiciones). Revísala y actualiza la ficha si corresponde.",
+      "source": {
+        "name": "Página oficial",
+        "url": "https://teneo-protocol.ai/beacon"
+      },
+      "verified": true,
+      "origin": "auto",
+      "change": {
+        "field": "Contenido de la página (no se guarda el texto)",
+        "before": "4457 caracteres · huella 089541af",
+        "after": "4448 caracteres · huella d3bb455c"
+      }
+    },
+    {
       "id": "39ba9e874d34b450",
       "date": "2026-12-11T21:58:00.000Z",
       "projectId": "render",
