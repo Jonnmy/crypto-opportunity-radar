@@ -1,8 +1,98 @@
 {
-  "generatedAt": "2026-12-15T01:32:47.253Z",
+  "generatedAt": "2026-12-16T03:09:19.177Z",
   "baselineAt": "2026-11-26T00:53:47.355Z",
-  "lastRunAt": "2026-12-15T01:32:25.439Z",
+  "lastRunAt": "2026-12-16T03:09:04.336Z",
   "candidates": [
+    {
+      "key": "news:ab48ed0640918a",
+      "name": "Global DePIN Chain Futures | DEEPSEEK Open Interest, Funding Rate & Liquidations - CoinGlass",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wMHF4VVZSSVhNa3lOeFRjeEhvSS1CNjhwQ2Fyc0F4dkRyZTNrV2FFcFd0VHB5YV9JSF9wbll6VDdnQmlyQ0ZmbU5lYlFkWGpEaXZDOWNvOXM3a01aanV6Z0RXWQ?oc=5",
+      "baseline": false,
+      "evidence": "Global DePIN Chain Futures | DEEPSEEK Open Interest, Funding Rate & Liquidations CoinGlass",
+      "guessCategory": null,
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-15"
+      },
+      "firstSeen": "2026-12-16T03:09:04.336Z",
+      "lastSeen": "2026-12-16T03:09:04.336Z"
+    },
+    {
+      "key": "news:cbd18cb1cd06bb",
+      "name": "Global DePIN Chain Indicators | RSI, Moving Averages & Strength vs BTC - CoinGlass",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91UVJxTzlya2ZoX3ktYS16XzBSN0M2dFlfZHZyRDZ0RFB4enV3NDVTVGJVdHFCS0V6NWg5blY0dThfQ2lZUTBfN3dBZ3hlQ3gwdF9SYV94cmxzSWduZDZiVXVGcjlJVkE?oc=5",
+      "baseline": false,
+      "evidence": "Global DePIN Chain Indicators | RSI, Moving Averages & Strength vs BTC CoinGlass",
+      "guessCategory": null,
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-15"
+      },
+      "firstSeen": "2026-12-16T03:09:04.336Z",
+      "lastSeen": "2026-12-16T03:09:04.336Z"
+    },
+    {
+      "key": "news:15a7421aad3061",
+      "name": "Global DePIN Chain Price History - CoinGlass",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13aFkzYUIzZU5SYmN1TVhfWS1MVURTMW1NTVRVQS1tSXJsd3ZCNnFQRHVNUlA4amp5QS1peVo2RTVyVG5lNTNJRjBxVHVCZlZELVhNQ3JON29RRXNIUkxUX1ZjZmNhSGlHUXB5Zmx3?oc=5",
+      "baseline": false,
+      "evidence": "Global DePIN Chain Price History CoinGlass",
+      "guessCategory": null,
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-15"
+      },
+      "firstSeen": "2026-12-16T03:09:04.336Z",
+      "lastSeen": "2026-12-16T03:09:04.336Z"
+    },
+    {
+      "key": "news:bf78c0f001f0e1",
+      "name": "Global DePIN Chain Price Today | DEEPSEEK to USD Live Chart - CoinGlass",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15UlNBQ09kY3kzMzAtVDdLUGdFM3N0ckc1cWJoRHRKc0g3SVhUM2FjbGdFQ3pTUkR0RkwzaGk3NzJ2Wkl2UlRvalFubXoyeHlLcDN3Z1ZwV1I?oc=5",
+      "baseline": false,
+      "evidence": "Global DePIN Chain Price Today | DEEPSEEK to USD Live Chart CoinGlass",
+      "guessCategory": null,
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-15"
+      },
+      "firstSeen": "2026-12-16T03:09:04.336Z",
+      "lastSeen": "2026-12-16T03:09:04.336Z"
+    },
+    {
+      "key": "news:b7adadab5e3a88",
+      "name": "Global DePIN Chain Seasonality | DEEPSEEK Monthly Returns by Year - CoinGlass",
+      "source": "news",
+      "sourceName": "Google News · DePIN crypto",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJdVRMVVRFbjVqVzRiZmxUQmRPTlZyNEVwRnk2cXBab3hPM2x6N1ktLTZjMXphbnJJY2pyU2Q0THFabU9YNC1IRk5NalBGT0lva1VlbTlZb2Vxc1pvSklVamV1bHliYUpR?oc=5",
+      "baseline": false,
+      "evidence": "Global DePIN Chain Seasonality | DEEPSEEK Monthly Returns by Year CoinGlass",
+      "guessCategory": null,
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-15"
+      },
+      "firstSeen": "2026-12-16T03:09:04.336Z",
+      "lastSeen": "2026-12-16T03:09:04.336Z"
+    },
     {
       "key": "cg:tensorgrid",
       "name": "TensorGrid",
@@ -61,7 +151,7 @@
         "published": "2026-12-11"
       },
       "firstSeen": "2026-12-12T23:21:04.950Z",
-      "lastSeen": "2026-12-15T01:32:25.439Z"
+      "lastSeen": "2026-12-16T03:09:04.336Z"
     },
     {
       "key": "news:49706357b53a0d",
@@ -115,7 +205,7 @@
         "published": "2026-12-11"
       },
       "firstSeen": "2026-12-12T00:48:17.250Z",
-      "lastSeen": "2026-12-15T01:32:25.439Z"
+      "lastSeen": "2026-12-16T03:09:04.336Z"
     },
     {
       "key": "news:4954c776b4343e",
@@ -133,7 +223,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-15T01:32:25.439Z"
+      "lastSeen": "2026-12-16T03:09:04.336Z"
     },
     {
       "key": "news:9a3a21f35e016e",
@@ -151,7 +241,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-15T01:32:25.439Z"
+      "lastSeen": "2026-12-16T03:09:04.336Z"
     },
     {
       "key": "news:a1338bba4f8c5e",
@@ -169,7 +259,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-15T01:32:25.439Z"
+      "lastSeen": "2026-12-16T03:09:04.336Z"
     },
     {
       "key": "news:0fca000a7fca22",
@@ -187,7 +277,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-15T01:32:25.439Z"
+      "lastSeen": "2026-12-16T03:09:04.336Z"
     },
     {
       "key": "news:3f2adb2fefc2b7",
@@ -241,7 +331,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-15T01:32:25.439Z"
+      "lastSeen": "2026-12-16T03:09:04.336Z"
     },
     {
       "key": "news:a9e7108abd863d",
@@ -259,7 +349,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-15T01:32:25.439Z"
+      "lastSeen": "2026-12-16T03:09:04.336Z"
     },
     {
       "key": "news:107f16672b25f3",
@@ -277,7 +367,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-15T01:32:25.439Z"
+      "lastSeen": "2026-12-16T03:09:04.336Z"
     },
     {
       "key": "news:74f0577fd325d8",
@@ -313,7 +403,7 @@
         "published": "2026-12-08"
       },
       "firstSeen": "2026-12-08T19:44:28.249Z",
-      "lastSeen": "2026-12-15T01:32:25.439Z"
+      "lastSeen": "2026-12-16T03:09:04.336Z"
     },
     {
       "key": "news:76cc25e17e6d7f",
