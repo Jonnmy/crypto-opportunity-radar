@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-16T03:09:19.177Z",
+  "generatedAt": "2026-12-16T18:20:54.083Z",
   "baselineAt": "2026-11-26T00:53:47.355Z",
-  "lastRunAt": "2026-12-16T03:09:04.336Z",
+  "lastRunAt": "2026-12-16T18:20:38.962Z",
   "candidates": [
+    {
+      "key": "news:4b63a161a94d2c",
+      "name": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "source": "news",
+      "sourceName": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "baseline": false,
+      "evidence": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
+      "guessCategory": "nodes",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-16"
+      },
+      "firstSeen": "2026-12-16T18:20:38.962Z",
+      "lastSeen": "2026-12-16T18:20:38.962Z"
+    },
     {
       "key": "news:ab48ed0640918a",
       "name": "Global DePIN Chain Futures | DEEPSEEK Open Interest, Funding Rate & Liquidations - CoinGlass",
@@ -37,7 +55,7 @@
         "published": "2026-12-15"
       },
       "firstSeen": "2026-12-16T03:09:04.336Z",
-      "lastSeen": "2026-12-16T03:09:04.336Z"
+      "lastSeen": "2026-12-16T18:20:38.962Z"
     },
     {
       "key": "news:15a7421aad3061",
@@ -151,7 +169,7 @@
         "published": "2026-12-11"
       },
       "firstSeen": "2026-12-12T23:21:04.950Z",
-      "lastSeen": "2026-12-16T03:09:04.336Z"
+      "lastSeen": "2026-12-16T18:20:38.962Z"
     },
     {
       "key": "news:49706357b53a0d",
@@ -205,7 +223,7 @@
         "published": "2026-12-11"
       },
       "firstSeen": "2026-12-12T00:48:17.250Z",
-      "lastSeen": "2026-12-16T03:09:04.336Z"
+      "lastSeen": "2026-12-16T18:20:38.962Z"
     },
     {
       "key": "news:4954c776b4343e",
@@ -223,7 +241,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-16T03:09:04.336Z"
+      "lastSeen": "2026-12-16T18:20:38.962Z"
     },
     {
       "key": "news:9a3a21f35e016e",
@@ -241,7 +259,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-16T03:09:04.336Z"
+      "lastSeen": "2026-12-16T18:20:38.962Z"
     },
     {
       "key": "news:a1338bba4f8c5e",
@@ -259,7 +277,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-16T03:09:04.336Z"
+      "lastSeen": "2026-12-16T18:20:38.962Z"
     },
     {
       "key": "news:0fca000a7fca22",
@@ -277,7 +295,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-16T03:09:04.336Z"
+      "lastSeen": "2026-12-16T18:20:38.962Z"
     },
     {
       "key": "news:3f2adb2fefc2b7",
@@ -331,7 +349,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-16T03:09:04.336Z"
+      "lastSeen": "2026-12-16T18:20:38.962Z"
     },
     {
       "key": "news:a9e7108abd863d",
@@ -367,7 +385,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-16T03:09:04.336Z"
+      "lastSeen": "2026-12-16T18:20:38.962Z"
     },
     {
       "key": "news:74f0577fd325d8",
@@ -403,7 +421,7 @@
         "published": "2026-12-08"
       },
       "firstSeen": "2026-12-08T19:44:28.249Z",
-      "lastSeen": "2026-12-16T03:09:04.336Z"
+      "lastSeen": "2026-12-16T18:20:38.962Z"
     },
     {
       "key": "news:76cc25e17e6d7f",
