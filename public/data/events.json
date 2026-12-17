@@ -252,6 +252,20 @@
       }
     },
     {
+      "id": "36f66aaa7809f68d",
+      "date": "2026-12-07T08:00:00.000Z",
+      "projectId": "filecoin",
+      "type": "press",
+      "title": "Filecoin (Storage Provider) en Google News · DePIN crypto",
+      "detail": "FIL Price Prediction to 2030: Filecoin Forecast - CoinDCX",
+      "source": {
+        "name": "Google News · DePIN crypto",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42eXZoZGFxWTRNUmFIQlo4UHJDNEhDemdmb0pEcGhiN2kwMVhFU3hkQlQzbGJ3bmw2U2xqVmpYY0NhaUdDaHplckVIc1p5RkgxZmtNWFExSkxFM2QwM0tkbFhiSUxXZ3phMllDRnNRa1BhdWo5Sm1mcUdVUU8?oc=5"
+      },
+      "verified": false,
+      "origin": "press"
+    },
+    {
       "id": "a54a7de826eec0a7",
       "date": "2026-11-29T23:08:32.000Z",
       "projectId": "filecoin",
