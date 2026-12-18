@@ -1,6 +1,34 @@
 {
   "events": [
     {
+      "id": "fd243e3c533caceb",
+      "date": "2026-12-18T14:00:00.000Z",
+      "projectId": "bittensor",
+      "type": "press",
+      "title": "Bittensor (minería en subredes) en The Block",
+      "detail": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
+      "source": {
+        "name": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121"
+      },
+      "verified": false,
+      "origin": "press"
+    },
+    {
+      "id": "d71e55e5d287884c",
+      "date": "2026-12-18T09:30:40.000Z",
+      "projectId": "nosana",
+      "type": "press",
+      "title": "Nosana en Google News · DePIN crypto",
+      "detail": "VeriCite DePIN: Building a Verifiable MiCA & GDPR Legal AI System With Nosana and Arweave - HackerNoon",
+      "source": {
+        "name": "Google News · DePIN crypto",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUtOUmlqZWZ5YzI4d1BHOHd6QU1BdmtkSVRHbVFxYlVvZlZ0UmxCelc0dUYxZG1aLWplRXBwMXRmUm5aZHFzMkd5aUpFZUxoTDRZODJ1X0lRZThONHVDS1FwcWRXc1V0NlNZWjI0dkRROHo3Z2lzTDJQeXJjQnpiZ2l1bTNEb3k0cHJyM2NneDhxUDluQ2xIS3hadk1XTTkwT3hJd2d6UHkyUW5KaTJwYXNvaw?oc=5"
+      },
+      "verified": false,
+      "origin": "press"
+    },
+    {
       "id": "b11c8b21423cb2af",
       "date": "2026-12-15T01:31:52.380Z",
       "projectId": "livepeer",

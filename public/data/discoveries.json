@@ -1,8 +1,62 @@
 {
-  "generatedAt": "2026-12-17T14:36:06.939Z",
+  "generatedAt": "2026-12-18T14:21:30.888Z",
   "baselineAt": "2026-11-26T00:53:47.355Z",
-  "lastRunAt": "2026-12-17T14:35:51.922Z",
+  "lastRunAt": "2026-12-18T14:21:11.390Z",
   "candidates": [
+    {
+      "key": "news:94ad7798b392b1",
+      "name": "MindWave Ties NILA Token to Enterprise Revenue as MindChain Testnet Goes Live - citybuzz -",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVG55QXh2NUxXVkpOUmpMOEQ4RU5ncVZrZU84dWxxaE4wQUNTbXdwRFhpY1hHRWxGcHNsSXh4RlIzTy10R2sxSUNwOE5zU0JLbG1IM1Q5OVVwdGlra3JBMVRXV294VDREUjlfb2hQSnpYTDR3bjI4UU9TcnlmcWk2YXJFd2VaaTB1X1FVemtqQWJKOTBPZ1BXbmRXOTFFRkd3bWVHT2hYalZyS3dHRDJ1WVBGaw?oc=5",
+      "baseline": false,
+      "evidence": "MindWave Ties NILA Token to Enterprise Revenue as MindChain Testnet Goes Live citybuzz -",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-18"
+      },
+      "firstSeen": "2026-12-18T14:21:11.390Z",
+      "lastSeen": "2026-12-18T14:21:11.390Z"
+    },
+    {
+      "key": "news:0cda6cdc5f4f7f",
+      "name": "Sei Price Prediction: Giga testnet launch meets a flat Binance tape - Blockchain News",
+      "source": "news",
+      "sourceName": "Google News · testnet incentivada",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdkV0QzVVRW9xc3ZMcHZ4YmJtZVFFNmRJM2hmdlc0VWJIOEgzb3VCUHNXZUlsbXlVbEs5VFAwRWVGLTBpNmJKNHRfRVc3T2Q4VldzVlpIbTJBb3VmclFVaTRySHpZNUhXM2hHQkpZM3owd282OExfOURFMVZoeHZXMWNvX0daNGZabHFvYlB0cDVyLVRsS0E?oc=5",
+      "baseline": false,
+      "evidence": "Sei Price Prediction: Giga testnet launch meets a flat Binance tape Blockchain News",
+      "guessCategory": "testnets",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-18"
+      },
+      "firstSeen": "2026-12-18T14:21:11.390Z",
+      "lastSeen": "2026-12-18T14:21:11.390Z"
+    },
+    {
+      "key": "news:2a303fc46957e4",
+      "name": "Sigma Node Announces Bandwidth-Sharing Access Model for Distributed AI Infrastructure - openPR.com",
+      "source": "news",
+      "sourceName": "Google News · GPU/ancho de banda descentralizado",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFpDSGE2M0hnNGNNbGVoRk01SjZ5TzJyaXhtRzJ5Q2VsVHRKSHRnZ3FHWFdGMl85Um5nYUVRcGx0VUNxVDJfWHRfdElJaTdQZlV2YUtsQndEbldGUHphLUgwaE4ybG9ZSVpseDdVZnozSWlteldWYjAzbW9xbkpENXFaTmFuOUY2VXlodHFhVjU?oc=5",
+      "baseline": false,
+      "evidence": "Sigma Node Announces Bandwidth-Sharing Access Model for Distributed AI Infrastructure openPR.com",
+      "guessCategory": "bandwidth",
+      "warnings": [
+        "Titular de prensa: confirma la información en el sitio oficial del proyecto antes de actuar."
+      ],
+      "extra": {
+        "published": "2026-12-10"
+      },
+      "firstSeen": "2026-12-18T14:21:11.390Z",
+      "lastSeen": "2026-12-18T14:21:11.390Z"
+    },
     {
       "key": "news:4b63a161a94d2c",
       "name": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
@@ -55,7 +109,7 @@
         "published": "2026-12-15"
       },
       "firstSeen": "2026-12-16T03:09:04.336Z",
-      "lastSeen": "2026-12-17T14:35:51.922Z"
+      "lastSeen": "2026-12-18T14:21:11.390Z"
     },
     {
       "key": "news:15a7421aad3061",
@@ -223,7 +277,7 @@
         "published": "2026-12-11"
       },
       "firstSeen": "2026-12-12T00:48:17.250Z",
-      "lastSeen": "2026-12-17T14:35:51.922Z"
+      "lastSeen": "2026-12-18T14:21:11.390Z"
     },
     {
       "key": "news:4954c776b4343e",
@@ -241,7 +295,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-17T14:35:51.922Z"
+      "lastSeen": "2026-12-18T14:21:11.390Z"
     },
     {
       "key": "news:9a3a21f35e016e",
@@ -259,7 +313,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-17T14:35:51.922Z"
+      "lastSeen": "2026-12-18T14:21:11.390Z"
     },
     {
       "key": "news:a1338bba4f8c5e",
@@ -295,7 +349,7 @@
         "published": "2026-12-10"
       },
       "firstSeen": "2026-12-11T00:36:51.909Z",
-      "lastSeen": "2026-12-17T14:35:51.922Z"
+      "lastSeen": "2026-12-18T14:21:11.390Z"
     },
     {
       "key": "news:3f2adb2fefc2b7",
@@ -349,7 +403,7 @@
         "published": "2026-12-09"
       },
       "firstSeen": "2026-12-09T22:43:56.338Z",
-      "lastSeen": "2026-12-17T14:35:51.922Z"
+      "lastSeen": "2026-12-18T14:21:11.390Z"
     },
     {
       "key": "news:a9e7108abd863d",
@@ -421,7 +475,7 @@
         "published": "2026-12-08"
       },
       "firstSeen": "2026-12-08T19:44:28.249Z",
-      "lastSeen": "2026-12-17T14:35:51.922Z"
+      "lastSeen": "2026-12-18T14:21:11.390Z"
     },
     {
       "key": "news:76cc25e17e6d7f",
